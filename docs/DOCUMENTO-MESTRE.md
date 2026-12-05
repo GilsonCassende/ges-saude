@@ -1,8 +1,10 @@
 # GES-SAÚDE | Documento mestre
 
-Versão documental: 0.5 | Data: 04/12/2026 | Estado: fundação e intervenção visual locais autorizadas; validação institucional parcial.
+Versão documental: 0.6 | Data: 05/12/2026 | Estado: fundação e intervenção visual locais autorizadas; validação institucional parcial.
 
-Actualização vigente de 04/12/2026: área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
+Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+
+Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
 ## 1. Finalidade e autoridade documental
 
@@ -277,3 +279,19 @@ Responsável pela autorização de execução: utilizador/responsável pelo proj
 **D09:** evidências e resultados efectivos na pasta `auditoria/2026-12-04-servicos/`. Aplicar testes públicos/administrativos anteriores e novos, TypeScript, ESLint, build, migração, integridade, dados legais exactos, política integral, permissões, SEO, teclado, acessibilidade automática, responsividade e inspecção visual. Não inferir conformidade integral ou prontidão comercial da automação.
 
 Responsável pela autorização: utilizador/responsável pelo projecto. Proveniência da adenda: Director, conforme declaração expressa no pedido. Reservas do laboratório, geografia e fotografias, contactos, políticas jurídicas, oferta activa e operação continuam vigentes. Não encerra G1–G6. Histórico documental anterior mantém o contexto das decisões nas respectivas datas.
+
+## 17. Academia e gestão de formações (05/12/2026)
+
+**Evidência U:** [pedido integral recebido](../referencias/PEDIDO-ACADEMIA-2026-12-05.md), «GES-SAÚDE — DESENVOLVIMENTO DA ACADEMIA E PLATAFORMA DE GESTÃO DE FORMAÇÕES». Autor: utilizador/responsável pelo projecto, recebido em 05/12/2026, Africa/Luanda. Comunica aprovação da intervenção anterior para continuidade, com reservas técnicas documentadas; não se atribui aprovação institucional adicional à Direcção.
+
+**D01/D04, extensão local autorizada:** Academia em `/formacao`, cursos em `/formacao/{slug}`, calendário em `/formacao/calendario`, colecções separadas `courses` e `course-editions`, integração no website e CMS existentes, migração aditiva, backup/restauro, integração histórica idempotente, ensaios exclusivamente numa cópia isolada quando escrevem dados e pacote de evidências. Sem reconstrução da arquitectura ou redesign global. Sem commits, pushes, deploys, contratação, pagamentos, LMS ou indexação pública.
+
+**D02/V05:** seis programas do briefing, secção 5, p. 4, apenas rascunhos privados com proveniência e validação pendente. Nenhuma carga horária, programa curricular, edição, condição comercial, formador ou certificação é inferida. O pedido proíbe transformar referências históricas em oferta activa. Oferta efectiva continua pendente de conteúdo e aprovação institucionais.
+
+**D03:** preservar identidade digital V4, Manrope/Instrument Serif, paleta, grelha e composição editorial. Sem fotografias fictícias, espaços reservados vazios ou novos indicadores. Aprovação da implementação final pertence ao responsável e à empresa.
+
+**D06/D07:** recolha pública de dados pessoais expressamente desactivada nesta intervenção. Preparação técnica e documental não autoriza inscrições reais. Activação depende das condições comerciais, política de tratamento de dados, responsáveis, processo de confirmação e operação de vagas. «Recebida» e «confirmada» serão estados diferentes. Sem colecção ou endpoint público de inscrições implementado. Detalhes em [operação da Academia](ACADEMIA-OPERACAO.md).
+
+**D09:** TypeScript strict, ESLint, build, migrações, integridade, regras de datas/preços/capacidade/estados, controlos de acesso e relações, rascunhos, pesquisa/filtros, calendário, edição administrativa, regressão, acessibilidade automática e inspecção visual real. Resultados efectivos e limitações em `auditoria/2026-12-05-academia/`. Nenhum gate integral G1–G6 é encerrado por esta autorização.
+
+Fonte nova inventariada: cópia integral do texto anexado, sem substituir qualquer fonte anterior. Os conteúdos institucionais de 03/12 e 04/12 mantêm os âmbitos e reservas das secções 15–16. Continuam pendentes contactos, fotografias, direitos de programas/marcas, oferta comercial efectiva, regras jurídicas, operação de produção e autorização de lançamento.

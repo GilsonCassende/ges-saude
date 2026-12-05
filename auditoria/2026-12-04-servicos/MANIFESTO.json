@@ -1,0 +1,531 @@
+{
+  "scopeDate": "2026-12-04",
+  "generatedAt": "2026-12-05T20:56:20.796Z",
+  "knownSecretsAbsent": true,
+  "textSanitization": "Caminho absoluto do workspace substituído por <PROJECT_ROOT> na cópia de exportação; resultados e originais preservados.",
+  "excluded": [
+    "credenciais",
+    ".env",
+    "backups e dumps",
+    "traces autenticados",
+    "campos administrativos privados",
+    "fontes históricas com reservas privadas"
+  ],
+  "files": [
+    {
+      "file": "RELATORIO-INTERVENCAO.md",
+      "bytes": 17274,
+      "sha256": "ea1bf189a03908c884e7a9871b4a63536f210459fdfcd97140f9b72c7842566b"
+    },
+    {
+      "file": "verificacoes/resumo-final.json",
+      "bytes": 1813,
+      "sha256": "3ff81a085f73c3ca9872c6fe62cca8a8d244099ebc74bfc370364fea4550ec58"
+    },
+    {
+      "file": "verificacoes/playwright.json",
+      "bytes": 74426,
+      "sha256": "ba29cdc7f88278df37278a874a68c708949572fbee98df9e47185f813914c650"
+    },
+    {
+      "file": "verificacoes/e2e-final.log",
+      "bytes": 8821,
+      "sha256": "3649bd420ddb4430bd87c68873903f741684f80cdbc9d04f115cdadcb769f3ea"
+    },
+    {
+      "file": "verificacoes/encerramento-e2e.log",
+      "bytes": 393,
+      "sha256": "4bdc4c732e60d1af23acdfb16bc3dcbe2c16aebe9957050da816e18afd52c6bc"
+    },
+    {
+      "file": "verificacoes/playwright-encerramento.json",
+      "bytes": 3954,
+      "sha256": "db31098a111635a1c78643ab0124e61ef9a2d795458f89da454ccbbac6e9cce5"
+    },
+    {
+      "file": "verificacoes/ambiente-final-isolado.json",
+      "bytes": 359,
+      "sha256": "a9fc32e6ba3beb33dadc728275a992cec91b85d8749f74d4219695621b968ddb"
+    },
+    {
+      "file": "verificacoes/typescript-final.log",
+      "bytes": 56,
+      "sha256": "e90f1211e3090d0360520cfc3042dbfc672918321eab42253cd5491f1b20d017"
+    },
+    {
+      "file": "verificacoes/eslint-final.log",
+      "bytes": 68,
+      "sha256": "9861447d46a9bd370170f69db2c3cff06b5c57ff12269a323bcbfc1dba6c5fca"
+    },
+    {
+      "file": "verificacoes/build-final.log",
+      "bytes": 1266,
+      "sha256": "81890a6c7288f8159995adf1b226e8507f85843442f9329a35bf1ece0436552c"
+    },
+    {
+      "file": "verificacoes/migracoes-status.log",
+      "bytes": 1187,
+      "sha256": "6af8fdbce8ed5fead3801bd96ee1ba6866ccb0fe9b0453bea04e45682014e6ab"
+    },
+    {
+      "file": "verificacoes/migracao-preservacao.json",
+      "bytes": 150,
+      "sha256": "90d0296aa43dea71c2b8a91db9174e94de00e75850ba64765e1a361e0b9a3851"
+    },
+    {
+      "file": "verificacoes/integridade-conteudos.json",
+      "bytes": 2270,
+      "sha256": "fd059356ad7ab13ad19989395db95560943620049f67f9e09af3b165ea2f9e42"
+    },
+    {
+      "file": "verificacoes/integridade-final.json",
+      "bytes": 994,
+      "sha256": "8c6ad94169ccdf3d5e381089ab8124b788fa6468e1f43c7e42cab571f3c3928b"
+    },
+    {
+      "file": "verificacoes/integridade-ensaios.json",
+      "bytes": 1014,
+      "sha256": "c5a13d3b1aba6af2d5116fa45d2b5f2d58e8ceb68830a20230087a41ed2d3621"
+    },
+    {
+      "file": "verificacoes/idempotencia.json",
+      "bytes": 222,
+      "sha256": "1e42e08eccf74521854012371846e1d3402367ca8dbcb790d8f67c545ee163ea"
+    },
+    {
+      "file": "verificacoes/integracao-copia.json",
+      "bytes": 493,
+      "sha256": "851a61f5e25ca5fb2ff4cb78563f51e362392dec980523a65bd168511427c640"
+    },
+    {
+      "file": "verificacoes/diagnostico-compilacao.json",
+      "bytes": 2198,
+      "sha256": "53c79c9bb4f640eeff4de110b8f138ac753c1901ba2f6278d8cf67923f66cb7b"
+    },
+    {
+      "file": "verificacoes/acessos-fundacao.log",
+      "bytes": 219,
+      "sha256": "7fb547a38f42f55510106772162b93e7207d43759520054b22326426dd6f2119"
+    },
+    {
+      "file": "verificacoes/acessos-institucionais.log",
+      "bytes": 314,
+      "sha256": "39a8b8f9e400f76bc017edc19d4552c170214f921ed9adba37f68b3aa07bfc03"
+    },
+    {
+      "file": "verificacoes/acessos-servicos-final.log",
+      "bytes": 254,
+      "sha256": "b3852bb5aa5936b798d881f1cc408e8e52fb33a83b51d143f4441e6206a95558"
+    },
+    {
+      "file": "verificacoes/performance-final.json",
+      "bytes": 7703,
+      "sha256": "d597d727a18e1b0d8cdba5d5243637fac368661d254cecc245dff5e8330ef732"
+    },
+    {
+      "file": "verificacoes/revisao-visual.json",
+      "bytes": 3470,
+      "sha256": "9e9caacc5efaa80a4bbcdd0c88aa079781c75d7bbb61347492fbf83d1c5a18d9"
+    },
+    {
+      "file": "capturas/admin-campo-denominacao.png",
+      "bytes": 5299,
+      "sha256": "e3cc0443bceaa0e75b0be126fb889122f47a80210068aa5d9159a76a11fac943"
+    },
+    {
+      "file": "capturas/admin-campo-matricula.png",
+      "bytes": 3506,
+      "sha256": "6d265a48695bb992fb9d331be903a0318d379c39d5c2a037c465e0a8fc0ca161"
+    },
+    {
+      "file": "capturas/admin-campo-missao.png",
+      "bytes": 11260,
+      "sha256": "9c83c06a02c9b503ed7d9f89239d39ab61917f8c58be5dbbc0a6d5b56e91baf6"
+    },
+    {
+      "file": "capturas/admin-campo-nif.png",
+      "bytes": 2164,
+      "sha256": "058c1662120bf00d432e82eb9493baccf22bf60c09ee7c3f9b19875bfc68cfa1"
+    },
+    {
+      "file": "capturas/admin-campo-politica.png",
+      "bytes": 53242,
+      "sha256": "3af42104268fbe07b076f878dc97891e6209844c95703f98428d8c4f719e9d42"
+    },
+    {
+      "file": "capturas/admin-entrada-1440.png",
+      "bytes": 42869,
+      "sha256": "451373ce3d6cdbf96dc6b2918e4cc5937b9c9d19ab22f6bb8f439d5bf61cb8e9"
+    },
+    {
+      "file": "capturas/admin-painel-1440.png",
+      "bytes": 25826,
+      "sha256": "6aa4e225e1e3e51c81178844cffbdb8b21fd704cc283ea17a1b489a81b81e600"
+    },
+    {
+      "file": "capturas/admin-servico-1440.png",
+      "bytes": 104692,
+      "sha256": "3296df01f9b4a13a1028d0ee487fc21f550bdaf38da97a21e5a7d20a609b5d42"
+    },
+    {
+      "file": "capturas/admin-servico-390.png",
+      "bytes": 79157,
+      "sha256": "a1ba98038dd587288b53852bab1ff5eb469ec431392e5dcda7e921c017f4ccfa"
+    },
+    {
+      "file": "capturas/admin-servico-768.png",
+      "bytes": 104769,
+      "sha256": "63ee9e2f21d60ada9a952c8bc9cd8e15f0c19bd494344924c5ffba6f67b1e4df"
+    },
+    {
+      "file": "capturas/admin-servicos-lista-1440.png",
+      "bytes": 70774,
+      "sha256": "0b6e929c862e18177ec5159d80d3e3042458fd0a7a15b8f32a8cf6b7b28962d2"
+    },
+    {
+      "file": "capturas/foco-formacao-390.png",
+      "bytes": 71440,
+      "sha256": "c5d09f1f63874980bbff745582cf690b80319a3e090c5742ea5d4b717e19693c"
+    },
+    {
+      "file": "capturas/home-servicos-1440.png",
+      "bytes": 215857,
+      "sha256": "90a81f6c6188b3db823929f9aa90a778856c8fa2bb972adc5d913b6cb7a732e9"
+    },
+    {
+      "file": "capturas/home-servicos-390.png",
+      "bytes": 190702,
+      "sha256": "f8d45e9e1bdb87d48a45ed3257cb2d889150cda124a81e895ddbf3ee8a5e681f"
+    },
+    {
+      "file": "capturas/home-servicos-768.png",
+      "bytes": 211062,
+      "sha256": "c5642b66a73bb89914ac300360c442f33565205b2debce874dc7e288944c5d09"
+    },
+    {
+      "file": "capturas/indicadores-1440.png",
+      "bytes": 20408,
+      "sha256": "afe6adcfbbbeaed7cb083b43b4276e010dd54a60756c66311ba8b13660627a31"
+    },
+    {
+      "file": "capturas/indicadores-360.png",
+      "bytes": 21926,
+      "sha256": "460fe8ce8e9c369a2f1cdd1319a8779b71fe297b8afb35825d55f12b23a09421"
+    },
+    {
+      "file": "capturas/indicadores-390.png",
+      "bytes": 22102,
+      "sha256": "0a72ceb8e6b998902be21a51b232d2fd01db2cc7d8e73727e1b5381987f3b1ac"
+    },
+    {
+      "file": "capturas/indicadores-768.png",
+      "bytes": 20647,
+      "sha256": "be9d903b327f00e6c3518ee65b1fecb189a38b12d24bd374c3ad43ebb2265c68"
+    },
+    {
+      "file": "capturas/inicio-1024.png",
+      "bytes": 728799,
+      "sha256": "21aebd32bd2b0d6276d49d941adaa938a6bc12392cd2008a84327627c261d3fd"
+    },
+    {
+      "file": "capturas/inicio-1280.png",
+      "bytes": 752965,
+      "sha256": "2f2a698b7a2f3bd46645a95e8d30c2bdad3446d13d0915be4aabfecfed15a464"
+    },
+    {
+      "file": "capturas/inicio-1440.png",
+      "bytes": 784139,
+      "sha256": "a28dc0676fe0174594cdf7405cd96ef404d15fa0fda784cb15802fdce9527e9b"
+    },
+    {
+      "file": "capturas/inicio-1920.png",
+      "bytes": 813950,
+      "sha256": "642c24fba819b0cbe08ff97282ec50d1bbca3c5540c6e9e6a7615ffb054c90d4"
+    },
+    {
+      "file": "capturas/inicio-360.png",
+      "bytes": 585811,
+      "sha256": "8c6f78dd18848bb6b23b181e2849d30c6ddff8a6fdd25a746bc8afd3b522b666"
+    },
+    {
+      "file": "capturas/inicio-390.png",
+      "bytes": 592733,
+      "sha256": "76515587900f3ba02044a6afbd1aec21f5fdb84c313e742bdf413fc1da783701"
+    },
+    {
+      "file": "capturas/inicio-768.png",
+      "bytes": 699460,
+      "sha256": "4976564aa519ae04266063881cc035a61cc7526b09ac79e1cb34b63ddfd7afbf"
+    },
+    {
+      "file": "capturas/menu-institucional-360.png",
+      "bytes": 37357,
+      "sha256": "1536ed9b6e4464bde4b98b053e5c3ef860dff3824224cd07f53dcd05ecd855ce"
+    },
+    {
+      "file": "capturas/menu-institucional-390.png",
+      "bytes": 37542,
+      "sha256": "3e8f115ad780710c26426d102d020d597f281bfbf2a91a9be732cc79e1c64910"
+    },
+    {
+      "file": "capturas/menu-institucional-768.png",
+      "bytes": 55878,
+      "sha256": "d710458819bd9588cfec8bf10590734ac48d5ff4447056f5e0886ad5bbd64fb6"
+    },
+    {
+      "file": "capturas/menu-mobile-390.png",
+      "bytes": 37488,
+      "sha256": "c186cc88e8e3feec89d6221695f48a606adbfab9b81c02d83f4b191a348f2f54"
+    },
+    {
+      "file": "capturas/menu-servicos-390.png",
+      "bytes": 37574,
+      "sha256": "9695d4794d4ce39e2623163ea5b2dd050a2265b7265b5aacafb8b3f25f6ddcfd"
+    },
+    {
+      "file": "capturas/navegacao-servicos-1440.png",
+      "bytes": 22264,
+      "sha256": "65fdc3e8e021663a2507626e66c2727919377dd628f3fc9e59d496c9dd53a793"
+    },
+    {
+      "file": "capturas/politica-da-qualidade-1440.png",
+      "bytes": 285370,
+      "sha256": "df22b5092339fb4c61c80f33a0647b67bc6f5e3a69d47ae7d202cbf2c97ac4b4"
+    },
+    {
+      "file": "capturas/politica-da-qualidade-360.png",
+      "bytes": 220754,
+      "sha256": "cf70097686cfe53df5c8e7cf8d05b061e87ed89ec4305bdcb32d32c8943fe6e1"
+    },
+    {
+      "file": "capturas/politica-da-qualidade-390.png",
+      "bytes": 219319,
+      "sha256": "12824650cf6368e507c42a287be7ed3e0c7916f15814773d4f09d91e612974b8"
+    },
+    {
+      "file": "capturas/politica-da-qualidade-768.png",
+      "bytes": 208790,
+      "sha256": "2bdd41f1dd3c6b9458b2ae85af24399f8b516f6c65d04c763095f2cbe9272a8a"
+    },
+    {
+      "file": "capturas/primeiro-ecra-1024.png",
+      "bytes": 175102,
+      "sha256": "65877f84e6606e6f6073550950ac65de7fe93c206cc50dc69f018df96c76151a"
+    },
+    {
+      "file": "capturas/primeiro-ecra-1280.png",
+      "bytes": 191453,
+      "sha256": "7d05565bbb49cc327505bb8eab975cef2a407d36b83e23f69187d4e0ae88a937"
+    },
+    {
+      "file": "capturas/primeiro-ecra-1440.png",
+      "bytes": 187756,
+      "sha256": "74d6cf67e7d1610db29dadc086d7c2f347ebb6c78a3e0b7a668d3fc715dcaf84"
+    },
+    {
+      "file": "capturas/primeiro-ecra-1920.png",
+      "bytes": 180279,
+      "sha256": "4120cf1bf499bff59a66f5066fe471f698b1a90f10ed34912488be8f9f730379"
+    },
+    {
+      "file": "capturas/primeiro-ecra-360.png",
+      "bytes": 78087,
+      "sha256": "fc51acc1035d17275df0636be0cf6c547d1d3fb1838ba3620e6fa35bd2c97447"
+    },
+    {
+      "file": "capturas/primeiro-ecra-390.png",
+      "bytes": 84190,
+      "sha256": "9d0063fa65efdea78e51025777a27846f10f30b6f86bb68403b1f117e41d1234"
+    },
+    {
+      "file": "capturas/primeiro-ecra-768.png",
+      "bytes": 158716,
+      "sha256": "a71f30ed1a3de96a02adf9788cc9c12366b61c8c2fd120ac4dca1b4c62580b54"
+    },
+    {
+      "file": "capturas/rodape-1440.png",
+      "bytes": 56229,
+      "sha256": "ff06f57c11f1546b5827f4a80cbe64eb64a16cd03e04331e4ee05451e978529a"
+    },
+    {
+      "file": "capturas/rodape-390.png",
+      "bytes": 32305,
+      "sha256": "4bb3cf3d4fd319b8dbdbbc37386254bddf3dfe62860e317ac5f60b6cd55faa2c"
+    },
+    {
+      "file": "capturas/rodape-768.png",
+      "bytes": 37169,
+      "sha256": "e60e48f9ddda2cef90e9ce8a358120111b859651c0581354e7885380442230cd"
+    },
+    {
+      "file": "capturas/servicos-1440.png",
+      "bytes": 489845,
+      "sha256": "04e46418f58b18f2f1558210c7fb0939554514db368f274873009b734b2c2f45"
+    },
+    {
+      "file": "capturas/servicos-390.png",
+      "bytes": 376136,
+      "sha256": "1c0ae7798aa6385be49263a91688812d57da7802efe0dd239827861305d5348d"
+    },
+    {
+      "file": "capturas/servicos-768.png",
+      "bytes": 421851,
+      "sha256": "337a85e871327ca72c86c8296c55f750e5047a7a9318da6939b1633fa086eba7"
+    },
+    {
+      "file": "capturas/servicos-auditoria-e-avaliacao-1440.png",
+      "bytes": 553840,
+      "sha256": "9d6bf37da9168511b9a419671df9a1ccb936b7d410dac904dee9531041247d45"
+    },
+    {
+      "file": "capturas/servicos-auditoria-e-avaliacao-390.png",
+      "bytes": 448884,
+      "sha256": "3e4a2d8608859528e1748db42d5267bcc150329af15d39d774993ca9ad4a909a"
+    },
+    {
+      "file": "capturas/servicos-auditoria-e-avaliacao-768.png",
+      "bytes": 495385,
+      "sha256": "46efa2f9e1718cb9fd5b7a5e8b05ad9b176ad1cda8a330d34ee5969df5eeb721"
+    },
+    {
+      "file": "capturas/servicos-eventos-tecnicos-e-cientificos-1440.png",
+      "bytes": 538082,
+      "sha256": "a18f3981730f35da44e0aab998d2dd3752fc252209b1f34b06cf2784c0d599e0"
+    },
+    {
+      "file": "capturas/servicos-eventos-tecnicos-e-cientificos-390.png",
+      "bytes": 441636,
+      "sha256": "d9563c80ca212187f5577bd9252b2f430499c369382c60eda7cb645742431831"
+    },
+    {
+      "file": "capturas/servicos-eventos-tecnicos-e-cientificos-768.png",
+      "bytes": 478754,
+      "sha256": "25e9446f45b5c29ca6f83dd69461611a6544be6cdd79ee308a0e1d1073c9f0cf"
+    },
+    {
+      "file": "capturas/servicos-formacao-e-capacitacao-1440.png",
+      "bytes": 548542,
+      "sha256": "96d54c9a6bd48015d6f28daaa36be110aa138e6dbd3fafd58e1d5a0805a574af"
+    },
+    {
+      "file": "capturas/servicos-formacao-e-capacitacao-390.png",
+      "bytes": 453206,
+      "sha256": "4052fdf458fe4a97e40d07021a37dd2d9816ef4badc5bae4deeec76e780d819e"
+    },
+    {
+      "file": "capturas/servicos-formacao-e-capacitacao-768.png",
+      "bytes": 500634,
+      "sha256": "1b2ab2eb7509aeeec082dff0541b30280dcbac29a41dec43a28e96d34962b567"
+    },
+    {
+      "file": "capturas/servicos-gestao-e-administracao-em-saude-1440.png",
+      "bytes": 584771,
+      "sha256": "6b7a73ed1b37a26591c18525bc58bf4d2822e5a049edff171780bff1434a8ed0"
+    },
+    {
+      "file": "capturas/servicos-gestao-e-administracao-em-saude-390.png",
+      "bytes": 470166,
+      "sha256": "1902fd743f1802898991d92d81dade9f9f02ce759612db8f7b2d0ebbe2624711"
+    },
+    {
+      "file": "capturas/servicos-gestao-e-administracao-em-saude-768.png",
+      "bytes": 524339,
+      "sha256": "e7ba02750cea25f9d0e28f2d93d447eb7b76cddb971e4a3648fed18ab2b4ca95"
+    },
+    {
+      "file": "capturas/servicos-processos-protocolos-e-indicadores-1440.png",
+      "bytes": 551862,
+      "sha256": "44c35b3991f4528606b1654cdd0f7d988de06c9711a743a44a9098c3f4c4a049"
+    },
+    {
+      "file": "capturas/servicos-processos-protocolos-e-indicadores-390.png",
+      "bytes": 447973,
+      "sha256": "8a1e0c40917be28affc5a2cf15e023daf65fce144bf104ffb08096796407e8b1"
+    },
+    {
+      "file": "capturas/servicos-processos-protocolos-e-indicadores-768.png",
+      "bytes": 488594,
+      "sha256": "57d64577f8d07efdb4a2ed1de9457bb1a24977415e7572f42e220745f108490a"
+    },
+    {
+      "file": "capturas/servicos-qualidade-assistencial-e-seguranca-do-paciente-1440.png",
+      "bytes": 564880,
+      "sha256": "51720081193842cd6fe4b2a9c11aa94e2c3b6140faac402bd8ca04998fa2cdc4"
+    },
+    {
+      "file": "capturas/servicos-qualidade-assistencial-e-seguranca-do-paciente-390.png",
+      "bytes": 451338,
+      "sha256": "fb8ea1d6faa038127a14fd050176dc3bbb91d5e745c13b1e3d3a870adc20b4ef"
+    },
+    {
+      "file": "capturas/servicos-qualidade-assistencial-e-seguranca-do-paciente-768.png",
+      "bytes": 506077,
+      "sha256": "571bc281142e9ddb7d32182cde0661bce2f974ed57ba2877df409805ebf2673f"
+    },
+    {
+      "file": "capturas/servicos-sistemas-de-gestao-da-qualidade-1440.png",
+      "bytes": 575397,
+      "sha256": "9fdf187a7b5af57f12eebeb79128172fc28400a724d442a45a2158c96357fc99"
+    },
+    {
+      "file": "capturas/servicos-sistemas-de-gestao-da-qualidade-390.png",
+      "bytes": 468297,
+      "sha256": "979b273da0532c5f84cb3325372766180946869a12ba84b21770d33b9cf53fff"
+    },
+    {
+      "file": "capturas/servicos-sistemas-de-gestao-da-qualidade-768.png",
+      "bytes": 515531,
+      "sha256": "320f8aa9ada20af213ca5781cf4a2124430ee6f534f48b7697512e71ff430385"
+    },
+    {
+      "file": "capturas/sobre-1440.png",
+      "bytes": 562901,
+      "sha256": "aa3856c2f5436d9463ac63266cf0894b99d85868f9b97641d4ff8e6f605d9813"
+    },
+    {
+      "file": "capturas/sobre-360.png",
+      "bytes": 421135,
+      "sha256": "40101724636923702a32d9bb00662966127dc66a473eb5ab22f40ef96982a590"
+    },
+    {
+      "file": "capturas/sobre-390.png",
+      "bytes": 422709,
+      "sha256": "8a560ecb3a78feb91dad91c432b26cf4e39d79d0526ead1caed3e0e883781c31"
+    },
+    {
+      "file": "capturas/sobre-768.png",
+      "bytes": 437380,
+      "sha256": "6ffce1ffa50f8e124a607e2aae6a20ebc7e5964f3561479cc19e7703d625af71"
+    },
+    {
+      "file": "capturas/zoom-politica-da-qualidade-200.png",
+      "bytes": 135507,
+      "sha256": "9d044a7a67a3ed55d38cbef6dab707df5ce059e64284803d390a016e34b3bd83"
+    },
+    {
+      "file": "capturas/zoom-sobre-200.png",
+      "bytes": 119364,
+      "sha256": "6e6f51b888b80acbdd822c4e0024ece3472411355858d239e7cb37a33e651f55"
+    },
+    {
+      "file": "fontes/CONTEUDOS-INSTITUCIONAIS-2026-12-04.md",
+      "bytes": 6237,
+      "sha256": "beea3fb31aca50eada69384a4465eb12d9714effddd7ffc4df2ee4687df2cbc9"
+    },
+    {
+      "file": "fontes/servicos-editoriais.json",
+      "bytes": 23091,
+      "sha256": "5b7ad3633b08fdae1bb91da590e7b46946a120f42e14ee9874ae94abe0ce844e"
+    },
+    {
+      "file": "fontes/adenda-publica.json",
+      "bytes": 1287,
+      "sha256": "5eceeeb279bbe0344cb2087c4ae422c7a264cb9e4b6216ee2893a7e2ca8524a1"
+    },
+    {
+      "file": "tecnica/migracao-servicos-e-dados-legais.ts",
+      "bytes": 14469,
+      "sha256": "2cfd4df322f1360d9aa45773e3e3c803f6970ba815623e0504d22b9480ff0570"
+    }
+  ]
+}

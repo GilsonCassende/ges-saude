@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-05T20:55:52.403948+00:00",
+  "scope": "Aplicação local; serviços especializados e adenda de 04/12/2026.",
+  "requiredAssertionsPassed": true,
+  "requiredEvidenceComplete": true,
+  "typescriptExitCode": 0,
+  "eslintExitCode": 0,
+  "buildExitCode": 0,
+  "buildWarnings": {
+    "server": 0,
+    "edge": 0,
+    "clientSass": 23,
+    "diagnosed": true
+  },
+  "migrationsApplied": 3,
+  "accessChecksPassed": 59,
+  "accessCommandExitCodes": {
+    "foundation": 0,
+    "institutional": 0,
+    "services": 0
+  },
+  "e2e": {
+    "stats": {
+      "startTime": "2026-12-05T20:21:13.735Z",
+      "duration": 1388137.977,
+      "expected": 67,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "globalErrors": 0,
+    "wrapperExitCode": 143,
+    "caveat": "Relatório integral com 67 aprovações gerado antes do encerramento. Causa do código 143 não demonstrada; conservado como ressalva de execução."
+  },
+  "supplementaryRunnerProbe": {
+    "stats": {
+      "startTime": "2026-12-05T20:46:13.722Z",
+      "duration": 19159.087,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "exitCode": 0,
+    "signal": null
+  },
+  "idempotentIntegration": true,
+  "comparedTables": 22,
+  "primaryContentAndHistoryPreserved": true,
+  "temporaryAccountsOrDrafts": 0,
+  "performanceSamples": 18,
+  "performanceExitCode": 0,
+  "visualInspectionRecorded": true,
+  "indexingEnabled": false,
+  "finalServer": "http://localhost:3000",
+  "database": "ges_saude",
+  "notAuthorized": [
+    "publicação comercial",
+    "commits",
+    "pushes",
+    "deploys",
+    "pagamentos",
+    "LMS"
+  ],
+  "acceptance": "Aceite artístico/institucional desta expansão e lançamento comercial permanecem com os responsáveis; não são inferidos dos testes."
+}

@@ -1,8 +1,10 @@
 # GES-SAÚDE | Roadmap
 
-Versão: 0.5 | Data: 04/12/2026 | Estado: recorte técnico autorizado na secção 10; sem calendário ou orçamento de lançamento aprovado.
+Versão: 0.6 | Data: 05/12/2026 | Estado: recorte técnico autorizado na secção 10; sem calendário ou orçamento de lançamento aprovado.
 
-Actualização vigente de 04/12/2026: área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
+Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+
+Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
 As seis fases e a sua ordem vêm da secção 16 do briefing v1.0, p. 8. Os entregáveis, dependências, papéis e critérios detalhados são propostas P de execução, salvo quando indicados como B. Referências: [Documento mestre](DOCUMENTO-MESTRE.md), [Especificação funcional](ESPECIFICACAO-FUNCIONAL.md), [Arquitectura técnica](ARQUITETURA-TECNICA.md) e [Direcção visual](DIRECAO-VISUAL.md).
 
@@ -185,3 +187,8 @@ O pedido registado no documento mestre, secção 15, comunica aprovação artís
 ## 13. Avanço parcial: serviços e adenda (04/12/2026)
 
 Pedido expresso registado no documento mestre, secção 16. Autoriza implementação das oito páginas de serviços, extensão do CMS, dados legais e substituição integral da política, com backup, migração, testes e evidências. Avança partes das fases 2–5, sem encerrar os gates integrais. A revisão institucional/artística desta expansão e as decisões de lançamento continuam a cargo dos responsáveis. Evidências em auditoria/2026-12-04-servicos/.
+
+
+## 14. Avanço parcial: Academia (05/12/2026)
+
+Pedido e limites no Documento mestre, secção 17. Avança o recorte de cursos/edições/calendário, administração e integração nas fases 2–5. Oferta oficial, regras comerciais/jurídicas, inscrições reais, operação e lançamento permanecem pendentes. Evidências na auditoria de 05/12. Não encerra gates G1–G6 nem declara o website integralmente concluído.

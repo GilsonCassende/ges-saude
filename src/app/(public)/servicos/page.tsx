@@ -68,7 +68,7 @@ export default async function ServicesPage() {
                   <h3>
                     <Link href={`/servicos/${s.slug}`}>
                       {s.name}
-                      <span aria-hidden="true"> ↗</span>
+                      <span aria-hidden="true">{'\u00a0↗'}</span>
                     </Link>
                   </h3>
                 </div>

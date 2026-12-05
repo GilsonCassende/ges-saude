@@ -1,8 +1,10 @@
 # GES-SAÚDE | Direcção visual
 
-Versão: 0.5 | Data: 04/12/2026 | Estado: direcção e paleta autorizadas; intervenção pública local registada na secção 11, para revisão artística.
+Versão: 0.6 | Data: 05/12/2026 | Estado: direcção e paleta autorizadas; intervenção pública local registada na secção 11, para revisão artística.
 
-Actualização vigente de 04/12/2026: área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
+Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+
+Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
 Base: briefing v1.0, secções 3, 7-11 e 15, pp. 3, 5-7; exigências visuais expressas do utilizador. Classificações e pendências: [Documento mestre](DOCUMENTO-MESTRE.md), especialmente V03/V11 e D03/D09. A secção 10 regista a autorização posterior de implementação e recepção da marca. Não foram criados logótipos ou fotografias fictícios.
 
@@ -118,3 +120,8 @@ Grelhas refluem para uma coluna e indicadores para duas colunas em telemóvel. A
 ## 13. Extensão editorial de serviços (04/12/2026)
 
 Autoridade no documento mestre, secção 16. Catálogo com abertura tipográfica, linha de competências e directório numerado, sem cartões ou ícones decorativos. Serviços de estratégia usam grelha de contexto e necessidades; sistemas usam intervenções em disposição de leitura comparada; formação/eventos usam abertura escura, sequência horizontal do método em desktop e benefícios antes das áreas de intervenção. Componentes partilhados preservam consistência. Mobile reflui numa coluna; a política usa sete compromissos com numeração editorial e divisórias. Rodapé comporta denominação, NIF e matrícula; sem fotografias fictícias, espaço reservado vazio, selo ou assinatura inventados. Capturas e inspecção na auditoria de 04/12.
+
+
+## 14. Academia na identidade V4 (05/12/2026)
+
+Extensão autorizada no Documento mestre, secção 17. Abertura tipográfica, índice de navegação, áreas em lista editorial, programas em directório, ficha com índice e módulos numerados, calendário em lista cronológica. Sem biblioteca pesada, estrelas, badges, fotografias fictícias ou cartões de preços. Superfícies, grelha, Manrope/Instrument Serif e paleta existentes. Sem catálogo público, composição completa com áreas/posicionamento e formação à medida. Estado temporal não é comunicado como inscrição funcional. Evidências de cenários preenchidos são identificadas como exclusivamente sintéticas.

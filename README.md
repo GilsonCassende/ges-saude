@@ -93,7 +93,7 @@ storage/media/         media persistente, fora do conteúdo público estático
 
 ## Produção preparada, sem publicação
 
-Configuração usa `output: standalone`, segredos obrigatórios, URL HTTPS fora de loopback e sessões seguras em produção. `.env.example` não contém credenciais reais. Definir `DATABASE_URL`, `PAYLOAD_SECRET`, `NEXT_PUBLIC_SERVER_URL` e volume persistente para `MEDIA_DIR`; não activar `ALLOW_INDEXING` antes de aprovação. As rotas SEO estáticas e os cabeçalhos são preparados no build: alterar esse estado requer novo build autorizado. O valor público do URL deve corresponder ao domínio no build/execução.
+Configuração usa `output: standalone`, segredos obrigatórios, URL HTTPS fora de loopback e sessões seguras em produção. `.env.example` não contém credenciais reais. Definir `DATABASE_URL`, `PAYLOAD_SECRET`, `NEXT_PUBLIC_SERVER_URL` e volume persistente para `MEDIA_DIR`; não activar `ALLOW_INDEXING` antes de aprovação. Robots e cabeçalhos são preparados no build: alterar esse estado requer novo build autorizado. O sitemap consulta dinamicamente os serviços publicados, mantendo-se vazio com indexação desactivada. O valor público do URL deve corresponder ao domínio no build/execução.
 
 O Dockerfile é uma receita portátil, ainda dependente de validação em ambiente Docker (ferramenta não disponível nesta máquina). PUBLIC_SERVER_URL é argumento de build para o futuro domínio. Migrações em container devem correr com o target build/ferramentas e variáveis de execução autorizadas, antes de iniciar a imagem runtime. O contexto exclui `.env`, dados, referências e auditorias. Não copiar um build local com `.env` de desenvolvimento para produção. Migrações são aplicadas explicitamente via CLI antes do arranque; `push` está desactivado. Backups têm de incluir PostgreSQL e media, com restauro ensaiado e retenção aprovada. Persistência em object storage pode ser acrescentada depois por adaptador oficial, mediante decisão, sem alterar o domínio de conteúdo.
 
@@ -153,4 +153,16 @@ Rotas: `/servicos` e sete `/servicos/{slug}`. A homepage partilha a mesma colec�
 
 Verificação: `pnpm test:services-access` e suite `pnpm test:e2e`, além dos acessos anteriores, check, lint e build. `scripts/test-services-migration.mjs` restaura exclusivamente numa nova base descartável `ges_saude_services_restore_test`; recusa implicitamente nomes existentes, sem apagar a cópia. O dump privado fica em `.local/backups/`, excluído do pacote. Não usar down na base de trabalho.
 
+Os ensaios editoriais acrescentam versões e estão sujeitos à retenção do CMS. Na validação final de 05/12 foi restaurada uma cópia privada da base actual em `ges_saude_services_final_test`. `node scripts/services-test-environment.mjs start` usa o mesmo build nessa cópia; os modos `foundation`, `institutional`, `services` e `e2e` executam as suites nela. Estes comandos pressupõem a cópia já criada, não a apagam nem a recriam. Parar o servidor antes de mudar a base ou compilar. A evidência de preparação está em `verificacoes/ambiente-final-isolado.json` na pasta desta intervenção. A base de trabalho e as fontes anteriores permanecem preservadas.
+
+`node scripts/verify-services-final.mjs` compara fontes, relações, histórico anterior aos ensaios e limpeza; `pnpm audit:services:performance` mede as condições locais explicitadas no JSON. `pnpm audit:services:package` só cria o ZIP quando o resumo confirma as asserções requeridas e a presença das evidências essenciais; selecciona capturas, verifica segredos conhecidos e inclui manifesto SHA-256.
+
 Evidências: `auditoria/2026-12-04-servicos/`. A fonte de 04/12 prevalece apenas nos campos expressos; as reservas de geografia, laboratório, fotografias, contactos, oferta activa, políticas jurídicas e lançamento continuam pendentes. Não foi verificado independentemente o registo fiscal/comercial.
+
+### Academia (05/12/2026)
+
+Rotas locais: `/formacao`, `/formacao/{slug}` e `/formacao/calendario`. Cursos e edições em **Academia** no Payload; seis programas históricos integrados exclusivamente como rascunhos privados. Pesquisa, filtros e paginação activam-se com conteúdos publicados. Inscrições públicas e pagamentos permanecem desactivados.
+
+Operação, permissões, integridade, backup/recuperação e preparação futura de inscrições: [docs/ACADEMIA-OPERACAO.md](docs/ACADEMIA-OPERACAO.md). Autoridade/limites no Documento mestre, secção 17. Evidências e relatório em `auditoria/2026-12-05-academia/`.
+
+Ensaios que escrevem dados usam apenas a cópia `ges_saude_academy_test`, através de `node scripts/academy-environment.mjs access|foundation|institutional|services|e2e`. O servidor da cópia usa `node scripts/academy-environment.mjs start`, porta 3000. A base principal nunca deve receber cenários sintéticos. Executar com o Node 24 aprovado e ambiente local existente; não imprimir o conteúdo do `.env`.

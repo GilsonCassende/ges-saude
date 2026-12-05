@@ -119,6 +119,8 @@ test('política integral actualizada, sete compromissos e dados legais consisten
     await expect(page.locator('.institution-legal')).toContainText(legal.legalName)
     await expect(page.locator('.institution-legal')).toContainText(legal.nif)
     await expect(page.locator('.institution-legal')).toContainText(legal.registrationNumber)
+    await page.locator('footer').scrollIntoViewIfNeeded()
+    await page.locator('footer img').evaluate((img) => (img as HTMLImageElement).decode())
     await page.locator('footer').screenshot({ path: `${folder}/rodape-${width}.png` })
   }
   const api = await (await request.get('/api/pages?where[slug][equals]=sobre')).json()
@@ -153,6 +155,18 @@ test('navegação de serviços, teclado, mobile, reflow e ampliação', async ({
       route,
     ).toBeLessThanOrEqual(1280)
   }
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/servicos/formacao-e-capacitacao')
+  const focusLink = page.locator('.service-opening .text-link')
+  for (let step = 0; step < 14; step++) {
+    await page.keyboard.press('Tab')
+    if (await focusLink.evaluate((node) => node === document.activeElement)) break
+  }
+  await expect(focusLink).toBeFocused()
+  expect(await focusLink.evaluate((node) => getComputedStyle(node).outlineColor)).toBe(
+    'rgb(117, 225, 206)',
+  )
+  await page.screenshot({ path: `${folder}/foco-formacao-390.png` })
 })
 
 test('API pública, sitemap sem indexação, 404 e leitura sem JavaScript', async ({

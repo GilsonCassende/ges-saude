@@ -31,5 +31,6 @@
     "@payloadcms/ui/dist/icons/Swap/index.scss",
     "@payloadcms/ui/dist/icons/X/index.scss",
     "@payloadcms/ui/dist/widgets/CollectionCards/index.scss"
-  ]
+  ],
+  "generatedAt": "2026-12-05T20:11:13.797401+00:00"
 }

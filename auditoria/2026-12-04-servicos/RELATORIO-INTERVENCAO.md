@@ -1,6 +1,6 @@
 # GES-SAÚDE | Serviços especializados e adenda institucional
 
-Intervenção local autorizada em 04/12/2026, Africa/Luanda. Estado deste relatório: verificações finais em curso. A versão final incluirá resultados efectivos, limitações e manifesto das evidências. Sem commits, pushes, deploys, contratação, pagamentos ou LMS; indexação desactivada.
+Intervenção local autorizada em 04/12/2026, executada em 04–05/12/2026, Africa/Luanda. Estado: implementação local e verificações concluídas, com ressalva de encerramento do processo E2E descrita na secção 5. Sem commits, pushes, deploys, contratação, pagamentos ou LMS; indexação desactivada.
 
 ## 1. Âmbito implementado
 
@@ -41,7 +41,7 @@ Manrope, Instrument Serif, paleta, marca oficial, grelha e superfícies instituc
 
 Mobile reflui para uma coluna. O documento de política usa sequência numerada e divisórias. Dados legais no rodapé e Sobre nós mantêm leitura em ecrãs pequenos. Fotografias futuras podem ser inseridas pelo CMS, apenas após autorização do media; a ausência de imagens não cria espaços vazios.
 
-A inspecção visual e as correcções efectivamente realizadas serão registadas na secção de resultados. A decisão artística final pertence ao responsável e à empresa.
+A revisão em browser e capturas identificou duas correcções concretas: manter a seta junto do último termo nos títulos dos links e dar contraste claro ao foco de teclado sobre as novas superfícies escuras. Ambas foram incorporadas no build final. A decisão artística final pertence ao responsável e à empresa.
 
 ## 4. CMS, acessos e base de dados
 
@@ -57,19 +57,57 @@ Backup privado anterior: `.local/backups/pre-servicos-2026-12-04.dump`, permiss�
 
 `pnpm services:integrate` integra exclusivamente os campos da adenda e os sete serviços. A actualização institucional recusa rascunhos divergentes ou alteração editorial dos campos anteriores; mantém a chave histórica e acrescenta proveniência. A criação pré-valida conflitos de origem, relaciona apenas documentos acabados de criar e não reescreve serviços existentes. A integração foi envolvida numa transacção PostgreSQL para evitar estado parcial em falhas. Repetições preservam documentos, relações e histórico; alterações editoriais posteriores não são substituídas.
 
+Para os ensaios finais que escrevem conteúdos foi criado um segundo backup privado, `pre-validacao-servicos-2026-12-05.dump` (0600), restaurado em `ges_saude_services_final_test`. O mesmo build de produção, as três suites de acessos e a suite E2E usam essa cópia. Isto evita consumir a retenção de versões da base de trabalho durante repetições de testes. O limite existente de 20 versões por página não foi alterado. Os testes fazem reposição apenas quando necessária, evitando versões redundantes no cleanup. A base principal foi novamente verificada e está a servir a aplicação final: sete serviços publicados/aprovados, uma página, zero contas ou rascunhos residuais, 15 versões institucionais e 16 versões de serviços. O histórico institucional anterior aos ensaios foi comparado por SHA-256 e permanece inalterado. A cópia terminou com 20 versões institucionais, conservando também os registos anteriores medidos.
+
 Referências técnicas primárias consultadas: [migrações Payload](https://payloadcms.com/docs/database/migrations), [rascunhos](https://payloadcms.com/docs/versions/drafts) e [controlo de acesso](https://payloadcms.com/docs/access-control/overview). Sem alteração de dependências, stack ou serviços globais.
 
 ## 5. Verificações
 
-Em execução. Não constitui declaração de sucesso antes do registo final.
+Verificações realizadas sobre o código final da aplicação, com Node 24.22.3, PostgreSQL 16 e Chrome real. Alterações posteriores limitaram-se a documentação e utilitários de evidência, verificados por ESLint.
+
+| Verificação | Resultado efectivo | Evidência em `verificacoes/` |
+| --- | --- | --- |
+| TypeScript strict | Comando terminado com código 0 | `typescript-final.log` |
+| ESLint | Código 0, incluindo utilitários acrescentados no fecho | `eslint-final.log` |
+| Build de produção | Código 0; rotas dinâmicas e standalone gerados; aviso Sass diagnosticado | `build-final.log`, `diagnostico-compilacao.json` |
+| Migração/restauro | Backup restaurado em base isolada, migração aditiva aplicada e dados anteriores preservados; três migrações aplicadas na base principal | `migracao-preservacao.json`, `migracoes-status.log` |
+| Integração inicial em cópia | Sete serviços e relações integrados de forma transaccional | `integracao-copia.json` |
+| Repetição da integração | Sem alterações em 22 tabelas de documentos, relações, arrays e versões | `idempotencia.json` |
+| Acessos | 12 + 21 + 26 = 59 verificações aprovadas, comandos com código 0 | `acessos-fundacao.log`, `acessos-institucionais.log`, `acessos-servicos-final.log` |
+| E2E públicos e administrativos | 67/67 aprovados em 23,1 minutos; zero falhas, saltos, flaky ou erros globais no JSON; ressalva de processo abaixo | `playwright.json`, `e2e-final.log` |
+| Integridade após ensaios | Conteúdo oficial, dados legais, relações, histórico anterior, PDF e limpeza confirmados na cópia e na base principal | `integridade-ensaios.json`, `integridade-final.json` |
+| Inspecção visual | 24 capturas de serviços em 1440/768/390 px e evidências complementares inspeccionadas | `revisao-visual.json` |
+| Desempenho | 18 amostras locais concluídas com código 0; condições e resultados abaixo | `performance-final.json` |
+
+A suite E2E incluiu login e publicação pelo painel, edição de serviços e NIF, rascunhos protegidos, propagação para as três páginas consumidoras, versões, relações privadas em profundidades 0/1/2, navegação e destinos reais, 404, SEO, recursos e erros de browser, axe, teclado, foco, menu, Escape, reflow a 320 px, texto a 200%, movimento reduzido e leitura sem JavaScript. As regressões anteriores continuam activas, incluindo capturas da homepage em sete larguras de 1920 a 360 px. Verificações automáticas de acessibilidade não constituem certificação WCAG integral.
+
+**Ressalva de execução:** depois de o Playwright ter escrito o relatório completo com 67 aprovações e zero erros globais, a ferramenta de execução devolveu código 143 para o processo envolvente. A causa desse encerramento não ficou demonstrada. Um ensaio suplementar do mesmo runner, com API pública, sitemap, 404 e leitura sem JavaScript, passou e terminou com código 0, sem sinal. O código 143 fica explicitamente registado em `resumo-final.json`; o ensaio curto não substitui nem altera os 67 resultados originais. Evidências: `encerramento-e2e.log` e `playwright-encerramento.json`.
+
+Ensaios preparatórios identificaram um defeito de contraste do foco e correcções de instrumentação nos testes novos (selector de título, heading do painel, labels obrigatórios e IDs de arrays ao criar um rascunho). Foram corrigidos antes da suite final; os critérios não foram removidos ou saltados. O cleanup condicional dos testes administrativos evita escritas redundantes. Os logs preparatórios permanecem na pasta local, separados das evidências finais seleccionadas.
+
+O aviso genérico de compilação foi concretamente investigado: zero warnings no servidor/edge e 23 repetições de `Future import deprecation is not yet active, so silencing it is unnecessary.` no Sass administrativo de `@payloadcms/ui`. O `withPayload` instalado configura `silenceDeprecations: ['import']` e filtra o texto detalhado no console; o Next mantém a indicação genérica. Diagnóstico registado, sem alterações de dependências ou de `node_modules` e sem suprimir avisos adicionais da aplicação.
+
+Medição local após as restantes suites, no build de produção, Chrome 146.0.7680.153, loopback, sem throttling, servidor previamente exercitado e três contextos novos de browser por rota/largura. Observação de um segundo após networkidle/fontes, sem scroll ou interacção. Medianas:
+
+| Rota | Largura | LCP observado | TTFB observado |
+| --- | ---: | ---: | ---: |
+| Homepage | 1440 px | 2.364 s | 0.945 s |
+| Homepage | 390 px | 1.972 s | 0.898 s |
+| Catálogo | 1440 px | 2.888 s | 1.505 s |
+| Catálogo | 390 px | 2.008 s | 0.922 s |
+| Detalhe de Gestão | 1440 px | 2.392 s | 0.963 s |
+| Detalhe de Gestão | 390 px | 1.980 s | 0.786 s |
+
+A soma observada de eventos de deslocação foi zero nas 18 amostras; esta soma não é CLS normalizado por janelas. O JSON contém também bytes transferidos de HTML e recursos secundários. Não há baseline comparável, INP, dados de campo, controlo da carga do computador ou comprovação de metas de produção. Os valores não representam capacidade de alojamento ou SLA.
+
 
 ## 6. Ficheiros afectados
 
 - Autoridade/documentação: `AGENTS.md`, `README.md`, os cinco documentos em `docs/` e a nova fonte institucional de 04/12.
 - CMS: `src/cms/collections/Services.ts`, `src/cms/fields/institutional.ts`, `src/payload.config.ts`, `src/payload-types.ts`, migração/snapshot de serviços e `src/migrations/index.ts`.
 - Conteúdo/consulta: `scripts/services-source.json`, `scripts/institutional-update-2026-12-04.json`, `scripts/integrate-services.ts`, `src/domains/content/queries.ts`, `src/domains/institution/content.ts`.
-- Apresentação: novas rotas de serviços e `src/components/service-editorial.tsx`; homepage, Sobre nós, Política da Qualidade, estilos, secções home, cabeçalho, rodapé, rotas e sitemap.
-- Verificação: `next.config.mjs` (diagnóstico opt-in de warnings em ficheiros privados), novos scripts de migração/acesso/idempotência/prévias, novos testes de serviços e ajuste da expectativa da política nos testes institucionais para a fonte vigente. Critérios anteriores preservados.
+- Apresentação: `src/app/(public)/servicos/page.tsx`, `src/app/(public)/servicos/[slug]/page.tsx`, `src/components/service-editorial.tsx`, homepage, Sobre nós, Política da Qualidade, `styles.css`, `src/components/home/sections.tsx`, `site-header.tsx`, `site-footer.tsx`, `src/config/routes.ts` e `src/app/sitemap.ts`. O sitemap passou a consultar os serviços a cada pedido, com filtro público e indexação desactivada.
+- Verificação: `next.config.mjs` (diagnóstico opt-in de warnings em ficheiros privados); `scripts/test-services-migration.mjs`, `test-services-access.ts`, `verify-services-integration.mjs`, `verify-services-final.mjs`, `services-test-environment.mjs`, `review-services-captures.mjs`, `capture-services-context.mjs`, `audit-services-performance.mjs` e `package-services-audit.mjs`; `tests/e2e/services.spec.ts` e `services-admin.spec.ts`. Testes institucionais ajustados à política vigente e cleanup condicional para preservar retenção; critérios anteriores preservados. Comandos de integração, acesso, medição e pacote acrescentados em `package.json`.
 - Auditoria: esta pasta e o ZIP correspondente. Originais e evidências anteriores preservados; lockfile inalterado.
 
 ## 7. Limitações e pendências
@@ -84,4 +122,4 @@ As contas de ensaio são sintéticas, aleatórias e temporárias, eliminadas no 
 
 Capturas em `auditoria/2026-12-04-servicos/capturas/`: catálogo e sete detalhes a 1440/768/390 px; páginas existentes, homepage/serviços, política, Sobre nós, rodapé, menus e gestão administrativa. Prévias para inspecção em `capturas/revisao/`.
 
-O ZIP final incluirá relatório, capturas seleccionadas e evidências técnicas essenciais com manifesto SHA-256. Exclui `.env`, credenciais, backups, dumps, dados privados, traces autenticados e fontes históricas com reservas privadas.
+O pacote reúne relatório, capturas seleccionadas e evidências técnicas essenciais com manifesto SHA-256; a criação verifica a integridade ZIP e os segredos conhecidos. Caminhos absolutos do workspace são substituídos por `<PROJECT_ROOT>` apenas nas cópias textuais de exportação, mantendo os originais locais. Exclui `.env`, credenciais, backups, dumps, dados privados, traces autenticados e fontes históricas com reservas privadas.

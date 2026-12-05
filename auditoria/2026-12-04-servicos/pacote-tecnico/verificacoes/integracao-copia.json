@@ -1,0 +1,26 @@
+{
+  "database": "ges_saude_services_restore_test",
+  "transactionalFreshImport": true,
+  "before": {
+    "services": 0,
+    "published": 0,
+    "relations": 0,
+    "versions": 0,
+    "institutionVersions": 9
+  },
+  "first": {
+    "services": 7,
+    "published": 7,
+    "relations": 14,
+    "versions": 14,
+    "institutionVersions": 10
+  },
+  "second": {
+    "services": 7,
+    "published": 7,
+    "relations": 14,
+    "versions": 14,
+    "institutionVersions": 10
+  },
+  "idempotent": true
+}

@@ -1,8 +1,10 @@
 # GES-SAÚDE | Arquitectura técnica
 
-Versão: 0.5 | Data: 04/12/2026 | Estado: stack seleccionada na secção 16; alternativas preservadas como histórico; fornecedores e custos pendentes.
+Versão: 0.6 | Data: 05/12/2026 | Estado: stack seleccionada na secção 16; alternativas preservadas como histórico; fornecedores e custos pendentes.
 
-Actualização vigente de 04/12/2026: área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
+Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+
+Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
 Base institucional: briefing v1.0, sobretudo secções 11-12, 14 e 16-17, pp. 6-8. Classificações e decisões: [Documento mestre](DOCUMENTO-MESTRE.md). Comportamentos de produto: [Especificação funcional](ESPECIFICACAO-FUNCIONAL.md). Este documento não instala, inicializa nem configura componentes.
 
@@ -220,3 +222,8 @@ Referências técnicas consultadas: [migrações Payload](https://payloadcms.com
 ## 18. Colecção de serviços e campos legais (04/12/2026)
 
 Autoridade no documento mestre, secção 16. `services` reúne nome, slug único estável, resumo, âmbito, descrição, necessidades, intervenções, benefícios, método, blocos editoriais, relações, media autorizado, ordem, composição e SEO. Versões e rascunhos nativos; publicação/aprovação por administrador e fonte/evidência obrigatórias. Leitura anónima exige published + approved; hooks removem relações não públicas e media sem autorização nas profundidades 0/1/2. Proveniência e notas são privadas. Consultas de apresentação usam overrideAccess:false e projecção explícita. Os campos NIF/matrícula e chave privada da adenda foram adicionados a pages.institutional e ao histórico. Migração 20261204_213432_services_and_legal é aditiva em up; down é destrutivo e não foi executado na base de trabalho. A integração recusa conflitos editoriais e conserva as chaves anteriores; repetir serviços:integrate preserva alterações e versões existentes. Referências primárias: https://payloadcms.com/docs/database/migrations, https://payloadcms.com/docs/versions/drafts e https://payloadcms.com/docs/access-control/overview. Sem alterações de dependências.
+
+
+## 19. Extensão da Academia (05/12/2026)
+
+Colecções Payload `courses` e `course-editions`, com versões/rascunhos, separação editorial/operacional e migração aditiva. Relação edição→curso, consultas públicas com controlo de acesso, projecção explícita, paginação e filtros no servidor. Acesso às edições depende também da publicação/aprovação/visibilidade do curso. Sem dependências adicionais ou reconstrução. Páginas dinâmicas avaliam estados temporais a cada pedido. Backup e restauro isolado antes de alterar a base de trabalho; testes de escrita exclusivamente na cópia. Operação, integridade e desenho futuro das inscrições em [Academia — operação](ACADEMIA-OPERACAO.md). Resultados efectivos na auditoria de 05/12; não existe recolha pública ou LMS.

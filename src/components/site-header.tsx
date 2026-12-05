@@ -39,7 +39,7 @@ export function SiteHeader({ brand }: { brand: ReactNode }) {
               href={item.href}
               aria-current={
                 pathname === item.href ||
-                (item.href === '/servicos' && pathname.startsWith('/servicos/'))
+                ((item.href === '/servicos' || item.href === '/formacao') && pathname.startsWith(`${item.href}/`))
                   ? 'page'
                   : pathname === '/' && active === item.href
                     ? 'location'
@@ -101,7 +101,7 @@ export function SiteHeader({ brand }: { brand: ReactNode }) {
               onClick={close}
               aria-current={
                 pathname === item.href ||
-                (item.href === '/servicos' && pathname.startsWith('/servicos/'))
+                ((item.href === '/servicos' || item.href === '/formacao') && pathname.startsWith(`${item.href}/`))
                   ? 'page'
                   : pathname === '/' && active === item.href
                     ? 'location'

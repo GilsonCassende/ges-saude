@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-05T20:48:01.711Z",
+  "database": "ges_saude",
+  "counts": {
+    "users": 0,
+    "pages": 1,
+    "media": 0,
+    "services": 7,
+    "_pages_v": 15,
+    "_services_v": 16
+  },
+  "originalHistoryUnchanged": true,
+  "historyHashes": {
+    "versions": "80d96fc8ec5936adad2d8529944a78f647a8c7bc875cd27a284e2b47890c55db",
+    "values": "79911954de535d1b9336feb1d8ef8d54e948f48352745ad774c2e96d524dcc24",
+    "indicators": "86c285f8a125b473988be959e9ce8872ad8dea3cc81dc3fee628e7b6c3eb963c"
+  },
+  "officialServiceContentAndRelationsRestored": true,
+  "exactLegalDataAndQualityPolicy": true,
+  "noTemporaryAccountsOrDocuments": true,
+  "originalBriefingUnchanged": true,
+  "briefingSHA256": "4744a82d1ce74c3944d317f033f51cadde2385b3218a70a1bc8c118cd407dc66",
+  "limits": "Compara o histórico institucional anterior aos ensaios por hash, os conteúdos actuais com as fontes estruturadas e a ausência de resíduos. Não constitui auditoria de toda a informação da base."
+}

@@ -32,7 +32,12 @@
     "content:integrate": "node --env-file=.env --import tsx scripts/integrate-institutional.ts",
     "test:institutional-access": "node --env-file=.env --import tsx scripts/test-institutional-access.ts",
     "services:integrate": "node --env-file=.env --import tsx scripts/integrate-services.ts",
-    "test:services-access": "node --env-file=.env --import tsx scripts/test-services-access.ts"
+    "test:services-access": "node --env-file=.env --import tsx scripts/test-services-access.ts",
+    "audit:services:performance": "node scripts/audit-services-performance.mjs",
+    "audit:services:package": "node --env-file=.env scripts/package-services-audit.mjs",
+    "academy:integrate": "NODE_ENV=production node --env-file=.env --import tsx scripts/integrate-academy.ts",
+    "test:academy-access": "node scripts/academy-environment.mjs access",
+    "test:academy:e2e": "node scripts/academy-environment.mjs e2e tests/e2e/academy.spec.ts"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.94.2",

@@ -143,7 +143,7 @@ export default async function ServicePage({ params }: Props) {
                 <Link href={`/servicos/${r.slug}`} key={r.slug}>
                   <h3>
                     {r.name}
-                    <span aria-hidden="true"> ↗</span>
+                    <span aria-hidden="true">{'\u00a0↗'}</span>
                   </h3>
                   <p>{r.summary}</p>
                 </Link>
@@ -155,6 +155,7 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </section>
       )}
+      {service.slug === 'formacao-e-capacitacao' && <section className="section"><div className="container"><p className="eyebrow">Academia Ges-Saúde</p><h2>Conheça a nossa área de formação.</h2><Link className="text-link" href="/formacao">Programas e calendário de formações ↗</Link></div></section>}
       <ServiceContact />
     </article>
   )

@@ -35,6 +35,7 @@ export const Services: CollectionConfig = {
     readVersions: isStaff,
     read: publicRead,
   },
+  defaultSort: 'order',
   versions: { drafts: true, maxPerDoc: 30 },
   hooks: {
     beforeChange: [

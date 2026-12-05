@@ -1,0 +1,13 @@
+{
+  "target": "ges_saude",
+  "courses": 6,
+  "publishedCourses": 0,
+  "privatePendingDrafts": 6,
+  "editions": 0,
+  "users": 0,
+  "services": 7,
+  "institutionalVersions": 15,
+  "serviceVersions": 16,
+  "historicalOnly": true,
+  "noSyntheticContentOrAccounts": true
+}

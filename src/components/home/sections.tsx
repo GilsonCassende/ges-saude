@@ -156,8 +156,8 @@ export function Training() {
             Conhecimento aplicado aos desafios da gestão e da prática em saúde. Formação para
             profissionais e equipas, com atenção às necessidades de cada instituição.
           </p>
-          <ActionLink href="#contactos" secondary>
-            Informação sobre formação
+          <ActionLink href="/formacao" secondary>
+            Conhecer a Academia
           </ActionLink>
         </div>
         <div className="training-content">
@@ -213,9 +213,9 @@ export function Contact() {
               Conheça as áreas de formação e encontre os temas relevantes para a sua prática
               profissional.
             </p>
-            <a className="text-link" href="#formacao">
+            <Link className="text-link" href="/formacao">
               Conhecer as áreas de formação
-            </a>
+            </Link>
           </div>
         </div>
       </div>

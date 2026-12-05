@@ -71,6 +71,8 @@ export interface Config {
     media: Media;
     pages: Page;
     services: Service;
+    courses: Course;
+    'course-editions': CourseEdition;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -82,6 +84,8 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     services: ServicesSelect<false> | ServicesSelect<true>;
+    courses: CoursesSelect<false> | CoursesSelect<true>;
+    'course-editions': CourseEditionsSelect<false> | CourseEditionsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -338,6 +342,117 @@ export interface Service {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * Programas pedagógicos. Referências históricas permanecem privadas até validação. Sem inscrições públicas.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "courses".
+ */
+export interface Course {
+  id: number;
+  name: string;
+  slug: string;
+  area?: ('management' | 'quality' | 'safety' | 'organization' | 'nursing') | null;
+  summary?: string | null;
+  description?: string | null;
+  images?: (number | Media)[] | null;
+  objectives?: string | null;
+  competencies?: string | null;
+  audience?: string | null;
+  prerequisites?: string | null;
+  modules?:
+    | {
+        title: string;
+        content?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  hours?: number | null;
+  methodology?: string | null;
+  modalities?: ('presential' | 'online' | 'hybrid')[] | null;
+  certification?: string | null;
+  trainingEntity?: string | null;
+  faqs?:
+    | {
+        question: string;
+        answer: string;
+        id?: string | null;
+      }[]
+    | null;
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+  };
+  visibility: 'private' | 'public' | 'archived';
+  approval: 'pending' | 'approved';
+  provenance?: {
+    sourceReference?: string | null;
+    approvalEvidence?: string | null;
+    importKey?: string | null;
+  };
+  internalNotes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * Calendário e condições por edição. Publicação e período de inscrição são independentes. A recolha pública permanece desactivada.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "course-editions".
+ */
+export interface CourseEdition {
+  id: number;
+  name: string;
+  course: number | Course;
+  startsAt?: string | null;
+  endsAt?: string | null;
+  /**
+   * Indique explicitamente o fuso aplicável, incluindo em formações online.
+   */
+  schedule?: string | null;
+  modality?: ('presential' | 'online' | 'hybrid') | null;
+  /**
+   * Nunca inserir links privados de acesso às aulas ou credenciais.
+   */
+  location?: string | null;
+  trainers?:
+    | {
+        name: string;
+        biography?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  registrationOpensAt?: string | null;
+  registrationDeadline?: string | null;
+  capacity?: number | null;
+  /**
+   * Não constitui uma inscrição. Futuro controlo transaccional depende da activação aprovada.
+   */
+  confirmedSeats?: number | null;
+  investment?: number | null;
+  registrationFee?: number | null;
+  /**
+   * Privilegiar AOA. Sem valor comercial predefinido.
+   */
+  currency?: ('AOA' | 'EUR' | 'USD') | null;
+  paymentTerms?: string | null;
+  participationTerms?: string | null;
+  cancellationPolicy?: string | null;
+  operationalState: 'planned' | 'open' | 'closed' | 'running' | 'completed' | 'cancelled';
+  availability?: string | null;
+  visibility: 'private' | 'public' | 'archived';
+  approval: 'pending' | 'approved';
+  provenance?: {
+    sourceReference?: string | null;
+    approvalEvidence?: string | null;
+    importKey?: string | null;
+  };
+  internalNotes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-kv".
  */
@@ -376,6 +491,14 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'services';
         value: number | Service;
+      } | null)
+    | ({
+        relationTo: 'courses';
+        value: number | Course;
+      } | null)
+    | ({
+        relationTo: 'course-editions';
+        value: number | CourseEdition;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -614,6 +737,105 @@ export interface ServicesSelect<T extends boolean = true> {
         title?: T;
         description?: T;
       };
+  approval?: T;
+  provenance?:
+    | T
+    | {
+        sourceReference?: T;
+        approvalEvidence?: T;
+        importKey?: T;
+      };
+  internalNotes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "courses_select".
+ */
+export interface CoursesSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  area?: T;
+  summary?: T;
+  description?: T;
+  images?: T;
+  objectives?: T;
+  competencies?: T;
+  audience?: T;
+  prerequisites?: T;
+  modules?:
+    | T
+    | {
+        title?: T;
+        content?: T;
+        id?: T;
+      };
+  hours?: T;
+  methodology?: T;
+  modalities?: T;
+  certification?: T;
+  trainingEntity?: T;
+  faqs?:
+    | T
+    | {
+        question?: T;
+        answer?: T;
+        id?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+      };
+  visibility?: T;
+  approval?: T;
+  provenance?:
+    | T
+    | {
+        sourceReference?: T;
+        approvalEvidence?: T;
+        importKey?: T;
+      };
+  internalNotes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "course-editions_select".
+ */
+export interface CourseEditionsSelect<T extends boolean = true> {
+  name?: T;
+  course?: T;
+  startsAt?: T;
+  endsAt?: T;
+  schedule?: T;
+  modality?: T;
+  location?: T;
+  trainers?:
+    | T
+    | {
+        name?: T;
+        biography?: T;
+        id?: T;
+      };
+  registrationOpensAt?: T;
+  registrationDeadline?: T;
+  capacity?: T;
+  confirmedSeats?: T;
+  investment?: T;
+  registrationFee?: T;
+  currency?: T;
+  paymentTerms?: T;
+  participationTerms?: T;
+  cancellationPolicy?: T;
+  operationalState?: T;
+  availability?: T;
+  visibility?: T;
   approval?: T;
   provenance?:
     | T

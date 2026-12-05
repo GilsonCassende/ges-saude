@@ -1,8 +1,10 @@
 # GES-SAÚDE | Especificação funcional
 
-Versão: 0.5 | Data: 04/12/2026 | Estado: recorte técnico local autorizado na secção 11; âmbito de lançamento integral pendente.
+Versão: 0.6 | Data: 05/12/2026 | Estado: recorte técnico local autorizado na secção 11; âmbito de lançamento integral pendente.
 
-Actualização vigente de 04/12/2026: área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
+Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+
+Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
 Convenções F/V/B/R/P/D/U, requisitos B01-B16, pendências V01-V14 e decisões D01-D10: [Documento mestre](DOCUMENTO-MESTRE.md). Fonte: briefing v1.0, pp. 2-8. O recorte técnico autorizado consta da secção 11. As restantes páginas e comportamentos propostos não estão automaticamente autorizados nesta intervenção.
 
@@ -204,3 +206,8 @@ Aceitação do recorte: navegação para destinos existentes, texto oficial inte
 ## 14. Serviços e adenda autorizados (04/12/2026)
 
 Âmbito e autoridade no documento mestre, secção 16. Rotas locais `/servicos` e `/servicos/{slug}` com sete áreas, breadcrumbs, descrição, necessidades, intervenções, benefícios potenciais, método, conteúdo específico, relações e encaminhamento para a informação de contacto funcional. Homepage e catálogo usam a colecção `services`, sem fallback estático a conteúdo retirado. Navegação e estados activos incluem os serviços. Política integral de 04/12 substitui a anterior, em sete compromissos. Denominação, NIF e matrícula vêm da fonte institucional comum no CMS e são apresentados no rodapé e Sobre nós. Sem páginas legais incompletas, formulários fictícios ou oferta activa inferida.
+
+
+## 15. Academia autorizada (05/12/2026)
+
+O pedido registado no Documento mestre, secção 17, autoriza agora a implementação local de cursos, edições e calendário. `/formacao`, `/formacao/{slug}` e `/formacao/calendario` estão implementadas. Campos pedagógicos opcionais são omitidos quando ausentes; pesquisa/filtros e paginação surgem quando existem conteúdos públicos. As seis referências históricas ficam em rascunho privado. Publicação exige aprovação administrativa e proveniência. Recolha de inscrições expressamente desactivada. Regras, operação e preparação futura em [Academia — operação](ACADEMIA-OPERACAO.md). As propostas anteriores incompatíveis com este recorte ficam históricas; restantes pendências mantêm-se.

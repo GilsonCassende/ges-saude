@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test'
 import { randomBytes } from 'node:crypto'
 import fs from 'node:fs/promises'
+import { isDeepStrictEqual } from 'node:util'
 
 // Nenhuma password, cookie ou request autenticado em traces/capturas.
 test.use({ trace: 'off', screenshot: 'off' })
@@ -84,7 +85,10 @@ test('CMS: rascunho, publicação real e propagação partilhada', async ({ page
     ] as const) {
       const field = page.getByLabel(label, { exact: true })
       await field.scrollIntoViewIfNeeded()
-      await field.locator('..').locator('..').screenshot({ path: `${folder}/admin-campo-${name}.png` })
+      await field
+        .locator('..')
+        .locator('..')
+        .screenshot({ path: `${folder}/admin-campo-${name}.png` })
     }
     for (const width of [768, 390, 360]) {
       await page.setViewportSize({ width, height: width < 640 ? 844 : 1000 })
@@ -99,13 +103,25 @@ test('CMS: rascunho, publicação real e propagação partilhada', async ({ page
     const { id, createdAt, updatedAt, ...data } = original
     void createdAt
     void updatedAt
-    await payload.update({
+    const latest = await payload.findByID({
       collection: 'pages',
       id,
+      draft: true,
       user,
       overrideAccess: false,
-      data: { ...data, _status: 'published' },
     })
+    if (
+      latest._status !== 'published' ||
+      !isDeepStrictEqual(latest.institutional, original.institutional)
+    ) {
+      await payload.update({
+        collection: 'pages',
+        id,
+        user,
+        overrideAccess: false,
+        data: { ...data, _status: 'published' },
+      })
+    }
     await payload.delete({ collection: 'users', id: admin.id, overrideAccess: true })
     await payload.destroy()
   }

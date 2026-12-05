@@ -7,6 +7,8 @@ import sharp from 'sharp'
 import { Users } from './cms/collections/Users'
 import { Media } from './cms/collections/Media'
 import { Services } from './cms/collections/Services'
+import { Courses } from './cms/collections/Courses'
+import { CourseEditions } from './cms/collections/CourseEditions'
 import { Pages } from './cms/collections/Pages'
 import { Institution } from './cms/globals/Institution'
 import { getServerEnvironment } from './config/environment'
@@ -29,7 +31,7 @@ export default buildConfig({
       },
     },
   },
-  collections: [Users, Media, Pages, Services],
+  collections: [Users, Media, Pages, Services, Courses, CourseEditions],
   globals: [Institution],
   db: postgresAdapter({
     pool: {

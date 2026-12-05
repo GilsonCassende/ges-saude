@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-12-05T20:53:06.766849+00:00",
+  "method": "Inspecção visual pelo agente através de imagens reais do Chrome; conjuntos completos em três larguras, aberturas e capturas individuais. Complementa os testes automatizados; não equivale a aprovação artística institucional.",
+  "servicePageCaptures": [
+    "capturas/servicos-1440.png",
+    "capturas/servicos-gestao-e-administracao-em-saude-1440.png",
+    "capturas/servicos-sistemas-de-gestao-da-qualidade-1440.png",
+    "capturas/servicos-auditoria-e-avaliacao-1440.png",
+    "capturas/servicos-qualidade-assistencial-e-seguranca-do-paciente-1440.png",
+    "capturas/servicos-formacao-e-capacitacao-1440.png",
+    "capturas/servicos-processos-protocolos-e-indicadores-1440.png",
+    "capturas/servicos-eventos-tecnicos-e-cientificos-1440.png",
+    "capturas/servicos-768.png",
+    "capturas/servicos-gestao-e-administracao-em-saude-768.png",
+    "capturas/servicos-sistemas-de-gestao-da-qualidade-768.png",
+    "capturas/servicos-auditoria-e-avaliacao-768.png",
+    "capturas/servicos-qualidade-assistencial-e-seguranca-do-paciente-768.png",
+    "capturas/servicos-formacao-e-capacitacao-768.png",
+    "capturas/servicos-processos-protocolos-e-indicadores-768.png",
+    "capturas/servicos-eventos-tecnicos-e-cientificos-768.png",
+    "capturas/servicos-390.png",
+    "capturas/servicos-gestao-e-administracao-em-saude-390.png",
+    "capturas/servicos-sistemas-de-gestao-da-qualidade-390.png",
+    "capturas/servicos-auditoria-e-avaliacao-390.png",
+    "capturas/servicos-qualidade-assistencial-e-seguranca-do-paciente-390.png",
+    "capturas/servicos-formacao-e-capacitacao-390.png",
+    "capturas/servicos-processos-protocolos-e-indicadores-390.png",
+    "capturas/servicos-eventos-tecnicos-e-cientificos-390.png"
+  ],
+  "additionalInspectedCaptures": [
+    "capturas/foco-formacao-390.png",
+    "capturas/politica-da-qualidade-1440.png",
+    "capturas/sobre-390.png",
+    "capturas/rodape-390.png",
+    "capturas/admin-painel-1440.png",
+    "capturas/admin-servicos-lista-1440.png",
+    "capturas/admin-servico-390.png",
+    "capturas/admin-campo-nif.png",
+    "capturas/admin-campo-matricula.png",
+    "capturas/home-servicos-1440.png",
+    "capturas/navegacao-servicos-1440.png"
+  ],
+  "reviewSheets": [
+    "capturas/revisao/servicos-conjunto-1440.png",
+    "capturas/revisao/servicos-conjunto-768.png",
+    "capturas/revisao/servicos-conjunto-390.png"
+  ],
+  "observations": [
+    "Hierarquia editorial e três composições de serviço coerentes; sem fotografia fictícia ou espaços reservados.",
+    "Reflow contínuo em tablet/mobile; navegação, conteúdo, métodos, relações e rodapé presentes.",
+    "Seta ligada à última palavra dos títulos, incluindo Processos, Protocolos e Indicadores.",
+    "Foco claro de teclado visível no fundo escuro de Formação.",
+    "Sete compromissos documentais e dados legais legíveis; NIF e matrícula confirmados nos campos administrativos.",
+    "CMS ordenado com sete serviços; edição mobile sem overflow medido."
+  ],
+  "captureNote": "Capturas isoladas #servicos da homepage ocultam temporariamente o cabeçalho sticky apenas durante a captura para evitar sobreposição. Navegação e páginas completas são capturadas sem essa alteração.",
+  "limits": "Emulação de viewport no Chrome; sem dispositivos físicos, outros motores ou tecnologia assistiva. Aceite artístico final reservado ao responsável e à empresa."
+}

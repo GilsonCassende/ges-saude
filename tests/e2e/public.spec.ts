@@ -126,7 +126,7 @@ test('menu móvel: foco, Escape e navegação', async ({ page }) => {
     .getByRole('navigation', { name: 'Navegação móvel' })
     .getByRole('link', { name: 'Formação', exact: true })
     .click()
-  await expect(page).toHaveURL(/#formacao$/)
+  await expect(page).toHaveURL(/\/formacao$/)
   await expect(page.getByRole('dialog')).not.toBeVisible()
 })
 

@@ -2342,3 +2342,115 @@ body:has(.mobile-menu[open]) {
 .footer-bottom .footer-legal p {
   display: block;
 }
+
+/* O foco deve manter contraste nas superfícies institucionais escuras. */
+.service-overview-method :focus-visible,
+.service-method :focus-visible,
+.service-learning .service-opening :focus-visible {
+  outline-color: #75e1ce;
+}
+
+/* Academia: extensão editorial V4, sem um segundo sistema visual. */
+.academy-opening { background: var(--color-soft); padding-bottom: 0; }
+.academy-opening .eyebrow, .academy-course-opening .eyebrow { margin-bottom: 2rem; }
+.academy-opening-grid { display: grid; grid-template-columns: 7fr 4fr; gap: clamp(2rem, 5vw, 6rem); align-items: end; }
+.academy-opening h1, .academy-calendar-opening h1 { font-size: clamp(2.75rem, 5.7vw, 5.25rem); max-width: 55rem; }
+.academy-opening h1 em, .academy-calendar-opening h1 em { font-family: var(--font-editorial), Georgia, serif; font-weight: 400; letter-spacing: -.025em; }
+.academy-opening-grid > div > p, .academy-opening-grid > p { font-size: 1.1rem; color: var(--text-secondary); }
+.academy-opening-grid .text-link { margin-top: 1.25rem; }
+.academy-index { display: flex; flex-wrap: wrap; gap: .5rem 2rem; border-top: 1px solid var(--border); margin-top: 3.5rem; padding-block: 1.25rem; font-size: .85rem; font-weight: 650; }
+.academy-index a { padding-block: .4rem; }
+.academy-two-columns { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(2rem, 7vw, 8rem); }
+.academy-two-columns .eyebrow { margin-bottom: 1rem; }
+.academy-two-columns h2 + p { margin-top: 1.5rem; color: var(--text-secondary); }
+.academy-area-list { margin: 0; }
+.academy-area-list > div { padding-block: 1.25rem; border-top: 1px solid var(--border); }
+.academy-area-list > div:first-child { padding-top: 0; border: 0; }
+.academy-area-list dt { font-size: 1.2rem; font-weight: 650; }
+.academy-area-list dd { margin: .35rem 0 0; color: var(--text-secondary); }
+.academy-catalogue, .academy-course-editions { background: var(--color-soft); }
+.academy-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2.5rem; }
+.academy-section-heading .eyebrow { margin-bottom: 1rem; }
+.academy-empty { max-width: 53rem; padding: clamp(1.5rem, 3vw, 3rem); border-left: 3px solid var(--color-brand); background: white; }
+.academy-empty h3 { font-size: 1.3rem; margin-bottom: 1rem; }
+.academy-empty p + p { margin-top: 1rem; }
+.academy-empty .text-link { margin-top: 1.25rem; }
+.academy-tailored { background: var(--deep-brand); color: white; }
+.academy-tailored .eyebrow { color: #8fe2d3; }
+.academy-tailored .text-link { display: flex; color: white; width: fit-content; margin-top: 1rem; }
+.academy-tailored .text-link:focus-visible { outline-color: #8fe2d3; }
+.academy-tailored p + p { margin-top: 1.25rem; color: #d9e1ea; }
+.academy-filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1.25rem; padding-block: 1.5rem; border-block: 1px solid var(--border); align-items: end; }
+.academy-filters > div { min-width: 0; }
+.academy-filters label { display: block; font-weight: 650; font-size: .82rem; margin-bottom: .5rem; }
+.academy-filters input, .academy-filters select { width: 100%; min-height: 48px; min-width: 0; border: 1px solid #8d98aa; border-radius: 2px; padding: .65rem .7rem; background: white; color: var(--text); }
+.academy-filters .button { width: fit-content; min-width: 10rem; }
+.academy-result-count { margin-block: 1.5rem; color: var(--text-secondary); font-size: .9rem; }
+.academy-programmes article { display: grid; grid-template-columns: 2fr 6fr 2fr; gap: 2rem; border-top: 1px solid var(--border); padding-block: 2rem; }
+.academy-programmes h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); margin-bottom: .75rem; }
+.academy-programmes h3 a { text-decoration: none; }
+.academy-programmes h3 a:hover { text-decoration: underline; }
+.academy-programmes article > div > p { color: var(--text-secondary); }
+.academy-programme-meta { font-size: .85rem; color: var(--color-brand); }
+.academy-pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+.academy-calendar-opening { background: var(--color-soft); }
+.academy-calendar-opening .eyebrow { margin-block: 2rem 1.5rem; }
+.academy-calendar-opening h1 + p { margin-top: 2rem; max-width: 42rem; color: var(--text-secondary); }
+.academy-editions { list-style: none; margin: 0; padding: 0; }
+.academy-edition { display: grid; grid-template-columns: 3fr 8fr; gap: 3rem; padding-block: 2rem; border-top: 1px solid var(--border); }
+.academy-edition-date { display: flex; flex-direction: column; gap: .3rem; font-size: .9rem; }
+.academy-edition-date time { font-size: 1.2rem; font-weight: 650; color: var(--color-brand); }
+.academy-edition-date > span { color: var(--text-secondary); }
+.academy-edition-main h2 { font-size: 1.6rem; line-height: 1.35; margin-bottom: .5rem; }
+.academy-edition-main h3 { font-size: 1rem; }
+.academy-state { color: var(--color-accent-ink); font-weight: 700; margin-block: .75rem; }
+.academy-conditions { margin-top: 1.25rem; border-top: 1px solid var(--border); }
+.academy-conditions summary, .academy-faq summary { padding-block: 1rem; font-weight: 650; }
+.academy-conditions p { margin-bottom: .75rem; white-space: pre-line; }
+.academy-channel, .academy-registration-note { color: var(--text-secondary); font-size: .9rem; max-width: 50rem; margin-top: 1.5rem; }
+.academy-registration-note { border-top: 1px solid var(--border); padding-top: 1.5rem; }
+.academy-course-opening { background: var(--color-soft); }
+.academy-course-opening .breadcrumb { margin-bottom: 2.5rem; }
+.academy-course-opening h1 { font-size: clamp(2.25rem, 4vw, 3.75rem); }
+.academy-course-facts { display: flex; flex-wrap: wrap; gap: 2rem 4rem; border-top: 1px solid var(--border); padding-top: 2rem; margin-top: 2.5rem; }
+.academy-course-facts dt { font-size: .8rem; color: var(--text-secondary); }
+.academy-course-facts dd { margin: .3rem 0 0; font-weight: 650; }
+.academy-course-grid { display: grid; grid-template-columns: 3fr 8fr; gap: 4rem; }
+.academy-course-grid aside nav { display: flex; flex-direction: column; gap: .75rem; margin-top: 1rem; font-size: .9rem; }
+.academy-course-text { margin-bottom: 3rem; max-width: 52rem; }
+.academy-course-text > h2 { font-size: 1.8rem; margin-bottom: 1.25rem; }
+.academy-course-text > p:not(.eyebrow) { white-space: pre-line; color: var(--text-secondary); }
+.academy-course-text p + p { margin-top: 1rem; }
+.academy-modules { list-style: none; padding: 0; margin: 2rem 0 0; }
+.academy-modules li { display: flex; gap: 1.5rem; padding-block: 1.5rem; border-top: 1px solid var(--border); }
+.academy-modules li > span { font-family: var(--font-editorial), Georgia, serif; color: var(--color-brand); font-size: 2rem; line-height: 1.3; }
+.academy-modules p { margin-top: .5rem; white-space: pre-line; }
+.academy-faq details { border-bottom: 1px solid var(--border); }
+.academy-faq details p { margin-bottom: 1.5rem; }
+.academy-photo { margin: 0 0 2rem; }
+.academy-photo img { width: 100%; height: auto; }
+.academy-photo figcaption { font-size: .8rem; color: var(--text-secondary); }
+@media (max-width: 1023px) {
+  .academy-opening-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .academy-opening-grid > div, .academy-opening-grid > p { max-width: 40rem; }
+  .academy-programmes article { grid-template-columns: 1fr 3fr; }
+  .academy-programme-meta { grid-column: 2; }
+  .academy-filters { grid-template-columns: 1fr 1fr; }
+  .academy-course-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .academy-course-grid aside nav { flex-direction: row; flex-wrap: wrap; gap: .75rem 1.5rem; }
+}
+@media (max-width: 639px) {
+  .academy-two-columns, .academy-edition { grid-template-columns: 1fr; gap: 2rem; }
+  .academy-opening h1, .academy-calendar-opening h1 { font-size: clamp(2.45rem, 10vw, 3.5rem); }
+  .academy-index { margin-top: 2rem; gap: .25rem 1.25rem; }
+  .academy-section-heading { display: block; }
+  .academy-section-heading > .text-link { margin-top: 1rem; }
+  .academy-filters { grid-template-columns: 1fr; }
+  .academy-programmes article { grid-template-columns: 1fr; gap: .8rem; }
+  .academy-programme-meta { grid-column: auto; }
+  .academy-edition { gap: 1rem; }
+  .academy-edition-date { padding-left: 1rem; border-left: 2px solid var(--color-brand); }
+  .academy-course-facts { gap: 1.5rem; flex-direction: column; }
+}
+
+.academy-course-opening .breadcrumb a, .academy-calendar-opening .breadcrumb a { min-height: 24px; display: inline-flex; align-items: center; }
