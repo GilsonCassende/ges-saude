@@ -1,0 +1,12 @@
+{
+  "database": "ges_saude_institutional_restore_test",
+  "steps": [
+    "Restauro de backup numa base isolada",
+    "Migração aditiva aplicada",
+    "Reversão da expansão apenas na cópia descartável",
+    "Criação de página sintética no schema anterior",
+    "Reaplicação da migração",
+    "Comparação integral dos campos anteriores"
+  ],
+  "preserved": true
+}

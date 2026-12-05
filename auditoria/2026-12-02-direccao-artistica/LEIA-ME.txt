@@ -1,0 +1,7 @@
+GES-SAÚDE | Revisão artística e frontend | 02/12/2026
+
+Abra RELATORIO-INTERVENCAO.md para decisões, resultados, comparação e comandos.
+As pastas antes/ e capturas/ contêm 36 imagens públicas reais.
+verificacoes/ contém resultados sanitizados e medições locais.
+Imagens administrativas, logs privados, credenciais, dados internos e código de ambiente foram excluídos.
+A aprovação artística e a autorização de publicação permanecem com o responsável e a empresa.

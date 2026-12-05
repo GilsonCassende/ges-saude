@@ -1,0 +1,150 @@
+{
+  "source": "referencias/identidade-visual/GES-SAÚDE/GES - SAUDE primeira opção transparente.png",
+  "archive": {
+    "file": "referencias/GES-SAÚDE-Logo (1).zip",
+    "bytes": 24147605,
+    "sha256": "3b29227c2ddce04e0f102489c7dae728e879d624fbdeacaef23872ea2676a944"
+  },
+  "processing": "Redimensionamento proporcional lossless; símbolo recortado em faixa transparente; originais intactos; sem vectorização raster. Curvas SVG extraídas separadamente do PDF oficial.",
+  "symbolBox": {
+    "left": 0,
+    "top": 0,
+    "width": 758,
+    "height": 899
+  },
+  "originals": [
+    {
+      "file": "GES - SAUDE .pdf",
+      "bytes": 22816885,
+      "sha256": "cd9fddd04a870e098bbbc4621ae1d1721c8a8afb5b7c9af3100ba25d9c1e4a49"
+    },
+    {
+      "file": "GES - SAUDE 1.png",
+      "bytes": 74441,
+      "sha256": "f942d053543b9e535788e27a811e442286c9d24ada7f9470be143ff17b1104f5"
+    },
+    {
+      "file": "GES - SAUDE 2.png",
+      "bytes": 68939,
+      "sha256": "22afe4c0d4035eec761554273790aa216378bfa71d0af6c8bd6233a0b714af74"
+    },
+    {
+      "file": "GES - SAUDE 3.png",
+      "bytes": 74441,
+      "sha256": "ea8a8bbebf3d4ad4e11a9d24d41b7071b05a1aac66445605800c78f3ab2e8604"
+    },
+    {
+      "file": "GES - SAUDE 4.png",
+      "bytes": 89496,
+      "sha256": "71027d9acd57f8346468f4dd4ec3ac6c995b79841dfca7fc944d4acc7d5c276f"
+    },
+    {
+      "file": "GES - SAUDE 5.png",
+      "bytes": 81726,
+      "sha256": "b22a24ed8c2ee416fd616d48ccaf0908e774f9681f711a464a1497c1a6c956c2"
+    },
+    {
+      "file": "GES - SAUDE 6.png",
+      "bytes": 89109,
+      "sha256": "5a0c3314f5245e8ae856bda55d0f678344b4de26f8f3b2734985f270cc8ebe72"
+    },
+    {
+      "file": "GES - SAUDE 7.png",
+      "bytes": 91450,
+      "sha256": "8d9abb2f14864403fd689920a77be2cc26bd8a506cd22115d74153a0ca7605ce"
+    },
+    {
+      "file": "GES - SAUDE 8.png",
+      "bytes": 83720,
+      "sha256": "fdeae5afc424ba8c289660b8eaf9f008fd78c4f8be2ba1706a81ded9ae951162"
+    },
+    {
+      "file": "GES - SAUDE 9.png",
+      "bytes": 89860,
+      "sha256": "7619dab8de4719f30d6625a284e03dcab155310a957f52ea971c5234c1867fed"
+    },
+    {
+      "file": "GES - SAUDE primeira opção transparente.png",
+      "bytes": 183931,
+      "sha256": "56270d23a8035180dd91d15c108bfba7f90f3c59d0af3060ad2b03fdcc3c4642"
+    },
+    {
+      "file": "GES - SAUDE segunda opção transparente.png",
+      "bytes": 273442,
+      "sha256": "3575d3daf82a3b922b0335966936472caf3b9958c5c2a5b2c5e429a79737463c"
+    },
+    {
+      "file": "GES - SAUDE terceira opção transparente.png",
+      "bytes": 312869,
+      "sha256": "70610f87a9f5dfb2aa8dedbea3be1235e5039c1575da72121c03b65e8798af7d"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "icon-180.png",
+      "bytes": 14030,
+      "width": 180,
+      "height": 180
+    },
+    {
+      "file": "icon-192.png",
+      "bytes": 15151,
+      "width": 192,
+      "height": 192
+    },
+    {
+      "file": "icon-32.png",
+      "bytes": 1334,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icon-512.png",
+      "bytes": 56238,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "file": "logo-footer.webp",
+      "bytes": 33458,
+      "width": 640,
+      "height": 201
+    },
+    {
+      "file": "logo-from-pdf.svg",
+      "bytes": 33034,
+      "width": 528,
+      "height": 168
+    },
+    {
+      "file": "logo-header.webp",
+      "bytes": 33874,
+      "width": 720,
+      "height": 227
+    },
+    {
+      "file": "logo-mobile.webp",
+      "bytes": 21910,
+      "width": 480,
+      "height": 151
+    },
+    {
+      "file": "open-graph.png",
+      "bytes": 74058,
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "symbol-from-pdf.svg",
+      "bytes": 1519,
+      "width": 144,
+      "height": 168
+    },
+    {
+      "file": "symbol.webp",
+      "bytes": 53818,
+      "width": 506,
+      "height": 600
+    }
+  ]
+}

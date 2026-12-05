@@ -1,0 +1,433 @@
+{
+  "config": {
+    "argv": [
+      "/home/gilson/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/home/gilson/Documentos/Projeto Bilionario/ges-saude/node_modules/@playwright/test/cli.js",
+      "test",
+      "tests/e2e/services.spec.ts",
+      "--grep",
+      "1440px"
+    ],
+    "configFile": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/playwright.config.ts",
+    "rootDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+        "snapshotDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "headless": true,
+          "launchOptions": {
+            "executablePath": "/usr/bin/google-chrome",
+            "args": [
+              "--disable-dev-shm-usage"
+            ]
+          },
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "auditoria/2026-12-04-servicos/verificacoes/playwright-primeira.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "services.spec.ts",
+      "file": "services.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "/servicos: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 40143,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Serviços especializados\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    21 × locator resolved to <title>Serviços especializados | Ges-Saúde</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Serviços especializados\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    21 × locator resolved to <title>Serviços especializados | Ges-Saúde</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts:36:48",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                      "column": 48,
+                      "line": 36
+                    },
+                    "snippet": " \u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 35 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'head title'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(item\u001b[33m.\u001b[39mname)\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'link[rel=\"canonical\"]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\n \u001b[90m 38 |\u001b[39m         \u001b[32m'href'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 39 |\u001b[39m         \u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(route\u001b[33m,\u001b[39m \u001b[32m'http://localhost:3000'\u001b[39m)\u001b[33m.\u001b[39mhref\u001b[33m,\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                        "column": 48,
+                        "line": 36
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Serviços especializados\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    21 × locator resolved to <title>Serviços especializados | Ges-Saúde</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  34 |       await expect(page.locator('h1')).toHaveCount(1)\n  35 |       await expect(page.locator('h1')).toBeVisible()\n> 36 |       await expect(page.locator('head title')).toContainText(item.name)\n     |                                                ^\n  37 |       await expect(page.locator('link[rel=\"canonical\"]')).toHaveAttribute(\n  38 |         'href',\n  39 |         new URL(route, 'http://localhost:3000').href,\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts:36:48"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T22:10:00.765Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/services--servicos-conteúd-e4352-sibilidade-e-captura-1440px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/services--servicos-conteúd-e4352-sibilidade-e-captura-1440px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                    "column": 48,
+                    "line": 36
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a6146cef71e816805252-247b6ba2bb30458edc68",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "title": "/servicos/gestao-e-administracao-em-saude: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 22406,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Consultoria em Gestão e Administração em Saúde\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    20 × locator resolved to <title>Consultoria em Gestão e Administração em Saúde | …</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Consultoria em Gestão e Administração em Saúde\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    20 × locator resolved to <title>Consultoria em Gestão e Administração em Saúde | …</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts:36:48",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                      "column": 48,
+                      "line": 36
+                    },
+                    "snippet": " \u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 35 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'head title'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(item\u001b[33m.\u001b[39mname)\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'link[rel=\"canonical\"]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\n \u001b[90m 38 |\u001b[39m         \u001b[32m'href'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 39 |\u001b[39m         \u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(route\u001b[33m,\u001b[39m \u001b[32m'http://localhost:3000'\u001b[39m)\u001b[33m.\u001b[39mhref\u001b[33m,\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                        "column": 48,
+                        "line": 36
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Consultoria em Gestão e Administração em Saúde\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    20 × locator resolved to <title>Consultoria em Gestão e Administração em Saúde | …</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  34 |       await expect(page.locator('h1')).toHaveCount(1)\n  35 |       await expect(page.locator('h1')).toBeVisible()\n> 36 |       await expect(page.locator('head title')).toContainText(item.name)\n     |                                                ^\n  37 |       await expect(page.locator('link[rel=\"canonical\"]')).toHaveAttribute(\n  38 |         'href',\n  39 |         new URL(route, 'http://localhost:3000').href,\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts:36:48"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T22:11:19.698Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/services--servicos-gestao--2fa4b-sibilidade-e-captura-1440px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/services--servicos-gestao--2fa4b-sibilidade-e-captura-1440px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                    "column": 48,
+                    "line": 36
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a6146cef71e816805252-327bb372b5ac0a3218cb",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "title": "/servicos/sistemas-de-gestao-da-qualidade: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 21580,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Sistemas de Gestão da Qualidade\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    20 × locator resolved to <title>Sistemas de Gestão da Qualidade | Ges-Saúde</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Sistemas de Gestão da Qualidade\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    20 × locator resolved to <title>Sistemas de Gestão da Qualidade | Ges-Saúde</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts:36:48",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                      "column": 48,
+                      "line": 36
+                    },
+                    "snippet": " \u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 35 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'head title'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(item\u001b[33m.\u001b[39mname)\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'link[rel=\"canonical\"]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\n \u001b[90m 38 |\u001b[39m         \u001b[32m'href'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 39 |\u001b[39m         \u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(route\u001b[33m,\u001b[39m \u001b[32m'http://localhost:3000'\u001b[39m)\u001b[33m.\u001b[39mhref\u001b[33m,\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                        "column": 48,
+                        "line": 36
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('head title')\nExpected substring: \u001b[32m\"Sistemas de Gestão da Qualidade\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('head title') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('head title')\u001b[22m\n\u001b[2m    20 × locator resolved to <title>Sistemas de Gestão da Qualidade | Ges-Saúde</title>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  34 |       await expect(page.locator('h1')).toHaveCount(1)\n  35 |       await expect(page.locator('h1')).toBeVisible()\n> 36 |       await expect(page.locator('head title')).toContainText(item.name)\n     |                                                ^\n  37 |       await expect(page.locator('link[rel=\"canonical\"]')).toHaveAttribute(\n  38 |         'href',\n  39 |         new URL(route, 'http://localhost:3000').href,\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts:36:48"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T22:11:51.631Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/services--servicos-sistema-e1a49-sibilidade-e-captura-1440px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/services--servicos-sistema-e1a49-sibilidade-e-captura-1440px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/services.spec.ts",
+                    "column": 48,
+                    "line": 36
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a6146cef71e816805252-b4b32780855b002c332b",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "title": "/servicos/auditoria-e-avaliacao: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a6146cef71e816805252-7b4dff329d1ca2718f6d",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "title": "/servicos/qualidade-assistencial-e-seguranca-do-paciente: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a6146cef71e816805252-e81bfbe923d95f907af4",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "title": "/servicos/formacao-e-capacitacao: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a6146cef71e816805252-3fc09d74ef9d48d7f83f",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "title": "/servicos/processos-protocolos-e-indicadores: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a6146cef71e816805252-f2f8918e8274a0dbcd4d",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "title": "/servicos/eventos-tecnicos-e-cientificos: conteúdo, SEO, acessibilidade e captura 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a6146cef71e816805252-2a1fa17bbfff1d43cb4b",
+          "file": "services.spec.ts",
+          "line": 16,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T22:09:55.820Z",
+    "duration": 141675.75400000002,
+    "expected": 0,
+    "skipped": 5,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

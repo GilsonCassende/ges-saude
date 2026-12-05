@@ -1,0 +1,126 @@
+{
+  "phase": "antes",
+  "conditions": "Build de produção local, Chrome headless, loopback, sem throttling; 5 contextos novos por largura, cache vazio; métricas de laboratório, sem INP/campo. layoutShiftSum é a soma dos eventos observados, sem normalização por janelas de sessão CLS.",
+  "results": [
+    {
+      "width": 1440,
+      "run": 1,
+      "ttfbMs": 341,
+      "domReadyMs": 990.3999999985099,
+      "loadMs": 2302.099999997765,
+      "lcp": 1564,
+      "transferredBytes": 298003,
+      "pageHeight": 4921,
+      "heroBottom": 912.140625,
+      "layoutShiftSum": 0.291
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "ttfbMs": 306.3999999985099,
+      "domReadyMs": 1024.800000000745,
+      "loadMs": 1943.5999999977648,
+      "lcp": 1572,
+      "transferredBytes": 289251,
+      "pageHeight": 4921,
+      "heroBottom": 912.140625,
+      "layoutShiftSum": 0.105
+    },
+    {
+      "width": 1440,
+      "run": 3,
+      "ttfbMs": 221.5,
+      "domReadyMs": 891.7999999970198,
+      "loadMs": 2059.7999999970198,
+      "lcp": 1740,
+      "transferredBytes": 298003,
+      "pageHeight": 4921,
+      "heroBottom": 912.140625,
+      "layoutShiftSum": 0.291
+    },
+    {
+      "width": 1440,
+      "run": 4,
+      "ttfbMs": 413,
+      "domReadyMs": 1042.3999999985099,
+      "loadMs": 2201.699999999255,
+      "lcp": 1540,
+      "transferredBytes": 298003,
+      "pageHeight": 4921,
+      "heroBottom": 912.140625,
+      "layoutShiftSum": 0.291
+    },
+    {
+      "width": 1440,
+      "run": 5,
+      "ttfbMs": 308.29999999701977,
+      "domReadyMs": 1074.3999999985099,
+      "loadMs": 1893.5,
+      "lcp": 2080,
+      "transferredBytes": 298003,
+      "pageHeight": 4921,
+      "heroBottom": 912.140625,
+      "layoutShiftSum": 0.291
+    },
+    {
+      "width": 390,
+      "run": 1,
+      "ttfbMs": 371.70000000298023,
+      "domReadyMs": 1060.5,
+      "loadMs": 1859.800000000745,
+      "lcp": 1452,
+      "transferredBytes": 311461,
+      "pageHeight": 6758,
+      "heroBottom": 1278.0625,
+      "layoutShiftSum": 0.29739336492890994
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "ttfbMs": 280.80000000074506,
+      "domReadyMs": 785.8000000007451,
+      "loadMs": 1754.300000000745,
+      "lcp": 1352,
+      "transferredBytes": 311461,
+      "pageHeight": 6758,
+      "heroBottom": 1278.0625,
+      "layoutShiftSum": 0.29739336492890994
+    },
+    {
+      "width": 390,
+      "run": 3,
+      "ttfbMs": 280.80000000074506,
+      "domReadyMs": 1070.9000000022352,
+      "loadMs": 1823.5,
+      "lcp": 1376,
+      "transferredBytes": 311461,
+      "pageHeight": 6758,
+      "heroBottom": 1278.0625,
+      "layoutShiftSum": 0
+    },
+    {
+      "width": 390,
+      "run": 4,
+      "ttfbMs": 268.0999999977648,
+      "domReadyMs": 1501,
+      "loadMs": 1504.5,
+      "lcp": 1900,
+      "transferredBytes": 311461,
+      "pageHeight": 6758,
+      "heroBottom": 1278.0625,
+      "layoutShiftSum": 0.29739336492890994
+    },
+    {
+      "width": 390,
+      "run": 5,
+      "ttfbMs": 252,
+      "domReadyMs": 604.1000000014901,
+      "loadMs": 1783.4000000022352,
+      "lcp": 996,
+      "transferredBytes": 311461,
+      "pageHeight": 6758,
+      "heroBottom": 1278.0625,
+      "layoutShiftSum": 0
+    }
+  ]
+}

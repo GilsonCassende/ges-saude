@@ -1,0 +1,1299 @@
+{
+  "config": {
+    "argv": [
+      "/home/gilson/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/home/gilson/Documentos/Projeto Bilionario/ges-saude/node_modules/@playwright/test/cli.js",
+      "test"
+    ],
+    "configFile": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/playwright.config.ts",
+    "rootDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+        "snapshotDir": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "headless": true,
+          "launchOptions": {
+            "executablePath": "/usr/bin/google-chrome",
+            "args": [
+              "--disable-dev-shm-usage"
+            ]
+          },
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "auditoria/2026-12-03-conteudos-institucionais/verificacoes/playwright.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "admin.spec.ts",
+      "file": "admin.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "autenticação administrativa e compatibilidade com a fonte institucional partilhada",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 67099,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:48:26.926Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d4043a9dd1ab94463227-6af3b3fcd185dad0ad0e",
+          "file": "admin.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "institutional-admin.spec.ts",
+      "file": "institutional-admin.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "CMS: rascunho, publicação real e propagação partilhada",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 67024,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:49:44.462Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef07e5cf0c89d77a19d9-9773a5c45af27377f595",
+          "file": "institutional-admin.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "institutional.spec.ts",
+      "file": "institutional.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "inicio: leitura, links, acessibilidade e captura a 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24829,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:50:56.854Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-15a8b0883eab8d770052",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "sobre: leitura, links, acessibilidade e captura a 1440px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12184,
+                  "error": {
+                    "message": "AggregateError: apiRequestContext.get: connect ECONNREFUSED ::1:3000\nconnect ECONNREFUSED 127.0.0.1:3000\nCall log:\n\u001b[2m  - → GET http://localhost:3000/sobre\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.65.2 (x64; linuxmint 22) node/24.22\u001b[22m\n\u001b[2m    - accept: */*\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n",
+                    "stack": "AggregateError: apiRequestContext.get: connect ECONNREFUSED ::1:3000\nconnect ECONNREFUSED 127.0.0.1:3000\nCall log:\n\u001b[2m  - → GET http://localhost:3000/sobre\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.65.2 (x64; linuxmint 22) node/24.22\u001b[22m\n\u001b[2m    - accept: */*\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\n    at apiRequestContext.get: connect ECONNREFUSED ::1:3000\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:74:40",
+                    "location": {
+                      "file": "apiRequestContext.get: connect ECONNREFUSED :",
+                      "column": 3000,
+                      "line": 1
+                    }
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "apiRequestContext.get: connect ECONNREFUSED :",
+                        "column": 3000,
+                        "line": 1
+                      },
+                      "message": "AggregateError: apiRequestContext.get: connect ECONNREFUSED ::1:3000\nconnect ECONNREFUSED 127.0.0.1:3000\nCall log:\n\u001b[2m  - → GET http://localhost:3000/sobre\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.65.2 (x64; linuxmint 22) node/24.22\u001b[22m\n\u001b[2m    - accept: */*\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\n    at apiRequestContext.get: connect ECONNREFUSED ::1:3000\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:74:40"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:51:23.434Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-sobre-leitur-ab9f9-bilidade-e-captura-a-1440px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-sobre-leitur-ab9f9-bilidade-e-captura-a-1440px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "apiRequestContext.get: connect ECONNREFUSED :",
+                    "column": 3000,
+                    "line": 1
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-1bead26d902df1606a79",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "politica-da-qualidade: leitura, links, acessibilidade e captura a 1440px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3176,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/politica-da-qualidade\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/politica-da-qualidade\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/politica-da-qualidade\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/politica-da-qualidade\", waiting until \"load\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                      "column": 18,
+                      "line": 28
+                    },
+                    "snippet": " \u001b[90m 26 |\u001b[39m       })\n \u001b[90m 27 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({ width\u001b[33m,\u001b[39m height\u001b[33m:\u001b[39m width \u001b[33m<\u001b[39m \u001b[35m640\u001b[39m \u001b[33m?\u001b[39m \u001b[35m844\u001b[39m \u001b[33m:\u001b[39m \u001b[35m1000\u001b[39m })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(route)\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\n \u001b[90m 30 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 31 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                        "column": 18,
+                        "line": 28
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/politica-da-qualidade\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/politica-da-qualidade\", waiting until \"load\"\u001b[22m\n\n\n  26 |       })\n  27 |       await page.setViewportSize({ width, height: width < 640 ? 844 : 1000 })\n> 28 |       await page.goto(route)\n     |                  ^\n  29 |       await page.evaluate(() => document.fonts.ready)\n  30 |       await expect(page.locator('h1')).toHaveCount(1)\n  31 |       await expect(page.locator('h1')).toBeVisible()\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:51:40.967Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-politica-da--ffb39-bilidade-e-captura-a-1440px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-politica-da--ffb39-bilidade-e-captura-a-1440px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                    "column": 18,
+                    "line": 28
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-c4a032531b82bbecd651",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "inicio: leitura, links, acessibilidade e captura a 768px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5318,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/\", waiting until \"load\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                      "column": 18,
+                      "line": 28
+                    },
+                    "snippet": " \u001b[90m 26 |\u001b[39m       })\n \u001b[90m 27 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({ width\u001b[33m,\u001b[39m height\u001b[33m:\u001b[39m width \u001b[33m<\u001b[39m \u001b[35m640\u001b[39m \u001b[33m?\u001b[39m \u001b[35m844\u001b[39m \u001b[33m:\u001b[39m \u001b[35m1000\u001b[39m })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(route)\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\n \u001b[90m 30 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 31 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                        "column": 18,
+                        "line": 28
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/\", waiting until \"load\"\u001b[22m\n\n\n  26 |       })\n  27 |       await page.setViewportSize({ width, height: width < 640 ? 844 : 1000 })\n> 28 |       await page.goto(route)\n     |                  ^\n  29 |       await page.evaluate(() => document.fonts.ready)\n  30 |       await expect(page.locator('h1')).toHaveCount(1)\n  31 |       await expect(page.locator('h1')).toBeVisible()\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:51:50.188Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-inicio-leitu-8e75a-ibilidade-e-captura-a-768px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-inicio-leitu-8e75a-ibilidade-e-captura-a-768px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                    "column": 18,
+                    "line": 28
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-031b5c35d0dd43b50e07",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "sobre: leitura, links, acessibilidade e captura a 768px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4161,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/sobre\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/sobre\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/sobre\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/sobre\", waiting until \"load\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                      "column": 18,
+                      "line": 28
+                    },
+                    "snippet": " \u001b[90m 26 |\u001b[39m       })\n \u001b[90m 27 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({ width\u001b[33m,\u001b[39m height\u001b[33m:\u001b[39m width \u001b[33m<\u001b[39m \u001b[35m640\u001b[39m \u001b[33m?\u001b[39m \u001b[35m844\u001b[39m \u001b[33m:\u001b[39m \u001b[35m1000\u001b[39m })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(route)\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\n \u001b[90m 30 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 31 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                        "column": 18,
+                        "line": 28
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/sobre\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/sobre\", waiting until \"load\"\u001b[22m\n\n\n  26 |       })\n  27 |       await page.setViewportSize({ width, height: width < 640 ? 844 : 1000 })\n> 28 |       await page.goto(route)\n     |                  ^\n  29 |       await page.evaluate(() => document.fonts.ready)\n  30 |       await expect(page.locator('h1')).toHaveCount(1)\n  31 |       await expect(page.locator('h1')).toBeVisible()\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:52:01.359Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-sobre-leitur-1d073-ibilidade-e-captura-a-768px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-sobre-leitur-1d073-ibilidade-e-captura-a-768px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                    "column": 18,
+                    "line": 28
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-1bcc03772345fbbd04ff",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "politica-da-qualidade: leitura, links, acessibilidade e captura a 768px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4076,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/politica-da-qualidade\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/politica-da-qualidade\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/politica-da-qualidade\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/politica-da-qualidade\", waiting until \"load\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                      "column": 18,
+                      "line": 28
+                    },
+                    "snippet": " \u001b[90m 26 |\u001b[39m       })\n \u001b[90m 27 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({ width\u001b[33m,\u001b[39m height\u001b[33m:\u001b[39m width \u001b[33m<\u001b[39m \u001b[35m640\u001b[39m \u001b[33m?\u001b[39m \u001b[35m844\u001b[39m \u001b[33m:\u001b[39m \u001b[35m1000\u001b[39m })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(route)\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\n \u001b[90m 30 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 31 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                        "column": 18,
+                        "line": 28
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/politica-da-qualidade\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/politica-da-qualidade\", waiting until \"load\"\u001b[22m\n\n\n  26 |       })\n  27 |       await page.setViewportSize({ width, height: width < 640 ? 844 : 1000 })\n> 28 |       await page.goto(route)\n     |                  ^\n  29 |       await page.evaluate(() => document.fonts.ready)\n  30 |       await expect(page.locator('h1')).toHaveCount(1)\n  31 |       await expect(page.locator('h1')).toBeVisible()\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:52:12.928Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-politica-da--32a38-ibilidade-e-captura-a-768px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-politica-da--32a38-ibilidade-e-captura-a-768px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                    "column": 18,
+                    "line": 28
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-192a7f789378bb34cb0b",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "inicio: leitura, links, acessibilidade e captura a 390px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4240,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/\", waiting until \"load\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                      "column": 18,
+                      "line": 28
+                    },
+                    "snippet": " \u001b[90m 26 |\u001b[39m       })\n \u001b[90m 27 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({ width\u001b[33m,\u001b[39m height\u001b[33m:\u001b[39m width \u001b[33m<\u001b[39m \u001b[35m640\u001b[39m \u001b[33m?\u001b[39m \u001b[35m844\u001b[39m \u001b[33m:\u001b[39m \u001b[35m1000\u001b[39m })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(route)\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\n \u001b[90m 30 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 31 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                        "column": 18,
+                        "line": 28
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/\", waiting until \"load\"\u001b[22m\n\n\n  26 |       })\n  27 |       await page.setViewportSize({ width, height: width < 640 ? 844 : 1000 })\n> 28 |       await page.goto(route)\n     |                  ^\n  29 |       await page.evaluate(() => document.fonts.ready)\n  30 |       await expect(page.locator('h1')).toHaveCount(1)\n  31 |       await expect(page.locator('h1')).toBeVisible()\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:52:24.150Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-inicio-leitu-e1ee4-ibilidade-e-captura-a-390px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-inicio-leitu-e1ee4-ibilidade-e-captura-a-390px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                    "column": 18,
+                    "line": 28
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-7ae9451cbe3d6bbefd84",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "sobre: leitura, links, acessibilidade e captura a 390px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3904,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/sobre\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/sobre\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/sobre\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/sobre\", waiting until \"load\"\u001b[22m\n\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18",
+                    "location": {
+                      "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                      "column": 18,
+                      "line": 28
+                    },
+                    "snippet": " \u001b[90m 26 |\u001b[39m       })\n \u001b[90m 27 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({ width\u001b[33m,\u001b[39m height\u001b[33m:\u001b[39m width \u001b[33m<\u001b[39m \u001b[35m640\u001b[39m \u001b[33m?\u001b[39m \u001b[35m844\u001b[39m \u001b[33m:\u001b[39m \u001b[35m1000\u001b[39m })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(route)\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mfonts\u001b[33m.\u001b[39mready)\n \u001b[90m 30 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 31 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'h1'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                        "column": 18,
+                        "line": 28
+                      },
+                      "message": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:3000/sobre\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3000/sobre\", waiting until \"load\"\u001b[22m\n\n\n  26 |       })\n  27 |       await page.setViewportSize({ width, height: width < 640 ? 844 : 1000 })\n> 28 |       await page.goto(route)\n     |                  ^\n  29 |       await page.evaluate(() => document.fonts.ready)\n  30 |       await expect(page.locator('h1')).toHaveCount(1)\n  31 |       await expect(page.locator('h1')).toBeVisible()\n    at /home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts:28:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:52:34.561Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-sobre-leitur-38fe2-ibilidade-e-captura-a-390px/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-sobre-leitur-38fe2-ibilidade-e-captura-a-390px/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/tests/e2e/institutional.spec.ts",
+                    "column": 18,
+                    "line": 28
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fce9fbae97d086257254-ad22a6fd6dea52bd8d1d",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "politica-da-qualidade: leitura, links, acessibilidade e captura a 390px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "interrupted",
+                  "duration": 51,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T22:52:45.120Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/gilson/Documentos/Projeto Bilionario/ges-saude/test-results/institutional-politica-da--24f1a-ibilidade-e-captura-a-390px/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-02fec5f9380026899de1",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "inicio: leitura, links, acessibilidade e captura a 360px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-7d566ccde11835b2c4d5",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "sobre: leitura, links, acessibilidade e captura a 360px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-8dba62d45dc837e6e5d9",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "politica-da-qualidade: leitura, links, acessibilidade e captura a 360px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-732ac10de8ec541b2245",
+          "file": "institutional.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "navegação institucional móvel, destinos e estados activos a 768px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-7fc4c3e12155a5219678",
+          "file": "institutional.spec.ts",
+          "line": 101,
+          "column": 3
+        },
+        {
+          "title": "navegação institucional móvel, destinos e estados activos a 390px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-ef2845e8cd61161a5cc3",
+          "file": "institutional.spec.ts",
+          "line": 101,
+          "column": 3
+        },
+        {
+          "title": "navegação institucional móvel, destinos e estados activos a 360px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-34cab1f5d455d6bf8793",
+          "file": "institutional.spec.ts",
+          "line": 101,
+          "column": 3
+        },
+        {
+          "title": "APIs anónimas não expõem notas, proveniência, laboratório ou versões",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-f180d597845e6024090a",
+          "file": "institutional.spec.ts",
+          "line": 134,
+          "column": 1
+        },
+        {
+          "title": "conteúdos oficiais completos e novas páginas disponíveis sem JavaScript",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "fce9fbae97d086257254-fc975023cc24acd56f69",
+          "file": "institutional.spec.ts",
+          "line": 158,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "public.spec.ts",
+      "file": "public.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "conteúdo institucional entregue pelo servidor sem depender de JavaScript",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-6704f8b45bf02413af56",
+          "file": "public.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "navegação real, serviços e ausência de contactos inventados",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-fdc7178bf377cded0bea",
+          "file": "public.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "acessibilidade da composição e destinos de navegação a 360px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-613239a1d754edd5a8d5",
+          "file": "public.spec.ts",
+          "line": 66,
+          "column": 3
+        },
+        {
+          "title": "acessibilidade da composição e destinos de navegação a 768px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-ffecefac88022e0b5a8d",
+          "file": "public.spec.ts",
+          "line": 66,
+          "column": 3
+        },
+        {
+          "title": "acessibilidade da composição e destinos de navegação a 1920px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-717796c7925482922588",
+          "file": "public.spec.ts",
+          "line": 66,
+          "column": 3
+        },
+        {
+          "title": "reflow a 320px, texto ampliado e preferência por movimento reduzido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-18eaef56c6188699c4b0",
+          "file": "public.spec.ts",
+          "line": 87,
+          "column": 1
+        },
+        {
+          "title": "acessibilidade automática básica e acesso por teclado",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-1d463386b774edee0a37",
+          "file": "public.spec.ts",
+          "line": 102,
+          "column": 1
+        },
+        {
+          "title": "menu móvel: foco, Escape e navegação",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-46cd3ef43ffdfeded9eb",
+          "file": "public.spec.ts",
+          "line": 112,
+          "column": 1
+        },
+        {
+          "title": "APIs privadas e bootstrap web não são públicos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "349fc90c6061c792a808-699d12a393753dac6c8c",
+          "file": "public.spec.ts",
+          "line": 133,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "visual.spec.ts",
+      "file": "visual.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "página completa 1920px sem overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-3109417f02197ba75c57",
+          "file": "visual.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "página completa 1440px sem overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-b64dd45d48bc8e1a4065",
+          "file": "visual.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "página completa 1280px sem overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-a819f4ecf93ec7f2e89d",
+          "file": "visual.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "página completa 1024px sem overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-aec2e5c0b2a060d728c0",
+          "file": "visual.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "página completa 768px sem overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-a7f470c93a6ea2b1db71",
+          "file": "visual.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "página completa 390px sem overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-c0092d799cb1f092437d",
+          "file": "visual.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "página completa 360px sem overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-d4326c64a496b1c75e18",
+          "file": "visual.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "menu móvel aberto e acessível",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-8a23e79c9d83f3770f28",
+          "file": "visual.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "entrada administrativa operacional",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8324bb52c49185e48ff4-d161187f58dc155c779e",
+          "file": "visual.spec.ts",
+          "line": 64,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T22:48:21.760Z",
+    "duration": 268885.955,
+    "expected": 3,
+    "skipped": 27,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

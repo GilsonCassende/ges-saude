@@ -1,0 +1,62 @@
+{
+  "conditions": "Build de produção local, Chrome headless, loopback, sem throttling; 5 contextos novos por largura, cache vazio; métricas de laboratório, sem INP/campo. layoutShiftSum é a soma dos eventos observados, sem normalização por janelas de sessão CLS. transferredBytes inclui recursos secundários e exclui o documento HTML.",
+  "note": "Medianas por largura. Valores LCP não observados são excluídos da mediana e explicitados; nunca substituídos por zero. Sem testes/builds simultâneos durante a recolha final. Carga do computador não controlada.",
+  "results": [
+    {
+      "width": 1440,
+      "before": {
+        "lcp": 2236.0,
+        "ttfbMs": 783.7000000001863,
+        "transferredBytes": 289017,
+        "pageHeight": 4845,
+        "layoutShiftSum": 0,
+        "samples": 5,
+        "validLcpSamples": 4
+      },
+      "after": {
+        "lcp": 1920,
+        "ttfbMs": 409.59999999962747,
+        "transferredBytes": 294427,
+        "pageHeight": 4893,
+        "layoutShiftSum": 0,
+        "samples": 5,
+        "validLcpSamples": 5
+      },
+      "deltas": {
+        "lcp": -316.0,
+        "ttfbMs": -374.1000000005588,
+        "transferredBytes": 5410,
+        "pageHeight": 48,
+        "layoutShiftSum": 0
+      }
+    },
+    {
+      "width": 390,
+      "before": {
+        "lcp": 1528,
+        "ttfbMs": 386,
+        "transferredBytes": 311227,
+        "pageHeight": 6289,
+        "layoutShiftSum": 0,
+        "samples": 5,
+        "validLcpSamples": 5
+      },
+      "after": {
+        "lcp": 1464,
+        "ttfbMs": 373.19999999925494,
+        "transferredBytes": 314664,
+        "pageHeight": 6753,
+        "layoutShiftSum": 0,
+        "samples": 5,
+        "validLcpSamples": 5
+      },
+      "deltas": {
+        "lcp": -64,
+        "ttfbMs": -12.800000000745058,
+        "transferredBytes": 3437,
+        "pageHeight": 464,
+        "layoutShiftSum": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "legalName": "GES-SAÚDE – PRESTAÇÃO DE SERVIÇOS (SU), LDA.",
+  "summary": "A GES-SAÚDE é uma empresa angolana de consultoria, formação e desenvolvimento institucional, especializada em Gestão e Administração Hospitalar, Implementação de Sistemas de Gestão da Qualidade, Segurança do Paciente e Melhoria Contínua dos Serviços de Saúde.",
+  "originalHistory": "Fundada em 2022, na província de Icolo e Bengo, nasceu com a missão de contribuir para a transformação dos serviços de saúde em Angola, através de soluções especializadas de consultoria, capacitação profissional, auditorias, gestão de processos e promoção de boas práticas organizacionais e assistenciais.",
+  "history": "Fundada em 2022, nasceu com a missão de contribuir para a transformação dos serviços de saúde em Angola, através de soluções especializadas de consultoria, capacitação profissional, auditorias, gestão de processos e promoção de boas práticas organizacionais e assistenciais.\n\nCom uma actuação orientada para a excelência, inovação e resultados, trabalhamos para fortalecer as instituições, desenvolver competências e consolidar uma cultura de qualidade e segurança nos serviços de saúde.",
+  "slogan": "GES-SAÚDE – Qualidade, Excelência e Rigor.",
+  "mission": "Contribuir para a transformação e excelência dos serviços de saúde, através de soluções especializadas de consultoria, formação e desenvolvimento institucional, promovendo a qualidade, a segurança, a eficiência e a sustentabilidade das organizações.",
+  "vision": "Ser uma referência nacional em consultoria, formação e desenvolvimento de soluções de gestão, qualidade e segurança em saúde, reconhecida pela excelência técnica, inovação e impacto na transformação das instituições de saúde em Angola.",
+  "qualityPolicy": "A Ges-Saúde compromete-se a prestar serviços de consultoria e formação com competência, rigor, ética e orientação para resultados, procurando compreender as necessidades das partes interessadas, cumprir os requisitos legais e contratuais aplicáveis, desenvolver pessoas, gerir riscos e oportunidades, avaliar o desempenho e melhorar continuamente os seus processos e serviços.",
+  "values": [
+    {
+      "title": "Excelência",
+      "body": "Compromisso com elevados padrões de qualidade e melhoria contínua."
+    },
+    {
+      "title": "Ética e Integridade",
+      "body": "Actuar com transparência, responsabilidade e profissionalismo."
+    },
+    {
+      "title": "Inovação",
+      "body": "Desenvolver soluções modernas, criativas e orientadas para os desafios do sector."
+    },
+    {
+      "title": "Compromisso com a Saúde",
+      "body": "Contribuir para instituições mais seguras, eficientes e centradas no paciente."
+    },
+    {
+      "title": "Sinergia e Cooperação",
+      "body": "Valorizar parcerias, trabalho em equipa e partilha de conhecimento."
+    },
+    {
+      "title": "Orientação para Resultados",
+      "body": "Transformar conhecimento e competências em resultados mensuráveis."
+    }
+  ],
+  "indicators": [
+    {
+      "value": 50,
+      "label": "Turmas realizadas",
+      "publicationApproved": true,
+      "sourceReference": "Director da Ges-Saúde, informação transmitida em 03/12/2026; período de apuramento não fornecido."
+    },
+    {
+      "value": 459,
+      "label": "Formandos capacitados",
+      "publicationApproved": true,
+      "sourceReference": "Director da Ges-Saúde, informação transmitida em 03/12/2026; período de apuramento não fornecido."
+    },
+    {
+      "value": 16,
+      "label": "Eventos realizados",
+      "publicationApproved": true,
+      "sourceReference": "Director da Ges-Saúde, informação transmitida em 03/12/2026; período de apuramento não fornecido."
+    },
+    {
+      "value": 13,
+      "label": "Parcerias institucionais",
+      "publicationApproved": true,
+      "sourceReference": "Director da Ges-Saúde, informação transmitida em 03/12/2026; período de apuramento não fornecido."
+    },
+    {
+      "value": 6,
+      "label": "Hospitais envolvidos",
+      "publicationApproved": true,
+      "sourceReference": "Director da Ges-Saúde, informação transmitida em 03/12/2026; período de apuramento não fornecido."
+    },
+    {
+      "value": 5,
+      "label": "Clínicas envolvidas",
+      "publicationApproved": true,
+      "sourceReference": "Director da Ges-Saúde, informação transmitida em 03/12/2026; período de apuramento não fornecido."
+    }
+  ],
+  "laboratory": {
+    "description": "1 laboratório certificado. Laboratório da Clínica Santa Cecília – Certificação ISO 9001:2015 pela MSECB Canada.",
+    "publicationApproved": false,
+    "certificateEvidence": "",
+    "disclosureAuthorization": ""
+  },
+  "pendingProposal": "Fundada em 2022, no território que actualmente integra a província de Icolo e Bengo — proposta pendente de aprovação. Até aprovação, usar apenas «Fundada em 2022».",
+  "shortPresentation": "Consultoria, formação e desenvolvimento institucional em Angola, para fortalecer a gestão, a qualidade e a segurança nos serviços de saúde."
+}

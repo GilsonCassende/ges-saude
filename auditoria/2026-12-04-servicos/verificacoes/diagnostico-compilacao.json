@@ -1,0 +1,35 @@
+{
+  "serverWarnings": 0,
+  "edgeWarnings": 0,
+  "clientWarnings": 23,
+  "messages": [
+    "Future import deprecation is not yet active, so silencing it is unnecessary."
+  ],
+  "affectedPackage": "@payloadcms/ui 3.94.2, SCSS administrativo; sass-loader compilado do Next.js 16.5.0",
+  "effect": "Aviso Sass: Future import deprecation is not yet active, so silencing it is unnecessary. withPayload configura silenceDeprecations para import e substitui console.warn para filtrar exactamente este texto; Next imprime o aviso genérico antes de o detalhe ser filtrado. Origem confirmada no código instalado @payloadcms/next/dist/withPayload/withPayload.js, linhas 31–43 e 48–75. Sem erro de compilação nesta etapa. Não foram alteradas dependências, suprimidos avisos na aplicação ou editados ficheiros node_modules.",
+  "modules": [
+    "@payloadcms/ui/dist/elements/Banner/index.scss",
+    "@payloadcms/ui/dist/elements/Button/index.scss",
+    "@payloadcms/ui/dist/elements/Card/index.scss",
+    "@payloadcms/ui/dist/elements/FieldDiffContainer/index.scss",
+    "@payloadcms/ui/dist/elements/FieldDiffLabel/index.scss",
+    "@payloadcms/ui/dist/elements/FolderView/FolderField/index.scss",
+    "@payloadcms/ui/dist/elements/HTMLDiff/index.scss",
+    "@payloadcms/ui/dist/elements/Locked/index.scss",
+    "@payloadcms/ui/dist/elements/Popup/PopupButtonList/index.scss",
+    "@payloadcms/ui/dist/elements/Popup/PopupDivider/index.scss",
+    "@payloadcms/ui/dist/elements/Popup/PopupGroupLabel/index.scss",
+    "@payloadcms/ui/dist/elements/Popup/PopupTrigger/index.scss",
+    "@payloadcms/ui/dist/elements/Popup/index.scss",
+    "@payloadcms/ui/dist/elements/Tooltip/index.scss",
+    "@payloadcms/ui/dist/icons/Check/index.scss",
+    "@payloadcms/ui/dist/icons/Chevron/index.scss",
+    "@payloadcms/ui/dist/icons/Edit/index.scss",
+    "@payloadcms/ui/dist/icons/Link/index.scss",
+    "@payloadcms/ui/dist/icons/Lock/index.scss",
+    "@payloadcms/ui/dist/icons/Plus/index.scss",
+    "@payloadcms/ui/dist/icons/Swap/index.scss",
+    "@payloadcms/ui/dist/icons/X/index.scss",
+    "@payloadcms/ui/dist/widgets/CollectionCards/index.scss"
+  ]
+}

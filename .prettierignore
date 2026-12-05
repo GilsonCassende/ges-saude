@@ -1,0 +1,13 @@
+node_modules
+.next
+.local
+public
+referencias
+docs
+auditoria
+storage
+src/migrations
+src/payload-types.ts
+src/app/(payload)/admin/importMap.js
+next-env.d.ts
+pnpm-lock.yaml

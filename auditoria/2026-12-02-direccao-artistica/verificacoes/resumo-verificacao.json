@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Africa/Luanda",
+  "commands": {
+    "typescript": {
+      "exitCode": 0
+    },
+    "eslint": {
+      "exitCode": 0,
+      "warnings": 0
+    },
+    "build": {
+      "exitCode": 0,
+      "note": "Marcador genérico de avisos de compilação também presente no log anterior; sem detalhes adicionais no log."
+    },
+    "migrationStatus": {
+      "exitCode": 0,
+      "foundationApplied": true,
+      "newMigrationsApplied": false
+    },
+    "accessTests": {
+      "exitCode": 0,
+      "checksPassed": 12
+    }
+  },
+  "completeE2E": {
+    "passed": 19,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "durationMs": 295314.971
+  },
+  "finalPublicAndVisualE2E": {
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "durationMs": 227024.377
+  },
+  "automatedAccessibility": {
+    "violationsDetected": 0,
+    "scenarios": 5,
+    "scope": "Home, 360/768/1920 px e diálogo mobile 390 px; tags WCAG2A/AA, 2.1AA e 2.2AA. Não é certificação integral."
+  },
+  "responsiveWidths": [
+    1920,
+    1440,
+    1280,
+    1024,
+    768,
+    390,
+    360
+  ],
+  "reflowWidth": 320,
+  "textEnlargementPercent": 200,
+  "browserErrorsDetected": 0,
+  "brokenResourcesDetected": 0,
+  "sameCollectionCountsAfterFixtures": true,
+  "officialSourcesUnchanged": 15,
+  "publicCaptureCount": 36,
+  "pageHeights": [
+    {
+      "width": 1920,
+      "before": 5137,
+      "after": 4965,
+      "changePercent": -3.3
+    },
+    {
+      "width": 1440,
+      "before": 4921,
+      "after": 4844,
+      "changePercent": -1.6
+    },
+    {
+      "width": 1280,
+      "before": 4740,
+      "after": 4772,
+      "changePercent": 0.7
+    },
+    {
+      "width": 1024,
+      "before": 4542,
+      "after": 4955,
+      "changePercent": 9.1
+    },
+    {
+      "width": 768,
+      "before": 4752,
+      "after": 5386,
+      "changePercent": 13.3
+    },
+    {
+      "width": 390,
+      "before": 6758,
+      "after": 6289,
+      "changePercent": -6.9
+    },
+    {
+      "width": 360,
+      "before": 7103,
+      "after": 6610,
+      "changePercent": -6.9
+    }
+  ],
+  "localPerformanceMedians": [
+    {
+      "width": 1440,
+      "before_lcp": 1572,
+      "before_ttfbMs": 308.29999999701977,
+      "before_transferredBytes": 298003,
+      "before_layoutShiftSum": 0.291,
+      "before_heroBottom": 912.140625,
+      "after_lcp": 2280,
+      "after_ttfbMs": 447.19999999552965,
+      "after_transferredBytes": 289017,
+      "after_layoutShiftSum": 0,
+      "after_heroBottom": 824.15625
+    },
+    {
+      "width": 390,
+      "before_lcp": 1376,
+      "before_ttfbMs": 280.80000000074506,
+      "before_transferredBytes": 311461,
+      "before_layoutShiftSum": 0.29739336492890994,
+      "before_heroBottom": 1278.0625,
+      "after_lcp": 1432,
+      "after_ttfbMs": 289.6000000014901,
+      "after_transferredBytes": 311227,
+      "after_layoutShiftSum": 0,
+      "after_heroBottom": 600.21875
+    }
+  ],
+  "restrictions": {
+    "commits": false,
+    "pushes": false,
+    "deployments": false,
+    "dependencyUpdates": false,
+    "schemaChanges": false
+  }
+}

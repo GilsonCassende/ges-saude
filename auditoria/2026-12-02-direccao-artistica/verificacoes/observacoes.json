@@ -1,0 +1,70 @@
+[
+  {
+    "width": 1440,
+    "height": 4844,
+    "heroBottom": 824.15625,
+    "sections": [
+      {
+        "section": "hero",
+        "height": 727
+      },
+      {
+        "section": "sobre",
+        "height": 559
+      },
+      {
+        "section": "servicos",
+        "height": 1206
+      },
+      {
+        "section": "metodologia",
+        "height": 690
+      },
+      {
+        "section": "formacao",
+        "height": 674
+      },
+      {
+        "section": "contactos",
+        "height": 575
+      }
+    ],
+    "missingImages": [],
+    "errors": [],
+    "broken": []
+  },
+  {
+    "width": 390,
+    "height": 6289,
+    "heroBottom": 600.21875,
+    "sections": [
+      {
+        "section": "hero",
+        "height": 521
+      },
+      {
+        "section": "sobre",
+        "height": 589
+      },
+      {
+        "section": "servicos",
+        "height": 1873
+      },
+      {
+        "section": "metodologia",
+        "height": 1034
+      },
+      {
+        "section": "formacao",
+        "height": 1014
+      },
+      {
+        "section": "contactos",
+        "height": 795
+      }
+    ],
+    "missingImages": [],
+    "errors": [],
+    "broken": []
+  }
+]

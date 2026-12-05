@@ -1,0 +1,76 @@
+{
+  "name": "ges-saude",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.14.0",
+  "engines": {
+    "node": "^24.22.3",
+    "pnpm": "^10.14.0"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build --webpack && node --env-file-if-exists=.env scripts/sanitize-standalone.mjs",
+    "start": "node --env-file-if-exists=.env scripts/start-production.mjs",
+    "check": "tsc --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "payload": "payload",
+    "generate:types": "payload generate:types",
+    "generate:importmap": "payload generate:importmap",
+    "db:setup": "node scripts/local-postgres.mjs setup",
+    "db:start": "node scripts/local-postgres.mjs start",
+    "db:stop": "node scripts/local-postgres.mjs stop",
+    "db:status": "node scripts/local-postgres.mjs status",
+    "db:migrate": "payload migrate",
+    "db:migrate:status": "payload migrate:status",
+    "admin:create": "node --env-file=.env --import tsx scripts/create-admin.ts",
+    "test:access": "node --env-file=.env --import tsx scripts/test-access.ts",
+    "test:e2e": "playwright test",
+    "audit:visual": "playwright test tests/e2e/visual.spec.ts",
+    "brand:prepare": "node scripts/prepare-brand.mjs",
+    "brand:vectors": "node scripts/extract-brand-vectors.mjs",
+    "content:integrate": "node --env-file=.env --import tsx scripts/integrate-institutional.ts",
+    "test:institutional-access": "node --env-file=.env --import tsx scripts/test-institutional-access.ts",
+    "services:integrate": "node --env-file=.env --import tsx scripts/integrate-services.ts",
+    "test:services-access": "node --env-file=.env --import tsx scripts/test-services-access.ts"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "3.94.2",
+    "@payloadcms/next": "3.94.2",
+    "@payloadcms/translations": "3.94.2",
+    "graphql": "16.13.2",
+    "next": "16.5.0",
+    "payload": "3.94.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.10.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.16.0",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "@eslint/js": "10.0.1",
+    "@next/eslint-plugin-next": "16.5.0",
+    "typescript-eslint": "8.74.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.15.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp",
+      "esbuild",
+      "@tailwindcss/oxide",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "@esbuild-kit/core-utils>esbuild": "0.25.12"
+    }
+  }
+}
