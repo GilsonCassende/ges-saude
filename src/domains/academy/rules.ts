@@ -28,6 +28,7 @@ export type EditionRules = {
   registrationFee?: number | null
   capacity?: number | null
   confirmedSeats?: number | null
+  registrationConfirmedSeats?: number | null
   paymentTerms?: string | null
   participationTerms?: string | null
   cancellationPolicy?: string | null
@@ -61,7 +62,7 @@ export function editionErrors(e: EditionRules): string[] {
     errors.push('A capacidade deve ser um inteiro positivo.')
   if (e.confirmedSeats != null && (!Number.isSafeInteger(e.confirmedSeats) || e.confirmedSeats < 0))
     errors.push('As vagas confirmadas devem ser um inteiro não negativo.')
-  if (e.capacity != null && (e.confirmedSeats ?? 0) > e.capacity)
+  if (e.capacity != null && (e.confirmedSeats ?? 0) + (e.registrationConfirmedSeats ?? 0) > e.capacity)
     errors.push('As confirmações não podem ultrapassar a capacidade.')
   if (
     e.operationalState === 'open' &&
@@ -92,7 +93,7 @@ export function effectiveAvailability(e: EditionRules, now = Date.now()) {
   )
     return 'running'
   if (e.operationalState === 'closed') return 'closed'
-  if (e.capacity != null && (e.confirmedSeats ?? 0) >= e.capacity) return 'full'
+  if (e.capacity != null && (e.confirmedSeats ?? 0) + (e.registrationConfirmedSeats ?? 0) >= e.capacity) return 'full'
   if (e.registrationDeadline && now >= time(e.registrationDeadline)) return 'closed'
   if (
     e.operationalState !== 'open' ||

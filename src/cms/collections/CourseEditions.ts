@@ -1,3 +1,6 @@
+import { sql } from '@payloadcms/db-postgres'
+import { lockEdition, occupancy, transactionDB } from '../../domains/enrollment/service'
+import { canManageRegistrations } from '../../domains/enrollment/rules'
 import { APIError, type CollectionConfig } from 'payload'
 import { isAdmin, isStaff, adminField } from '../access'
 import {
@@ -34,6 +37,10 @@ export const CourseEditions: CollectionConfig = {
   },
   versions: { drafts: true, maxPerDoc: 30 },
   hooks: {
+    beforeDelete: [async ({ req, id }) => {
+      await lockEdition(req, Number(id))
+      if ((await req.payload.count({ collection: 'registrations', req, overrideAccess: true, where: { edition: { equals: id } } })).totalDocs) throw new APIError('A edição possui inscrições; preserve o registo e use o estado operacional.', 409)
+    }],
     beforeRead: [
       ({ doc }) => {
         doc.availability = effectiveAvailability(doc)
@@ -43,6 +50,13 @@ export const CourseEditions: CollectionConfig = {
     beforeChange: [
       publicationGuard,
       async ({ data, originalDoc, req, operation }) => {
+        if (operation === 'update' && originalDoc) {
+          await lockEdition(req, originalDoc.id)
+          const fresh = await req.payload.findByID({ collection: 'course-editions', id: originalDoc.id, depth: 0, req, overrideAccess: true })
+          data.registrationConfirmedSeats = await occupancy(req, originalDoc.id)
+          // A capacidade enviada por um formulário antigo também enfrenta o contador actual.
+          originalDoc = { ...originalDoc, confirmedSeats: fresh.confirmedSeats, registrationConfirmedSeats: data.registrationConfirmedSeats }
+        } else data.registrationConfirmedSeats = 0
         const d = { ...originalDoc, ...data }
         const errors = editionErrors(d)
         if (errors.length) throw new APIError(errors.join(' '), 400)
@@ -113,10 +127,17 @@ export const CourseEditions: CollectionConfig = {
       },
     ],
     afterRead: [
-      ({ doc, req }) => {
+      async ({ doc, req }) => {
         if (!req.user) {
           // Só um estado derivado atravessa a API pública; contagens internas não são divulgadas.
           delete doc.confirmedSeats
+          delete doc.registrationConfirmedSeats
+        }
+        if (canManageRegistrations(req.user)) {
+          const query = sql`SELECT count(*) FILTER (WHERE status='received')::integer received, count(*) FILTER (WHERE status='reviewing')::integer reviewing, count(*) FILTER (WHERE status='confirmed')::integer confirmed, count(*) FILTER (WHERE status='cancelled')::integer cancelled FROM registrations WHERE edition_id=${doc.id}`
+          const counts = await req.transactionID ? await (await transactionDB(req)).execute(query) : await req.payload.db.drizzle.execute(query)
+          const c = counts.rows[0]
+          doc.registrationSummary = `Recebidas: ${c.received} · Em análise: ${c.reviewing} · Confirmadas: ${c.confirmed} · Canceladas: ${c.cancelled} · Vagas disponíveis: ${doc.capacity == null ? 'sem limite definido' : Math.max(0, doc.capacity - (doc.confirmedSeats || 0) - Number(c.confirmed))}`
         }
         return doc
       },
@@ -184,6 +205,7 @@ export const CourseEditions: CollectionConfig = {
             },
             {
               name: 'trainers',
+              labels: { singular: 'Formador', plural: 'Formadores' },
               label: 'Formadores com divulgação autorizada',
               type: 'array',
               maxRows: 20,
@@ -201,7 +223,7 @@ export const CourseEditions: CollectionConfig = {
           ],
         },
         {
-          label: 'Participação e investimento',
+          label: 'Participação',
           fields: [
             {
               name: 'registrationOpensAt',
@@ -223,7 +245,7 @@ export const CourseEditions: CollectionConfig = {
             },
             {
               name: 'confirmedSeats',
-              label: 'Vagas confirmadas (controlo interno)',
+              label: 'Contagem legada anterior ao módulo de inscrições',
               type: 'number',
               min: 0,
               access: {
@@ -233,9 +255,11 @@ export const CourseEditions: CollectionConfig = {
               },
               admin: {
                 description:
-                  'Não constitui uma inscrição. Futuro controlo transaccional depende da activação aprovada.',
+                  'Contagem V5 preservada. Não altera estados de inscrições. Consome capacidade em conjunto com as vagas confirmadas pelo módulo V7.',
               },
             },
+            { name: 'registrationConfirmedSeats', label: 'Vagas confirmadas pelo módulo de inscrições', type: 'number', defaultValue: 0, min: 0, access: { read: ({ req }) => canManageRegistrations(req.user), create: () => false, update: () => false }, admin: { readOnly: true } },
+            { name: 'registrationSummary', label: 'Ocupação e inscrições (valores actuais)', type: 'textarea', virtual: true, access: { read: ({ req }) => canManageRegistrations(req.user), create: () => false, update: () => false }, admin: { readOnly: true } },
             { name: 'investment', label: 'Investimento', type: 'number', min: 0 },
             { name: 'registrationFee', label: 'Taxa de inscrição', type: 'number', min: 0 },
             {
@@ -255,7 +279,7 @@ export const CourseEditions: CollectionConfig = {
           ],
         },
         {
-          label: 'Estado e publicação',
+          label: 'Publicação',
           fields: [
             {
               name: 'operationalState',

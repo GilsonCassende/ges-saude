@@ -73,6 +73,9 @@ export interface Config {
     services: Service;
     courses: Course;
     'course-editions': CourseEdition;
+    'commercial-requests': CommercialRequest;
+    registrations: Registration;
+    'notification-outbox': NotificationOutbox;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -86,6 +89,9 @@ export interface Config {
     services: ServicesSelect<false> | ServicesSelect<true>;
     courses: CoursesSelect<false> | CoursesSelect<true>;
     'course-editions': CourseEditionsSelect<false> | CourseEditionsSelect<true>;
+    'commercial-requests': CommercialRequestsSelect<false> | CommercialRequestsSelect<true>;
+    registrations: RegistrationsSelect<false> | RegistrationsSelect<true>;
+    'notification-outbox': NotificationOutboxSelect<false> | NotificationOutboxSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -97,9 +103,13 @@ export interface Config {
   fallbackLocale: null;
   globals: {
     institution: Institution;
+    'commercial-intake': CommercialIntake;
+    'enrollment-intake': EnrollmentIntake;
   };
   globalsSelect: {
     institution: InstitutionSelect<false> | InstitutionSelect<true>;
+    'commercial-intake': CommercialIntakeSelect<false> | CommercialIntakeSelect<true>;
+    'enrollment-intake': EnrollmentIntakeSelect<false> | EnrollmentIntakeSelect<true>;
   };
   locale: null;
   widgets: {
@@ -137,6 +147,8 @@ export interface UserAuthOperations {
  */
 export interface User {
   id: number;
+  canManageRegistrations?: boolean | null;
+  canHandleRequests?: boolean | null;
   name: string;
   role: 'admin' | 'editor';
   updatedAt: string;
@@ -426,9 +438,11 @@ export interface CourseEdition {
   registrationDeadline?: string | null;
   capacity?: number | null;
   /**
-   * Não constitui uma inscrição. Futuro controlo transaccional depende da activação aprovada.
+   * Contagem V5 preservada. Não altera estados de inscrições. Consome capacidade em conjunto com as vagas confirmadas pelo módulo V7.
    */
   confirmedSeats?: number | null;
+  registrationConfirmedSeats?: number | null;
+  registrationSummary?: string | null;
   investment?: number | null;
   registrationFee?: number | null;
   /**
@@ -451,6 +465,144 @@ export interface CourseEdition {
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
+}
+/**
+ * Pedidos de informação. Não constituem contratos, inscrições, reservas ou pagamentos.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "commercial-requests".
+ */
+export interface CommercialRequest {
+  id: number;
+  reference: string;
+  kind: 'consulting' | 'tailored' | 'partnership' | 'general';
+  status: 'received' | 'reviewing' | 'following' | 'resolved' | 'closed' | 'spam';
+  assignedTo?: (number | null) | User;
+  name?: string | null;
+  institution?: string | null;
+  role?: string | null;
+  email?: string | null;
+  phone?: string | null;
+  province?: string | null;
+  area?: string | null;
+  modality?: string | null;
+  partnershipType?: string | null;
+  subject?: string | null;
+  origin?: string | null;
+  participants?: number | null;
+  service?: (number | null) | Service;
+  message: string;
+  receivedAt: string;
+  newNote?: string | null;
+  notes?:
+    | {
+        body: string;
+        at: string;
+        actor: string;
+        id?: string | null;
+      }[]
+    | null;
+  history?:
+    | {
+        action: string;
+        at: string;
+        actor: string;
+        id?: string | null;
+      }[]
+    | null;
+  privacyVersion: string;
+  privacyNotice: string;
+  retentionPolicy: string;
+  retentionReviewAt?: string | null;
+  deletionApproved?: boolean | null;
+  deletionReason?: string | null;
+  idempotencyHash: string;
+  fingerprint: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Dados privados. Recepção, aceitação, vaga confirmada e participação são estados distintos. Sem pagamentos ou certificados.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "registrations".
+ */
+export interface Registration {
+  id: number;
+  reference?: string | null;
+  status?:
+    ('received' | 'reviewing' | 'accepted' | 'confirmed' | 'waitlisted' | 'rejected' | 'cancelled' | 'spam') | null;
+  edition: number | CourseEdition;
+  course?: (number | null) | Course;
+  name: string;
+  phone: string;
+  email?: string | null;
+  profession?: string | null;
+  institution?: string | null;
+  origin?: ('website' | 'manual-whatsapp' | 'manual-other') | null;
+  externalAuthorization?: string | null;
+  privacyPresented?: boolean | null;
+  conditionsAcknowledged?: boolean | null;
+  duplicateReviewEvidence?: string | null;
+  receivedAt?: string | null;
+  assignedTo?: (number | null) | User;
+  decisionReason?: string | null;
+  confirmationAcknowledged?: boolean | null;
+  participation?: ('not-recorded' | 'attended' | 'absent') | null;
+  newNote?: string | null;
+  notes?:
+    | {
+        body: string;
+        at: string;
+        actor: string;
+        id?: string | null;
+      }[]
+    | null;
+  history?:
+    | {
+        action: string;
+        at: string;
+        actor: string;
+        from?: string | null;
+        to?: string | null;
+        reason?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  privacyVersion?: string | null;
+  privacyNotice?: string | null;
+  conditionsVersion?: string | null;
+  conditionsSnapshot?: string | null;
+  retentionPolicy?: string | null;
+  retentionReviewAt?: string | null;
+  deletionApproved?: boolean | null;
+  deletionReason?: string | null;
+  idempotencyHash?: string | null;
+  fingerprint?: string | null;
+  phoneHash?: string | null;
+  emailHash?: string | null;
+  candidateHash?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Infraestrutura preparada. Não existem envios externos configurados.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "notification-outbox".
+ */
+export interface NotificationOutbox {
+  id: number;
+  request?: (number | null) | CommercialRequest;
+  registration?: (number | null) | Registration;
+  eventKey?: string | null;
+  event?: ('received' | 'confirmed' | 'rejected' | 'cancelled') | null;
+  audience?: ('candidate' | 'owner') | null;
+  status: 'pending' | 'sent' | 'failed';
+  attempts: number;
+  lastCode?: ('test-delivered' | 'adapter-failed' | 'disabled') | null;
+  updatedAt: string;
+  createdAt: string;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -499,6 +651,18 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'course-editions';
         value: number | CourseEdition;
+      } | null)
+    | ({
+        relationTo: 'commercial-requests';
+        value: number | CommercialRequest;
+      } | null)
+    | ({
+        relationTo: 'registrations';
+        value: number | Registration;
+      } | null)
+    | ({
+        relationTo: 'notification-outbox';
+        value: number | NotificationOutbox;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -547,6 +711,8 @@ export interface PayloadMigration {
  * via the `definition` "users_select".
  */
 export interface UsersSelect<T extends boolean = true> {
+  canManageRegistrations?: T;
+  canHandleRequests?: T;
   name?: T;
   role?: T;
   updatedAt?: T;
@@ -827,6 +993,8 @@ export interface CourseEditionsSelect<T extends boolean = true> {
   registrationDeadline?: T;
   capacity?: T;
   confirmedSeats?: T;
+  registrationConfirmedSeats?: T;
+  registrationSummary?: T;
   investment?: T;
   registrationFee?: T;
   currency?: T;
@@ -848,6 +1016,134 @@ export interface CourseEditionsSelect<T extends boolean = true> {
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "commercial-requests_select".
+ */
+export interface CommercialRequestsSelect<T extends boolean = true> {
+  reference?: T;
+  kind?: T;
+  status?: T;
+  assignedTo?: T;
+  name?: T;
+  institution?: T;
+  role?: T;
+  email?: T;
+  phone?: T;
+  province?: T;
+  area?: T;
+  modality?: T;
+  partnershipType?: T;
+  subject?: T;
+  origin?: T;
+  participants?: T;
+  service?: T;
+  message?: T;
+  receivedAt?: T;
+  newNote?: T;
+  notes?:
+    | T
+    | {
+        body?: T;
+        at?: T;
+        actor?: T;
+        id?: T;
+      };
+  history?:
+    | T
+    | {
+        action?: T;
+        at?: T;
+        actor?: T;
+        id?: T;
+      };
+  privacyVersion?: T;
+  privacyNotice?: T;
+  retentionPolicy?: T;
+  retentionReviewAt?: T;
+  deletionApproved?: T;
+  deletionReason?: T;
+  idempotencyHash?: T;
+  fingerprint?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "registrations_select".
+ */
+export interface RegistrationsSelect<T extends boolean = true> {
+  reference?: T;
+  status?: T;
+  edition?: T;
+  course?: T;
+  name?: T;
+  phone?: T;
+  email?: T;
+  profession?: T;
+  institution?: T;
+  origin?: T;
+  externalAuthorization?: T;
+  privacyPresented?: T;
+  conditionsAcknowledged?: T;
+  duplicateReviewEvidence?: T;
+  receivedAt?: T;
+  assignedTo?: T;
+  decisionReason?: T;
+  confirmationAcknowledged?: T;
+  participation?: T;
+  newNote?: T;
+  notes?:
+    | T
+    | {
+        body?: T;
+        at?: T;
+        actor?: T;
+        id?: T;
+      };
+  history?:
+    | T
+    | {
+        action?: T;
+        at?: T;
+        actor?: T;
+        from?: T;
+        to?: T;
+        reason?: T;
+        id?: T;
+      };
+  privacyVersion?: T;
+  privacyNotice?: T;
+  conditionsVersion?: T;
+  conditionsSnapshot?: T;
+  retentionPolicy?: T;
+  retentionReviewAt?: T;
+  deletionApproved?: T;
+  deletionReason?: T;
+  idempotencyHash?: T;
+  fingerprint?: T;
+  phoneHash?: T;
+  emailHash?: T;
+  candidateHash?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "notification-outbox_select".
+ */
+export interface NotificationOutboxSelect<T extends boolean = true> {
+  request?: T;
+  registration?: T;
+  eventKey?: T;
+  event?: T;
+  audience?: T;
+  status?: T;
+  attempts?: T;
+  lastCode?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -890,7 +1186,7 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   createdAt?: T;
 }
 /**
- * Dados internos até validação institucional. Não são expostos na API pública nem usados automaticamente no website.
+ * Contactos aprovados alimentam o website. Configuração operacional e proveniência permanecem privadas.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "institution".
@@ -899,10 +1195,122 @@ export interface Institution {
   id: number;
   communicationName: string;
   legalName?: string | null;
-  email?: string | null;
+  contactApproval: 'pending' | 'approved';
   phone?: string | null;
+  secondaryPhone?: string | null;
+  whatsapp?: string | null;
+  email?: string | null;
+  departmentEmails?:
+    | {
+        label: string;
+        email: string;
+        id?: string | null;
+      }[]
+    | null;
+  socialLinks?:
+    | {
+        label: string;
+        url: string;
+        id?: string | null;
+      }[]
+    | null;
+  hours?:
+    | {
+        day: '1' | '2' | '3' | '4' | '5' | '6' | '7';
+        regular?: boolean | null;
+        opens?: string | null;
+        closes?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  timezone: string;
   address?: string | null;
+  locationURL?: string | null;
+  contactProvenance?: string | null;
+  contactImportKey?: string | null;
   validationNotes?: string | null;
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Desactivados por defeito. Contactos públicos não autorizam recolha nem envio de e-mails.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "commercial-intake".
+ */
+export interface CommercialIntake {
+  id: number;
+  consulting?: {
+    enabled?: boolean | null;
+    purposeApproval?: string | null;
+    privacyNotice?: string | null;
+    privacyVersion?: string | null;
+    retentionPolicy?: string | null;
+    operationalOwner?: (number | null) | User;
+    approvedChannel?: string | null;
+    securityApproved?: boolean | null;
+    operationsApproved?: boolean | null;
+  };
+  tailored?: {
+    enabled?: boolean | null;
+    purposeApproval?: string | null;
+    privacyNotice?: string | null;
+    privacyVersion?: string | null;
+    retentionPolicy?: string | null;
+    operationalOwner?: (number | null) | User;
+    approvedChannel?: string | null;
+    securityApproved?: boolean | null;
+    operationsApproved?: boolean | null;
+  };
+  partnership?: {
+    enabled?: boolean | null;
+    purposeApproval?: string | null;
+    privacyNotice?: string | null;
+    privacyVersion?: string | null;
+    retentionPolicy?: string | null;
+    operationalOwner?: (number | null) | User;
+    approvedChannel?: string | null;
+    securityApproved?: boolean | null;
+    operationsApproved?: boolean | null;
+  };
+  general?: {
+    enabled?: boolean | null;
+    purposeApproval?: string | null;
+    privacyNotice?: string | null;
+    privacyVersion?: string | null;
+    retentionPolicy?: string | null;
+    operationalOwner?: (number | null) | User;
+    approvedChannel?: string | null;
+    securityApproved?: boolean | null;
+    operationsApproved?: boolean | null;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Aprovação independente dos formulários comerciais. Manter desactivada na base principal.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "enrollment-intake".
+ */
+export interface EnrollmentIntake {
+  id: number;
+  enabled?: boolean | null;
+  purposeApproval?: string | null;
+  operationalOwner?: (number | null) | User;
+  securityApproved?: boolean | null;
+  operationsApproved?: boolean | null;
+  privacyNotice?: string | null;
+  privacyVersion?: string | null;
+  retentionPolicy?: string | null;
+  participationRules?: string | null;
+  confirmationRules?: string | null;
+  commercialConditions?: string | null;
+  waitlistEnabled?: boolean | null;
+  waitlistRules?: string | null;
+  manualEnabled?: boolean | null;
+  manualApproval?: string | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -913,10 +1321,126 @@ export interface Institution {
 export interface InstitutionSelect<T extends boolean = true> {
   communicationName?: T;
   legalName?: T;
-  email?: T;
+  contactApproval?: T;
   phone?: T;
+  secondaryPhone?: T;
+  whatsapp?: T;
+  email?: T;
+  departmentEmails?:
+    | T
+    | {
+        label?: T;
+        email?: T;
+        id?: T;
+      };
+  socialLinks?:
+    | T
+    | {
+        label?: T;
+        url?: T;
+        id?: T;
+      };
+  hours?:
+    | T
+    | {
+        day?: T;
+        regular?: T;
+        opens?: T;
+        closes?: T;
+        id?: T;
+      };
+  timezone?: T;
   address?: T;
+  locationURL?: T;
+  contactProvenance?: T;
+  contactImportKey?: T;
   validationNotes?: T;
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "commercial-intake_select".
+ */
+export interface CommercialIntakeSelect<T extends boolean = true> {
+  consulting?:
+    | T
+    | {
+        enabled?: T;
+        purposeApproval?: T;
+        privacyNotice?: T;
+        privacyVersion?: T;
+        retentionPolicy?: T;
+        operationalOwner?: T;
+        approvedChannel?: T;
+        securityApproved?: T;
+        operationsApproved?: T;
+      };
+  tailored?:
+    | T
+    | {
+        enabled?: T;
+        purposeApproval?: T;
+        privacyNotice?: T;
+        privacyVersion?: T;
+        retentionPolicy?: T;
+        operationalOwner?: T;
+        approvedChannel?: T;
+        securityApproved?: T;
+        operationsApproved?: T;
+      };
+  partnership?:
+    | T
+    | {
+        enabled?: T;
+        purposeApproval?: T;
+        privacyNotice?: T;
+        privacyVersion?: T;
+        retentionPolicy?: T;
+        operationalOwner?: T;
+        approvedChannel?: T;
+        securityApproved?: T;
+        operationsApproved?: T;
+      };
+  general?:
+    | T
+    | {
+        enabled?: T;
+        purposeApproval?: T;
+        privacyNotice?: T;
+        privacyVersion?: T;
+        retentionPolicy?: T;
+        operationalOwner?: T;
+        approvedChannel?: T;
+        securityApproved?: T;
+        operationsApproved?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "enrollment-intake_select".
+ */
+export interface EnrollmentIntakeSelect<T extends boolean = true> {
+  enabled?: T;
+  purposeApproval?: T;
+  operationalOwner?: T;
+  securityApproved?: T;
+  operationsApproved?: T;
+  privacyNotice?: T;
+  privacyVersion?: T;
+  retentionPolicy?: T;
+  participationRules?: T;
+  confirmationRules?: T;
+  commercialConditions?: T;
+  waitlistEnabled?: T;
+  waitlistRules?: T;
+  manualEnabled?: T;
+  manualApproval?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

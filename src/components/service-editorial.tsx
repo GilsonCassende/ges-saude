@@ -1,4 +1,6 @@
 import Link from 'next/link'
+import { WhatsAppContact } from './contact-links'
+import { serviceMessage } from '@/domains/relationship/contacts'
 import type { PublicService } from '@/domains/content/queries'
 
 export function ServiceBreadcrumb({ name }: { name?: string }) {
@@ -16,7 +18,7 @@ export function ServiceBreadcrumb({ name }: { name?: string }) {
     </nav>
   )
 }
-export function ServiceContact() {
+export function ServiceContact({name}:{name?:string}) {
   return (
     <section className="section service-contact" aria-labelledby="service-contact-title">
       <div className="container service-contact-grid">
@@ -33,9 +35,10 @@ export function ServiceContact() {
             pretendido.
           </p>
           <p className="service-contact-status">
-            Os canais oficiais de contacto serão disponibilizados após confirmação pela Ges-Saúde.
+            Apresente a sua necessidade através dos nossos canais oficiais.
           </p>
-          <Link href="/#contactos" className="text-link">
+          <WhatsAppContact purpose="consulting" message={name ? serviceMessage(name) : undefined}>Solicitar uma proposta</WhatsAppContact>
+          <Link href="/contactos" className="text-link">
             Consultar a informação de contacto
           </Link>
         </div>

@@ -27,6 +27,9 @@ export const Courses: CollectionConfig = {
   },
   versions: { drafts: true, maxPerDoc: 30 },
   hooks: {
+    beforeDelete: [async ({ req, id }) => {
+      if ((await req.payload.count({ collection: 'registrations', req, overrideAccess: true, where: { course: { equals: id } } })).totalDocs) throw new APIError('O curso possui inscrições; preserve o registo e use a visibilidade editorial.', 409)
+    }],
     beforeChange: [
       publicationGuard,
       ({ data, originalDoc }) => {

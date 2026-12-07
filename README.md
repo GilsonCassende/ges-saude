@@ -166,3 +166,15 @@ Rotas locais: `/formacao`, `/formacao/{slug}` e `/formacao/calendario`. Cursos e
 Operação, permissões, integridade, backup/recuperação e preparação futura de inscrições: [docs/ACADEMIA-OPERACAO.md](docs/ACADEMIA-OPERACAO.md). Autoridade/limites no Documento mestre, secção 17. Evidências e relatório em `auditoria/2026-12-05-academia/`.
 
 Ensaios que escrevem dados usam apenas a cópia `ges_saude_academy_test`, através de `node scripts/academy-environment.mjs access|foundation|institutional|services|e2e`. O servidor da cópia usa `node scripts/academy-environment.mjs start`, porta 3000. A base principal nunca deve receber cenários sintéticos. Executar com o Node 24 aprovado e ambiente local existente; não imprimir o conteúdo do `.env`.
+
+## Relacionamento V6
+
+Contactos oficiais em `/contactos`, administráveis na Configuração institucional. A infraestrutura de pedidos permanece desactivada na base principal. Operação, segurança, testes isolados e condições de activação: [manual de relacionamento](docs/RELACIONAMENTO-OPERACAO.md). Autoridade e limites: Documento mestre, secção 18. Evidências locais em `auditoria/2026-12-06-relacionamento/`.
+
+Os testes que escrevem dados devem usar `node scripts/relationship-environment.mjs ...` conforme o manual. Os scripts de acessos recusam a base principal; não executar os antigos comandos de escrita directamente com a ligação principal.
+
+Relatório e evidências desta intervenção: [RELATORIO-V6.md](auditoria/2026-12-06-relacionamento/RELATORIO-V6.md). O pacote verificado fica em `auditoria/GES-SAUDE-relacionamento-V6-2026-12-06.zip`.
+
+### Inscrições V7 (07/12/2026)
+
+Infraestrutura privada por edição, capacidade transaccional, gestão no Payload existente e outbox partilhada. Recolha, registo manual/lista de espera na base principal e envios externos mantêm-se desligados. Autoridade e limites: Documento mestre §19. Operação, estados, capacidade legada, permissões, recuperação e futura activação: [manual da Academia](docs/ACADEMIA-OPERACAO.md). Ensaios activos exclusivamente sintéticos em `ges_saude_enrollment_test` através de `scripts/enrollment-environment.mjs`; confirmar primeiro a disponibilidade PostgreSQL e executar lotes supervisionados. Resultados efectivos e pacote de auditoria: `auditoria/2026-12-07-inscricoes/`.

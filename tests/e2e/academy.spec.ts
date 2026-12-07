@@ -6,7 +6,7 @@ import type { Payload } from 'payload'
 import type { Course, CourseEdition, User } from '../../src/payload-types'
 test.use({ trace: 'off', screenshot: 'off' })
 test.setTimeout(240000)
-const folder = 'auditoria/2026-12-05-academia/capturas'
+const folder = process.env.AUDIT_CAPTURE_DIR || 'auditoria/2026-12-05-academia/capturas'
 const capture = async (page: import('@playwright/test').Page, name: string, synthetic = false) => {
   await fs.mkdir(folder, { recursive: true })
   if (await page.locator('.site-footer').count()) {
@@ -37,7 +37,7 @@ test('Academia vazia: informação institucional, calendário e menu sem filtros
   page,
   request,
 }) => {
-  expect(new URL(process.env.DATABASE_URL!).pathname).toBe('/ges_saude_academy_test')
+  expect(['/ges_saude_academy_test','/ges_saude_relationship_test','/ges_saude_enrollment_test']).toContain(new URL(process.env.DATABASE_URL!).pathname)
   for (const width of [1440, 768, 390]) {
     await page.setViewportSize({ width, height: 1000 })
     await page.goto('/formacao')
@@ -82,7 +82,7 @@ test.describe.serial('Catálogo e calendário exclusivamente sintéticos', () =>
     editionIDs: number[] = []
   let suffix: string
   test.beforeAll(async () => {
-    expect(new URL(process.env.DATABASE_URL!).pathname).toBe('/ges_saude_academy_test')
+    expect(['/ges_saude_academy_test','/ges_saude_relationship_test','/ges_saude_enrollment_test']).toContain(new URL(process.env.DATABASE_URL!).pathname)
     const { getPayload } = await import('payload')
     const { default: config } = await import('../../src/payload.config')
     payload = await getPayload({ config, key: 'academy-e2e' })
@@ -296,6 +296,12 @@ test.describe.serial('Catálogo e calendário exclusivamente sintéticos', () =>
     for (const width of [1440, 768, 390, 320]) {
       await page.setViewportSize({ width, height: 1000 })
       await page.goto(`/formacao/${course.slug}`)
+      const courseContact = page.getByRole('link', { name: /Informações sobre este curso/ })
+      await expect(courseContact).toBeVisible()
+      expect(new URL((await courseContact.getAttribute('href'))!).searchParams.get('text')).toContain(course.name)
+      const editionContact = page.getByRole('link', { name: /Informações sobre esta edição/ }).first()
+      await expect(editionContact).toBeVisible()
+      expect(new URL((await editionContact.getAttribute('href'))!).searchParams.get('text')).toContain('TESTE SINTÉTICO')
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(course.name)
       await expect(
         page.getByRole('heading', { name: 'Módulo sintético I', exact: true }),
@@ -415,8 +421,12 @@ test.describe.serial('Catálogo e calendário exclusivamente sintéticos', () =>
       .toContain('editado pelo painel')
     for (const width of [1440, 768, 390]) {
       await page.setViewportSize({ width, height: 1000 })
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
       await capture(page, `admin-curso-sintetico-${width}`, true)
     }
+    await page.getByRole('button', { name: 'Programa', exact: true }).click()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
+    await capture(page, 'admin-curso-programa-sintetico-390', true)
     await page.setViewportSize({ width: 1440, height: 1000 })
     await page.goto('/admin/collections/course-editions')
     await expect(
@@ -452,6 +462,11 @@ test.describe.serial('Catálogo e calendário exclusivamente sintéticos', () =>
         width,
       )
       await capture(page, `admin-edicao-sintetica-${width}`, true)
+    }
+    for (const [label, name] of [['Participação', 'participacao'], ['Publicação', 'publicacao']]) {
+      await page.getByRole('button', { name: label, exact: true }).click()
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
+      await capture(page, `admin-edicao-${name}-sintetica-390`, true)
     }
     expect(
       (
@@ -494,17 +509,7 @@ test.describe.serial('Catálogo e calendário exclusivamente sintéticos', () =>
           })
           await page.goto(route)
           await page.waitForLoadState('networkidle')
-          if (await page.locator('.site-footer').count()) {
-            await page.locator('.site-footer').scrollIntoViewIfNeeded()
-            await page.waitForFunction(() => {
-              const img = document.querySelector('.site-footer img') as HTMLImageElement | null
-              return !img || (img.complete && img.naturalWidth > 0)
-            })
-          }
-          await page.evaluate(() => {
-            window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
-            return document.fonts.ready
-          })
+          await page.evaluate(() => document.fonts.ready)
           await page.waitForTimeout(500)
           const measured = await page.evaluate(() => {
             const n = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming
@@ -526,7 +531,7 @@ test.describe.serial('Catálogo e calendário exclusivamente sintéticos', () =>
           await context.close()
         }
     await fs.writeFile(
-      'auditoria/2026-12-05-academia/verificacoes/performance.json',
+      process.env.ACADEMY_PERFORMANCE_FILE || 'auditoria/2026-12-05-academia/verificacoes/performance.json',
       JSON.stringify(
         {
           conditions:

@@ -11,3 +11,5 @@ playwright-report/
 *.tsbuildinfo
 *.log
 
+# Relatórios, capturas e pacotes de auditoria permanecem apenas neste computador.
+/auditoria/

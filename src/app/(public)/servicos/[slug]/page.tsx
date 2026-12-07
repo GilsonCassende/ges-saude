@@ -156,7 +156,7 @@ export default async function ServicePage({ params }: Props) {
         </section>
       )}
       {service.slug === 'formacao-e-capacitacao' && <section className="section"><div className="container"><p className="eyebrow">Academia Ges-Saúde</p><h2>Conheça a nossa área de formação.</h2><Link className="text-link" href="/formacao">Programas e calendário de formações ↗</Link></div></section>}
-      <ServiceContact />
+      <ServiceContact name={service.name} />
     </article>
   )
 }

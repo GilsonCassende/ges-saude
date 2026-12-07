@@ -22,6 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/sobre',
     '/politica-da-qualidade',
     '/servicos',
+    '/contactos',
     '/formacao',
     '/formacao/calendario',
     ...courses,

@@ -1,3 +1,6 @@
+import { getPublicEnrollmentSettings } from '@/domains/enrollment/public-offer'
+import { WhatsAppContact } from '@/components/contact-links'
+import { courseMessage } from '@/domains/relationship/contacts'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -28,6 +31,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
     ['Metodologia', c.methodology],
     ['Certificação ou declaração', c.certification],
   ]
+  const registrationSettings = await getPublicEnrollmentSettings()
   return (
     <article>
       <header className="section academy-course-opening">
@@ -153,8 +157,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
             <p>Ainda não existem edições confirmadas para divulgação deste programa.</p>
           )}
           <p className="academy-registration-note">
-            A recolha pública de inscrições ainda não está disponível. Nenhuma vaga é confirmada
-            através desta página.
+            {registrationSettings ? 'A recepção da inscrição não confirma uma vaga. A confirmação depende de validação administrativa.' : 'A recolha pública de inscrições ainda não está disponível. Nenhuma vaga é confirmada através desta página.'}
           </p>
         </div>
       </section>
@@ -173,6 +176,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
           </div>
         </section>
       )}
+      <div className="container"><WhatsAppContact message={courseMessage(c.name)}>Informações sobre este curso</WhatsAppContact></div>
       <AcademyContact />
     </article>
   )

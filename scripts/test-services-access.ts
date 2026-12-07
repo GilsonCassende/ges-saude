@@ -5,6 +5,8 @@ import sharp from 'sharp'
 import config from '../src/payload.config'
 import type { Service } from '../src/payload-types'
 import fs from 'node:fs/promises'
+assert.ok(['/ges_saude_relationship_test','/ges_saude_enrollment_test','/ges_saude_academy_test','/ges_saude_services_final_test','/ges_saude_institutional_restore_test'].includes(new URL(process.env.DATABASE_URL!).pathname),'Ensaios de escrita exclusivamente numa base isolada aprovada.')
+
 const payload = await getPayload({ config })
 const ids: number[] = [],
   users: number[] = [],

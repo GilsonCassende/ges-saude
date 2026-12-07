@@ -1,8 +1,12 @@
 # GES-SAÚDE | Roadmap
 
-Versão: 0.6 | Data: 05/12/2026 | Estado: recorte técnico autorizado na secção 10; sem calendário ou orçamento de lançamento aprovado.
+Actualização vigente de 07/12/2026: recorte técnico V7 autorizado no Documento mestre, secção 19, e no avanço parcial da secção 16 deste roadmap. Não encerra os gates integrais.
 
-Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+Versão: 0.7 | Data: 06/12/2026 | Estado: recorte técnico autorizado na secção 10; sem calendário ou orçamento de lançamento aprovado.
+
+Actualização vigente de 06/12/2026: contactos e relacionamento V6 no Documento mestre, secção 18. Recolha pública e envios reais desactivados; sem lançamento comercial.
+
+Actualização anterior de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
 
 Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
@@ -192,3 +196,14 @@ Pedido expresso registado no documento mestre, secção 16. Autoriza implementa�
 ## 14. Avanço parcial: Academia (05/12/2026)
 
 Pedido e limites no Documento mestre, secção 17. Avança o recorte de cursos/edições/calendário, administração e integração nas fases 2–5. Oferta oficial, regras comerciais/jurídicas, inscrições reais, operação e lançamento permanecem pendentes. Evidências na auditoria de 05/12. Não encerra gates G1–G6 nem declara o website integralmente concluído.
+
+Verificação técnica do recorte da Academia em 06/12/2026: resultados e limitações no relatório da auditoria de 05/12; 74 E2E e 118 verificações aprovados, sem alteração do estado dos gates integrais.
+
+
+## 15. Avanço parcial: relacionamento V6 (06/12/2026)
+
+Âmbito U no Documento mestre, secção 18. Avança contactos/canais e infraestrutura de pedidos nas fases 2–5, com testes e evidências locais. Contactos recebidos resolvem apenas V04 no recorte indicado. Formulários, inscrições, notificações reais, indexação e publicação comercial permanecem desactivados. Aviso/retenção, responsáveis operacionais, SMTP e aceite final continuam pendentes. Não encerra G1–G6. Fonte de autoridade e limites: Documento mestre, secção 18.
+
+## 16. Avanço parcial: inscrições V7 (07/12/2026)
+
+Âmbito U no Documento mestre, secção 19. Avança o recorte administrativo/transaccional de inscrições das fases 2–5, com ensaios activos exclusivamente sintéticos e isolados, preservação e auditoria. Recolha real, condições jurídicas/comerciais, produção, notificações externas e lançamento continuam pendentes. Relatório e evidências em auditoria/2026-12-07-inscricoes. Não encerra G1–G6; a conclusão técnica do recorte exige os critérios do pedido V7 e resultados efectivos do relatório.

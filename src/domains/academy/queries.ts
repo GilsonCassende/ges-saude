@@ -43,6 +43,7 @@ const editionSelect = {
   registrationDeadline: true,
   capacity: true,
   confirmedSeats: true,
+  registrationConfirmedSeats: true,
   investment: true,
   registrationFee: true,
   currency: true,

@@ -1,0 +1,10 @@
+/* Permite ao caminho de navegação encolher sem empurrar a conta para fora do ecrã. */
+@media (max-width: 768px) {
+  .app-header__step-nav-wrapper,
+  .app-header__step-nav {
+    min-width: 0;
+  }
+}
+
+/* O cabeçalho da navegação parte da margem interna; a largura não deve ultrapassar a janela. */
+.nav__header { max-width: calc(100vw - var(--base, 20px)); }

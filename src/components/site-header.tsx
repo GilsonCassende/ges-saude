@@ -50,8 +50,8 @@ export function SiteHeader({ brand }: { brand: ReactNode }) {
             </Link>
           ))}
         </nav>
-        <Link href="/#contactos" className="header-contact">
-          Contacto institucional
+        <Link href="/contactos" className="header-contact">
+          Fale connosco
         </Link>
         <button
           className="menu-trigger"
@@ -111,8 +111,8 @@ export function SiteHeader({ brand }: { brand: ReactNode }) {
               {item.label}
             </Link>
           ))}
-          <Link href="/#contactos" onClick={close}>
-            Contacto institucional
+          <Link href="/contactos" onClick={close}>
+            Fale connosco
           </Link>
         </nav>
         <p className="mobile-menu-note">

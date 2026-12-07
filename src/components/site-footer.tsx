@@ -1,10 +1,13 @@
 import Link from 'next/link'
 import { Brand } from './brand'
 import { getInstitutionContent } from '@/domains/content/queries'
+import { getPublicContacts } from '@/domains/relationship/public-contacts'
+import { telephoneLink, whatsappLink } from '@/domains/relationship/contacts'
+import { SocialIcon } from './contact-links'
 import { navigation } from '@/config/routes'
 
 export async function SiteFooter() {
-  const institution = await getInstitutionContent()
+  const [institution, contacts] = await Promise.all([getInstitutionContent(), getPublicContacts()])
   return (
     <footer className="site-footer">
       <div className="container">
@@ -25,8 +28,12 @@ export async function SiteFooter() {
                 {item.label}
               </Link>
             ))}
-            <Link href="/#contactos">Contactos</Link>
           </nav>
+        </div>
+        <div className="footer-contacts" aria-label="Contactos oficiais">
+          <div><p className="eyebrow">Contacte-nos</p>{[contacts?.phone,contacts?.secondaryPhone].filter(Boolean).map(p=><a key={p} href={telephoneLink(p)!}>{p}</a>)}{contacts?.email&&<a href={`mailto:${contacts.email}`}>{contacts.email}</a>}{contacts?.whatsapp&&<a href={whatsappLink(contacts.whatsapp)!} target="_blank" rel="noopener noreferrer">WhatsApp comercial ↗</a>}</div>
+          <div><p className="eyebrow">Horário de funcionamento</p>{contacts?.schedule.map(s=><p key={s}>{s}</p>)}{contacts&&<p>{contacts.timezone} · UTC+1</p>}</div>
+          <div className="footer-socials">{contacts?.socials.map(s=><a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer"><SocialIcon name={s.label}/>{s.label}</a>)}</div>
         </div>
         <div className="footer-bottom">
           <p>

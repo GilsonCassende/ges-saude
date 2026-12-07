@@ -1,4 +1,4 @@
-import { APIError, type CollectionConfig } from 'payload'
+import { APIError, type CollectionConfig, type Where } from 'payload'
 import { adminField, isAdmin } from '../access'
 
 export const Users: CollectionConfig = {
@@ -20,11 +20,13 @@ export const Users: CollectionConfig = {
   access: {
     admin: ({ req }) => Boolean(req.user),
     create: isAdmin,
-    read: isAdmin,
+    read: ({ req }) => req.user?.role === 'admin' ? true : (req.user?.canHandleRequests || req.user?.canManageRegistrations) ? { or: [{ role: { equals: 'admin' } }, ...(req.user.canHandleRequests ? [{ canHandleRequests: { equals: true } }] : []), ...(req.user.canManageRegistrations ? [{ canManageRegistrations: { equals: true } }] : [])] } as Where : false,
     update: isAdmin,
     delete: isAdmin,
   },
   fields: [
+    { name: 'canManageRegistrations', label: 'Capacidade de gestão de inscrições (dados pessoais)', type: 'checkbox', defaultValue: false, access: { create: adminField, update: adminField } },
+    { name: 'canHandleRequests', label: 'Capacidade de tratamento comercial (dados pessoais)', type: 'checkbox', defaultValue: false, access: { create: adminField, update: adminField } },
     { name: 'name', label: 'Nome', type: 'text', required: true, maxLength: 100 },
     {
       name: 'role',

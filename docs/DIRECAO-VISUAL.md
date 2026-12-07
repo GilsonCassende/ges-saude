@@ -1,8 +1,12 @@
 # GES-SAÚDE | Direcção visual
 
-Versão: 0.6 | Data: 05/12/2026 | Estado: direcção e paleta autorizadas; intervenção pública local registada na secção 11, para revisão artística.
+Actualização vigente de 07/12/2026: infraestrutura local de inscrições V7 autorizada no Documento mestre, secção 19. Recolha pública e envios reais desactivados; testes activos exclusivamente sintéticos e isolados.
 
-Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+Versão: 0.7 | Data: 06/12/2026 | Estado: direcção e paleta autorizadas; intervenção pública local registada na secção 11, para revisão artística.
+
+Actualização anterior de 06/12/2026: contactos e relacionamento V6 no Documento mestre, secção 18. Recolha pública e envios reais desactivados; sem lançamento comercial.
+
+Actualização anterior de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
 
 Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
@@ -125,3 +129,12 @@ Autoridade no documento mestre, secção 16. Catálogo com abertura tipográfica
 ## 14. Academia na identidade V4 (05/12/2026)
 
 Extensão autorizada no Documento mestre, secção 17. Abertura tipográfica, índice de navegação, áreas em lista editorial, programas em directório, ficha com índice e módulos numerados, calendário em lista cronológica. Sem biblioteca pesada, estrelas, badges, fotografias fictícias ou cartões de preços. Superfícies, grelha, Manrope/Instrument Serif e paleta existentes. Sem catálogo público, composição completa com áreas/posicionamento e formação à medida. Estado temporal não é comunicado como inscrição funcional. Evidências de cenários preenchidos são identificadas como exclusivamente sintéticas.
+
+
+## 15. Contactos V6 (06/12/2026)
+
+Abertura tipográfica, superfície azul para WhatsApp e directório branco para telefone/e-mail/horário; percursos numerados com divisórias, redes com nomes/ícones e identificação legal. Contactos acrescentado à navegação, mantendo a Política da Qualidade. Acesso WhatsApp integrado na composição e rodapé; não cria sobreposição fixa no ecrã. Formulários condicionados usam labels, aviso explícito e estados acessíveis. Sem mapa/morada/fotografia presumidos ou redesign global. Inspecção e capturas reais na auditoria V6; aceite artístico continua reservado. Fonte de autoridade e limites: Documento mestre, secção 18.
+
+## 16. Percurso V7 (07/12/2026)
+
+Extensão pontual autorizada no Documento mestre, secção 19. Formulário junto às condições da edição, sem recolha visível quando desligado, grelha existente e labels explícitos; estado de processamento, erro recuperável e recepção com aviso de validação administrativa. CMS conserva o painel existente e organiza candidato, tratamento, histórico e privacidade por separadores. Sem fotografias, preços, programas ou provas fictícias; capturas preenchidas são exclusivamente sintéticas e identificadas. Sem redesign global.

@@ -4,6 +4,8 @@ import { getPayload } from 'payload'
 import config from '../src/payload.config'
 import sharp from 'sharp'
 
+assert.ok(['/ges_saude_relationship_test','/ges_saude_enrollment_test','/ges_saude_academy_test','/ges_saude_services_final_test','/ges_saude_institutional_restore_test'].includes(new URL(process.env.DATABASE_URL!).pathname),'Ensaios de escrita exclusivamente numa base isolada aprovada.')
+
 const payload = await getPayload({ config })
 const suffix = randomBytes(8).toString('hex')
 const users: number[] = [],

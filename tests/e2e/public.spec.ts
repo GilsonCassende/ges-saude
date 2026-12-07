@@ -57,7 +57,10 @@ test('navegação real, serviços e ausência de contactos inventados', async ({
     if (url.pathname !== '/')
       expect((await request.get(url.pathname)).status(), href).toBeLessThan(400)
   }
-  await expect(page.locator('a[href^="tel:"], a[href^="mailto:"], form')).toHaveCount(0)
+  await expect(page.locator('form')).toHaveCount(0)
+  await expect(page.locator('footer a[href="tel:+244932696664"]')).toHaveText('+244 932 696 664')
+  await expect(page.locator('footer a[href="tel:+244922695094"]')).toHaveText('+244 922 695 094')
+  await expect(page.locator('footer a[href="mailto:gessaude2022@gmail.com"]')).toHaveText('gessaude2022@gmail.com')
   expect(errors).toEqual([])
   expect(broken).toEqual([])
 })

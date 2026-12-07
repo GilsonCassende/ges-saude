@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { WhatsAppContact } from '../contact-links'
 import { InstitutionalNumbers } from '../institutional-numbers'
 import type { InstitutionContent, PublicService } from '@/domains/content/queries'
 import { methodology } from '@/domains/institution/content'
@@ -191,7 +192,7 @@ export function Contact() {
             title="O primeiro passo é compreender a necessidade."
           />
           <p className="contact-status">
-            Os canais oficiais de contacto serão disponibilizados após confirmação pela Ges-Saúde.
+            Fale connosco por telefone, e-mail ou WhatsApp. Escolha o canal mais adequado à sua necessidade.
           </p>
         </div>
         <div className="contact-pathways">
@@ -202,9 +203,8 @@ export function Contact() {
               Identifique a área de intervenção, os desafios da instituição e o acompanhamento
               pretendido.
             </p>
-            <a className="text-link" href="#servicos">
-              Explorar os serviços
-            </a>
+            <WhatsAppContact purpose="consulting">Solicitar uma proposta</WhatsAppContact>
+            <Link className="text-link" href="/contactos">Todos os contactos</Link>
           </div>
           <div>
             <p className="eyebrow">Profissionais</p>

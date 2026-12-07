@@ -1,4 +1,8 @@
+import { getPublicEnrollmentOffer } from '@/domains/enrollment/public-offer'
+import { RegistrationForm } from './registration-form'
 import Link from 'next/link'
+import { WhatsAppContact } from './contact-links'
+import { courseMessage } from '@/domains/relationship/contacts'
 import { areas, modalities, availabilityLabels, label } from '@/domains/academy/rules'
 import type { AcademyFilters, PublicEdition } from '@/domains/academy/queries'
 export function AcademyBreadcrumb({ name }: { name: string }) {
@@ -126,7 +130,7 @@ const formatDeadline = (date: string) =>
     timeStyle: 'short',
     timeZone: 'Africa/Luanda',
   }).format(new Date(date))
-export function EditionList({
+export async function EditionList({
   editions,
   coursePage = false,
 }: {
@@ -135,9 +139,10 @@ export function EditionList({
 }) {
   const money = (value: number, currency: string) =>
     new Intl.NumberFormat('pt-AO', { style: 'currency', currency }).format(value)
+  const offers = await Promise.all(editions.map(e => getPublicEnrollmentOffer(e)))
   return (
     <ol className="academy-editions">
-      {editions.map((e) => {
+      {editions.map((e, index) => {
         const course = typeof e.course === 'object' ? e.course : null
         const state = e.availability as keyof typeof availabilityLabels
         return (
@@ -154,6 +159,7 @@ export function EditionList({
                 </h2>
               )}
               <h3>{e.name}</h3>
+              {course && <WhatsAppContact message={courseMessage(course.name,e.name)}>Informações sobre esta edição</WhatsAppContact>}
               <p className="academy-state">{availabilityLabels[state] || 'Planeada'}</p>
               <p>{e.schedule}</p>
               <p>{e.location}</p>
@@ -212,7 +218,8 @@ export function EditionList({
                   </div>
                 </details>
               ) : null}
-              {state === 'window' && (
+              {offers[index] && <details className="registration-panel"><summary>Inscrever-me nesta edição</summary><RegistrationForm offer={{ ...offers[index]!, editionName: e.name }} /></details>}
+              {state === 'window' && !offers[index] && (
                 <p className="academy-channel">
                   O canal público de inscrição ainda não está disponível. A apresentação desta
                   edição não confirma uma vaga.
@@ -246,7 +253,8 @@ export function AcademyContact() {
           <Link className="text-link" href="/servicos/formacao-e-capacitacao">
             Formação e Capacitação — o nosso serviço
           </Link>
-          <Link className="text-link" href="/#contactos">
+          <WhatsAppContact purpose="tailored">Falar sobre formação à medida</WhatsAppContact>
+          <Link className="text-link" href="/contactos">
             Informação de contacto institucional
           </Link>
         </div>

@@ -1,8 +1,12 @@
 # GES-SAÚDE | Especificação funcional
 
-Versão: 0.6 | Data: 05/12/2026 | Estado: recorte técnico local autorizado na secção 11; âmbito de lançamento integral pendente.
+Actualização vigente de 07/12/2026: infraestrutura local de inscrições V7 autorizada no Documento mestre, secção 19. Recolha pública e envios reais desactivados; testes activos exclusivamente sintéticos e isolados.
 
-Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+Versão: 0.7 | Data: 06/12/2026 | Estado: recorte técnico local autorizado na secção 11; âmbito de lançamento integral pendente.
+
+Actualização anterior de 06/12/2026: contactos e relacionamento V6 no Documento mestre, secção 18. Recolha pública e envios reais desactivados; sem lançamento comercial.
+
+Actualização anterior de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
 
 Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
@@ -211,3 +215,12 @@ Aceitação do recorte: navegação para destinos existentes, texto oficial inte
 ## 15. Academia autorizada (05/12/2026)
 
 O pedido registado no Documento mestre, secção 17, autoriza agora a implementação local de cursos, edições e calendário. `/formacao`, `/formacao/{slug}` e `/formacao/calendario` estão implementadas. Campos pedagógicos opcionais são omitidos quando ausentes; pesquisa/filtros e paginação surgem quando existem conteúdos públicos. As seis referências históricas ficam em rascunho privado. Publicação exige aprovação administrativa e proveniência. Recolha de inscrições expressamente desactivada. Regras, operação e preparação futura em [Academia — operação](ACADEMIA-OPERACAO.md). As propostas anteriores incompatíveis com este recorte ficam históricas; restantes pendências mantêm-se.
+
+
+## 16. Relacionamento V6 autorizado (06/12/2026)
+
+`/contactos`, directório de canais oficiais, cinco percursos (consultoria/diagnóstico, formação, formação à medida, parcerias e geral), horário/redes, dados legais e ligações dinâmicas a partir do CMS. Quatro formulários reais condicionados; recolha pública desactivada. Pedidos privados, capacidade comercial, estados/histórico, retenção autorizada e outbox preparada. Origem B07/B13 e U V6; critérios do pedido V6 e AC05–AC12 aplicados ao recorte local, sem presumir aprovação jurídica ou envio efectivo. Inscrições/Academia e seis rascunhos históricos preservados. Fonte de autoridade e limites: Documento mestre, secção 18.
+
+## 17. Inscrições V7 autorizadas (07/12/2026)
+
+Origem B02/B04/B05/B10/B13 e U V7; autoridade no Documento mestre, secção 19. Colecção privada por edição, sem cadastro autónomo permanente, nome/telefone obrigatórios e outros campos opcionais. Curso determinado pela edição, referência aleatória, aviso/condições aplicados, estados e histórico servidor. Aceitação não confirma vaga. Apenas confirmação administrativa validada consome capacidade; cancelamento liberta-a. Sem fusão automática de candidatos ou divulgação pública de inscrições. Formulário só quando activação institucional e disponibilidade efectiva coincidem; WhatsApp continua canal de informação externo. Manual e lista de espera exigem autorizações próprias. CMS existente com capacidade específica, filtros/pesquisa/paginação, separadores e ocupação real. Critérios e evidências do pedido V7 em auditoria/2026-12-07-inscricoes; operação em ACADEMIA-OPERACAO.md. As propostas históricas incompatíveis ficam substituídas apenas neste recorte técnico. Activação, oferta/comércio real e gates integrais continuam pendentes.

@@ -6,9 +6,8 @@ import { getPayload } from 'payload'
 import config from '../src/payload.config'
 import { editionErrors, effectiveAvailability } from '../src/domains/academy/rules'
 import type { Course, CourseEdition } from '../src/payload-types'
-assert.equal(
-  new URL(process.env.DATABASE_URL!).pathname,
-  '/ges_saude_academy_test',
+assert.ok(
+  ['/ges_saude_academy_test','/ges_saude_relationship_test','/ges_saude_enrollment_test'].includes(new URL(process.env.DATABASE_URL!).pathname),
   'Ensaios de escrita apenas na base isolada.',
 )
 const payload = await getPayload({ config })
@@ -426,7 +425,7 @@ try {
   for (const id of userIDs.reverse()) await payload.delete({ collection: 'users', id })
   await payload.destroy()
   await fs.writeFile(
-    'auditoria/2026-12-05-academia/verificacoes/regras-e-acessos.json',
+    process.env.ACADEMY_CHECK_FILE || 'auditoria/2026-12-05-academia/verificacoes/regras-e-acessos.json',
     JSON.stringify({ checks, records }, null, 2),
   )
 }

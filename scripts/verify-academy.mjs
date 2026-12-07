@@ -67,12 +67,12 @@ if (
 await fs.writeFile(
   `auditoria/2026-12-05-academia/verificacoes/integridade-${target}.json`,
   JSON.stringify(
-    { target, ...state, historicalOnly: true, noSyntheticContentOrAccounts: true },
+    { target, ...state, academyHistoricalOnly: true, noSyntheticAcademyDocumentsOrAccounts: true },
     null,
     2,
   ),
 )
 console.log(
-  'Integridade confirmada: seis rascunhos históricos; zero edições, oferta publicada ou dados sintéticos em ' +
+  'Integridade confirmada: seis rascunhos históricos; zero edições, oferta de cursos publicada ou contas temporárias em ' +
     target,
 )

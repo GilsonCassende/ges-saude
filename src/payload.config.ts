@@ -4,12 +4,17 @@ import { buildConfig } from 'payload'
 import { postgresAdapter } from '@payloadcms/db-postgres'
 import { pt } from '@payloadcms/translations/languages/pt'
 import sharp from 'sharp'
+import { Registrations } from './cms/collections/Registrations'
+import { EnrollmentIntake } from './cms/globals/EnrollmentIntake'
 import { Users } from './cms/collections/Users'
 import { Media } from './cms/collections/Media'
 import { Services } from './cms/collections/Services'
 import { Courses } from './cms/collections/Courses'
 import { CourseEditions } from './cms/collections/CourseEditions'
 import { Pages } from './cms/collections/Pages'
+import { CommercialRequests } from './cms/collections/CommercialRequests'
+import { CommercialIntake } from './cms/globals/CommercialIntake'
+import { NotificationOutbox } from './cms/collections/NotificationOutbox'
 import { Institution } from './cms/globals/Institution'
 import { getServerEnvironment } from './config/environment'
 
@@ -31,8 +36,8 @@ export default buildConfig({
       },
     },
   },
-  collections: [Users, Media, Pages, Services, Courses, CourseEditions],
-  globals: [Institution],
+  collections: [Users, Media, Pages, Services, Courses, CourseEditions, CommercialRequests, Registrations, NotificationOutbox],
+  globals: [Institution, CommercialIntake, EnrollmentIntake],
   db: postgresAdapter({
     pool: {
       connectionString: env.databaseURL,

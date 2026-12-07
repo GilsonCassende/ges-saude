@@ -1,8 +1,12 @@
 # GES-SAÚDE | Arquitectura técnica
 
-Versão: 0.6 | Data: 05/12/2026 | Estado: stack seleccionada na secção 16; alternativas preservadas como histórico; fornecedores e custos pendentes.
+Actualização vigente de 07/12/2026: infraestrutura local de inscrições V7 autorizada no Documento mestre, secção 19. Recolha pública e envios reais desactivados; testes activos exclusivamente sintéticos e isolados.
 
-Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+Versão: 0.7 | Data: 06/12/2026 | Estado: stack seleccionada na secção 16; alternativas preservadas como histórico; fornecedores e custos pendentes.
+
+Actualização anterior de 06/12/2026: contactos e relacionamento V6 no Documento mestre, secção 18. Recolha pública e envios reais desactivados; sem lançamento comercial.
+
+Actualização anterior de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
 
 Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
@@ -227,3 +231,16 @@ Autoridade no documento mestre, secção 16. `services` reúne nome, slug único
 ## 19. Extensão da Academia (05/12/2026)
 
 Colecções Payload `courses` e `course-editions`, com versões/rascunhos, separação editorial/operacional e migração aditiva. Relação edição→curso, consultas públicas com controlo de acesso, projecção explícita, paginação e filtros no servidor. Acesso às edições depende também da publicação/aprovação/visibilidade do curso. Sem dependências adicionais ou reconstrução. Páginas dinâmicas avaliam estados temporais a cada pedido. Backup e restauro isolado antes de alterar a base de trabalho; testes de escrita exclusivamente na cópia. Operação, integridade e desenho futuro das inscrições em [Academia — operação](ACADEMIA-OPERACAO.md). Resultados efectivos na auditoria de 05/12; não existe recolha pública ou LMS.
+
+
+## 20. Infraestrutura V6 (06/12/2026)
+
+Global `institution` privado e versionado com projecção pública explícita da versão aprovada/publicada. `commercial-intake` privado regula quatro finalidades; `commercial-requests` e `notification-outbox` privadas. Recepção numa transacção PostgreSQL com limites persistentes e advisory lock, HMAC de deduplicação/idempotência, validação e origem exacta. Outbox sem cópia de dados pessoais e sem adaptador real. Nenhuma dependência ou serviço adicional. Operação, limites e condições de futura activação em RELACIONAMENTO-OPERACAO.md. Fonte de autoridade e limites: Documento mestre, secção 18.
+
+Auditoria mínima de eliminação V6: tabela técnica privada `commercial_deletion_audit`, na mesma transacção da eliminação, guarda autor/data e HMACs de referência, fundamento e política, sem cópia dos dados recebidos. Sem endpoint público; retenção desta categoria deve integrar a política futura. Migração aditiva específica de 06/12/2026, independente da tabela de pedidos.
+
+## 21. Infraestrutura V7 (07/12/2026)
+
+Origem U V7 e B05/B10/B13; âmbito no Documento mestre, secção 19. `registrations` privada, relações estáveis, `canManageRegistrations` e `enrollment-intake` independentes da V6. Sem nova dependência ou entidade permanente de pessoa. Transacções Payload partilham `req`; PostgreSQL serializa por edição com advisory lock e bloqueio de linha, recontagem de confirmações, contador V7 protegido e restrição de capacidade. Contagem legada V5 preservada separadamente. Chave idempotente única e HMACs de contacto; possíveis duplicados exigem revisão, sem fundir pessoas. Estados/notas/histórico vêm do servidor e usam leitura actual após bloqueio.
+
+Outbox V6 estendida por inscrição/evento/audiência, persistida na mesma transacção e sem contactos copiados. Apenas adaptadores sintéticos na base isolada V7. Sessão anónima assinada HttpOnly/SameSite e origem exacta; JSON até 8 KiB, validação/honeypot e limites persistentes independentes da V6. Não se confia em cabeçalhos de IP/proxy. Limites técnicos e condicionantes de produção descritos no manual da Academia. Eliminação administrativa fundamentada de estados terminais, sem automatismo e com auditoria mínima HMAC; política futura deve abranger backups. Fontes primárias consultadas: [transacções Payload](https://payloadcms.com/docs/database/transactions), [bloqueios PostgreSQL 16](https://www.postgresql.org/docs/16/explicit-locking.html), além do código instalado; verificação da implementação nas evidências V7.

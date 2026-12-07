@@ -1,9 +1,0 @@
-{
-  "databaseForWritingTests": "ges_saude_academy_test",
-  "buildOrigin": "http://localhost:3000",
-  "initialTestOrigin": "http://localhost:3001",
-  "observedInitialIssue": "A autenticação das acções do painel recusou a origem diferente (401). Login REST e leitura não demonstram autorização de uma acção com outra origem.",
-  "correction": "Reutilizar a origem do build no servidor isolado, alternando exclusivamente DATABASE_URL privado em runtime. Sem alargar CSRF/CORS ou modificar permissões.",
-  "primaryReference": "https://nextjs.org/docs/app/guides/environment-variables",
-  "automaticTypes": "Novos utilitários usam NODE_ENV=production; tipos gerados explicitamente. Evita processos de geração redundantes observados nesta máquina."
-}

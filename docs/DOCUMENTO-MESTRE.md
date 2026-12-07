@@ -1,8 +1,12 @@
 # GES-SAÚDE | Documento mestre
 
-Versão documental: 0.6 | Data: 05/12/2026 | Estado: fundação e intervenção visual locais autorizadas; validação institucional parcial.
+Actualização vigente de 07/12/2026: infraestrutura local de inscrições V7 autorizada no Documento mestre, secção 19. Recolha pública e envios reais desactivados; testes activos exclusivamente sintéticos e isolados.
 
-Actualização vigente de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
+Versão documental: 0.8 | Data: 07/12/2026 | Estado: fundação e intervenção visual locais autorizadas; validação institucional parcial.
+
+Actualização anterior de 06/12/2026: contactos oficiais e recorte V6 autorizados na secção 18. Substitui a indisponibilidade histórica dos canais expressamente recebidos. Formulários, inscrições e envios reais permanecem desactivados.
+
+Actualização anterior de 05/12/2026: Academia e gestão de formações autorizadas no Documento mestre, secção 17. Preservar V4; seis referências históricas apenas em rascunho privado; recolha pública de inscrições desactivada.
 
 Actualização de 04/12/2026 (histórico preservado): área de serviços e adenda legal/Política da Qualidade autorizadas no Documento mestre, secção 16. A aprovação V2/V3 é comunicada no pedido. Os registos anteriores permanecem históricos; a fonte nova prevalece apenas nos campos expressamente abrangidos. Sem autorização comercial definitiva.
 
@@ -295,3 +299,33 @@ Responsável pela autorização: utilizador/responsável pelo projecto. Proveni�
 **D09:** TypeScript strict, ESLint, build, migrações, integridade, regras de datas/preços/capacidade/estados, controlos de acesso e relações, rascunhos, pesquisa/filtros, calendário, edição administrativa, regressão, acessibilidade automática e inspecção visual real. Resultados efectivos e limitações em `auditoria/2026-12-05-academia/`. Nenhum gate integral G1–G6 é encerrado por esta autorização.
 
 Fonte nova inventariada: cópia integral do texto anexado, sem substituir qualquer fonte anterior. Os conteúdos institucionais de 03/12 e 04/12 mantêm os âmbitos e reservas das secções 15–16. Continuam pendentes contactos, fotografias, direitos de programas/marcas, oferta comercial efectiva, regras jurídicas, operação de produção e autorização de lançamento.
+
+**Evidência técnica do recorte, 06/12/2026:** execução local com 74 E2E e 118 verificações de regras/acesso aprovados; TypeScript, ESLint, build e integridade verificados. Seis referências históricas privadas, zero cursos publicados/edições. Relatório e reservas em [auditoria da Academia](../auditoria/2026-12-05-academia/RELATORIO-ACADEMIA.md). Não constitui aceite artístico/institucional final, oferta comercial aprovada ou encerramento de G1–G6.
+
+## 18. Relacionamento comercial e contactos oficiais (06/12/2026)
+
+**Evidência U:** [pedido V6 integral](../referencias/PEDIDO-RELACIONAMENTO-2026-12-06.md), recebido do utilizador/responsável pelo projecto em 06/12/2026, Africa/Luanda. Fonte institucional dos canais: [contactos oficiais](../referencias/CONTACTOS-OFICIAIS-2026-12-06.md). A autorização é do utilizador, sem atribuir aceite adicional à Direcção. Preservam-se as fontes e reservas anteriores.
+
+**D01/D04, extensão local autorizada:** `/contactos`, contactos centralizados no global institucional existente, horário/redes, destinos telefónicos/e-mail/WhatsApp, percursos comerciais, infraestrutura privada de pedidos e outbox, capacidade comercial distinta, formulários condicionados, migração aditiva, backup/restauro, testes isolados e auditoria. Sem arquitectura nova, redesign global, contratação, commits, pushes, deploys, pagamentos, LMS ou CRM empresarial.
+
+**V04/D02, resolução parcial expressa:** telefones +244 932 696 664 e +244 922 695 094; WhatsApp +244 932 696 664; e-mail gessaude2022@gmail.com; LinkedIn/Facebook/Instagram exactamente como recebidos; segunda a sábado, 08h00–20h00, Africa/Luanda. Domingo fora do horário regular informado. Os registos anteriores de indisponibilidade são históricos. Não se validam morada/mapa, feriados ou outros dados por inferência. Denominação, NIF e matrícula mantêm a fonte de 04/12 e são reafirmados pelo V6.
+
+**D06/D07:** infraestrutura de recolha autorizada tecnicamente, com quatro finalidades desactivadas por defeito. Activação requer finalidade, aviso/versão, retenção, responsável, canal, segurança e operação aprovados. Testes activos exclusivamente em cópia isolada, com dados sintéticos. Os contactos não autorizam recolha, acesso Gmail, destinatários operacionais ou SMTP. WhatsApp é ligação editável com confirmação pelo visitante, sem API Business, automação ou leitura. Pedido recebido não é contrato, inscrição, reserva ou pagamento. Não se inventam prazos jurídicos de retenção nem se activam eliminações automáticas de pedidos.
+
+**D03:** identidade V4, Manrope/Instrument Serif, grelha/paleta e composição editorial preservadas. Contactos com canal principal e directório, percursos em lista, redes e identificação legal. Sem morada/mapa presumidos, fotografia fictícia ou outro redesign. Aprovação artística/comercial final reservada.
+
+**D09:** evidências próprias em `auditoria/2026-12-06-relacionamento/`. Verificações de schema/restauro/preservação, contactos exactos e propagação, bloqueios/permissões, validação, concorrência/idempotência/limites, outbox, regressão, acessibilidade, responsividade e desempenho. Resultados efectivos e limitações no relatório dessa pasta. [Manual de operação](RELACIONAMENTO-OPERACAO.md). Sem encerramento de G1–G6 ou autorização de lançamento/indexação.
+
+## 19. Inscrições e gestão administrativa V7 (07/12/2026)
+
+**Evidência U:** [pedido integral V7](../referencias/PEDIDO-INSCRICOES-2026-12-07.md), recebido do utilizador/responsável pelo projecto em 07/12/2026, Africa/Luanda. Autoriza implementação real local de inscrições por edição, capacidade transaccional, gestão no Payload existente, activação condicionada, privacidade, outbox, migrações, ensaios isolados e pacote de auditoria. O responsável comunica os resultados V6 como contexto. Não se atribui autorização jurídica/comercial adicional à Direcção.
+
+**D01/D04, extensão técnica:** colecção privada `registrations` relacionada com `course-editions` e `courses`, capacidade administrativa `canManageRegistrations` independente da comercial/editorial e global privado `enrollment-intake`. Sem cadastro permanente de formandos: cada inscrição conserva os dados mínimos necessários à edição; evita duplicação entre entidades e retenção permanente por arquitectura. Outbox V6 ampliada por evento/audiência, sem sistema paralelo de envio. Sem reconstrução, redesign global, LMS, pagamentos, facturação, exames, certificados automáticos ou portal de aluno.
+
+**D06/D07, preparação técnica sem activação:** recebida, em análise, aceite (vaga por confirmar), confirmada, lista de espera condicionada, recusada, cancelada e spam/inválida. Confirmação exige operação administrativa, fundamento e verificação expressa das condições aprovadas. Recepção não consome vaga definitiva, não regista pagamento nem prova participação/certificação. Participação efectiva é registo separado e explícito. Telefone e nome são o mínimo operacional; e-mail, profissão e instituição opcionais. Esta configuração técnica continua sujeita à validação da finalidade e da minimização antes de recolha real. Não recolher documentos/anexos, dados clínicos ou marketing implícito.
+
+A lista de espera e o registo manual externo possuem interruptores e evidências próprios, desactivados. Possíveis duplicados não são fundidos; só administrador pode documentar excepção manual após análise. Contacto WhatsApp é informação externa, sem sincronização ou inscrição automática. Não autoriza tratamento real por esses canais.
+
+**D03/D09:** identidade V4 preservada, formulário condicionado por edição, foco/labels/feedback e CMS com separadores. Backup/restauro antes do schema, migrações aditivas e testes exclusivamente sintéticos em `ges_saude_enrollment_test`, com lotes supervisionados e disponibilidade PostgreSQL confirmada. Evidências efectivas em `auditoria/2026-12-07-inscricoes/`. O relatório distingue ensaios, limitações e resultados finais; não encerra G1–G6.
+
+**Limites vigentes:** manter recolha pública, formulários comerciais, registo manual/lista de espera na base principal e envios externos desactivados. Sem contas fictícias na base principal, commits/pushes/deploys, serviços de sistema, contratação, acesso Gmail, indexação ou lançamento comercial. Activação futura exige finalidade/aviso/versão/retenção, responsável, regras de participação/confirmação, condições comerciais, segurança e operação aprovados, mais autorização institucional expressa. Dados, históricos, fontes e reservas anteriores preservados.

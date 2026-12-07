@@ -4,6 +4,7 @@ export const navigation = [
   { label: 'Serviços', href: '/servicos' },
   { label: 'Formação', href: '/formacao' },
   { label: 'Política da Qualidade', href: '/politica-da-qualidade' },
+  { label: 'Contactos', href: '/contactos' },
 ] as const
 
 // Reservas de arquitectura; não são links nem páginas publicadas.
@@ -12,7 +13,6 @@ export const futureRoutes = [
   '/projectos-impacto',
   '/eventos',
   '/noticias',
-  '/contactos',
   '/privacidade',
   '/termos',
   '/cookies',

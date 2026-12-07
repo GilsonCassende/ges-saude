@@ -19,8 +19,8 @@ export function FormField({ id, label, hint, error, ...props }: Props) {
         {label}
         {props.required ? ' (obrigatório)' : ''}
       </label>
-      {hint && <p id={`${id}-hint`}>{hint}</p>}
       <input {...props} id={id} aria-invalid={Boolean(error)} aria-describedby={descriptions} />
+      {hint && <p id={`${id}-hint`}>{hint}</p>}
       {error && (
         <p className="field-error" id={`${id}-error`} role="alert">
           {error}
